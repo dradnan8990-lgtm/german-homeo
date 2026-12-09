@@ -1,0 +1,162 @@
+import { notFound } from 'next/navigation';
+import type { Metadata } from 'next';
+import Link from 'next/link';
+import { Clock, ChevronRight, ArrowRight } from 'lucide-react';
+import { getBlogPostBySlug, getAllBlogSlugs, blogPosts } from '@/lib/blog-data';
+import { getDiseaseBySlug } from '@/lib/diseases';
+import { siteConfig } from '@/lib/site-config';
+import CTASection from '@/components/CTASection';
+
+export async function generateStaticParams() {
+  return getAllBlogSlugs().map((slug) => ({ slug }));
+}
+
+export async function generateMetadata({ params }: { params: { slug: string } }): Promise<Metadata> {
+  const post = getBlogPostBySlug(params.slug);
+  if (!post) return { title: 'Not Found' };
+
+  return {
+    title: post.metaTitle,
+    description: post.metaDescription,
+    keywords: post.tags,
+    openGraph: {
+      title: post.metaTitle,
+      description: post.metaDescription,
+      url: `${siteConfig.url}/blog/${post.slug}`,
+      type: 'article',
+    },
+    alternates: {
+      canonical: `${siteConfig.url}/blog/${post.slug}`,
+    },
+  };
+}
+
+function renderMarkdown(content: string) {
+  return content
+    .split('\n')
+    .map((line, i) => {
+      if (line.startsWith('# ')) return <h1 key={i} className="text-2xl sm:text-3xl font-bold text-gray-900 mt-8 mb-4">{line.replace('# ', '')}</h1>;
+      if (line.startsWith('## ')) return <h2 key={i} className="text-xl sm:text-2xl font-bold text-gray-900 mt-6 mb-3">{line.replace('## ', '')}</h2>;
+      if (line.startsWith('### ')) return <h3 key={i} className="text-lg font-bold text-gray-900 mt-5 mb-2">{line.replace('### ', '')}</h3>;
+      if (line.startsWith('- **')) {
+        const match = line.match(/- \*\*(.*?)\*\*: (.*)/);
+        if (match) return <li key={i} className="mb-1"><strong>{match[1]}</strong>: {match[2]}</li>;
+      }
+      if (line.startsWith('- ')) return <li key={i} className="mb-1 text-gray-700">{line.replace('- ', '')}</li>;
+      if (line.startsWith('**')) {
+        const text = line.replace(/\*\*/g, '');
+        return <p key={i} className="font-semibold text-gray-900 mt-2">{text}</p>;
+      }
+      if (line.trim() === '') return <div key={i} className="h-2" />;
+      return <p key={i} className="text-gray-700 leading-relaxed mb-2">{line}</p>;
+    });
+}
+
+export default function BlogPostPage({ params }: { params: { slug: string } }) {
+  const post = getBlogPostBySlug(params.slug);
+  if (!post) notFound();
+
+  const relatedPosts = blogPosts.filter((p) => p.slug !== post.slug && p.category === post.category).slice(0, 3);
+  const relatedDiseasePages = post.relatedDiseases.map((s) => getDiseaseBySlug(s)).filter(Boolean);
+
+  return (
+    <>
+      {/* Breadcrumb */}
+      <div className="bg-gray-50 border-b border-gray-200">
+        <div className="max-w-7xl mx-auto px-4 py-3">
+          <nav className="flex items-center gap-1 text-sm text-gray-500">
+            <Link href="/" className="hover:text-green-700 transition-colors">Home</Link>
+            <ChevronRight className="h-3.5 w-3.5" />
+            <Link href="/blog" className="hover:text-green-700 transition-colors">Blog</Link>
+            <ChevronRight className="h-3.5 w-3.5" />
+            <span className="text-gray-900 font-medium line-clamp-1">{post.title}</span>
+          </nav>
+        </div>
+      </div>
+
+      <div className="max-w-7xl mx-auto px-4 py-12">
+        <div className="grid lg:grid-cols-3 gap-10">
+          {/* Main content */}
+          <article className="lg:col-span-2">
+            <div className="flex items-center gap-3 mb-4">
+              <span className="text-xs font-semibold text-green-700 uppercase tracking-wide bg-green-50 px-2 py-1 rounded">
+                {post.category}
+              </span>
+              <span className="text-xs text-gray-400 flex items-center gap-1">
+                <Clock className="h-3 w-3" />
+                {new Date(post.publishedAt).toLocaleDateString('en-IN', { day: 'numeric', month: 'long', year: 'numeric' })}
+              </span>
+            </div>
+            <h1 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-3 leading-tight">{post.title}</h1>
+            <p className="text-gray-600 text-base mb-6 leading-relaxed">{post.excerpt}</p>
+            <div className="flex items-center gap-3 bg-gray-50 border border-gray-200 rounded-xl px-4 py-3 mb-8">
+              <div className="h-10 w-10 bg-green-100 rounded-full flex items-center justify-center shrink-0">
+                <span className="font-bold text-green-700 text-sm">DA</span>
+              </div>
+              <div>
+                <div className="font-semibold text-gray-900 text-sm">Dr Adnan Ahmad</div>
+                <div className="text-xs text-gray-500">{siteConfig.doctorDegree} | {siteConfig.experience} Experience</div>
+              </div>
+            </div>
+            <div className="prose max-w-none">
+              {renderMarkdown(post.content)}
+            </div>
+
+            {/* Related disease links internal linking */}
+            {relatedDiseasePages.length > 0 && (
+              <div className="mt-8 bg-green-50 border border-green-200 rounded-xl p-5">
+                <h3 className="font-bold text-gray-900 mb-3">Related Treatment Pages</h3>
+                <div className="space-y-2">
+                  {relatedDiseasePages.map((d) => d && (
+                    <Link key={d.slug} href={`/${d.slug}`} className="flex items-center gap-2 text-green-700 hover:text-green-800 font-medium text-sm transition-colors">
+                      <ArrowRight className="h-3.5 w-3.5" />
+                      {d.name} Ka Homeopathic Treatment
+                    </Link>
+                  ))}
+                </div>
+              </div>
+            )}
+
+            <div className="mt-6 flex flex-wrap gap-2">
+              {post.tags.map((tag) => (
+                <span key={tag} className="text-xs bg-gray-100 text-gray-600 px-3 py-1 rounded-full">{tag}</span>
+              ))}
+            </div>
+          </article>
+
+          {/* Sidebar */}
+          <div className="space-y-6">
+            <div className="sticky top-24 space-y-5">
+              <div className="bg-green-700 text-white rounded-xl p-5">
+                <h3 className="font-bold text-lg mb-2">Consultation Lein</h3>
+                <p className="text-green-100 text-sm mb-4">Dr Adnan Ahmad se personally baat karein aur personalized treatment plan lein.</p>
+                <Link href="/consultation" className="block text-center bg-white text-green-700 px-4 py-2.5 rounded-lg font-bold hover:bg-green-50 transition-colors text-sm mb-2">
+                  Book Consultation
+                </Link>
+                <a href={`https://wa.me/${siteConfig.whatsapp.replace(/\D/g, '')}`} target="_blank" rel="noopener noreferrer" className="block text-center border border-white/50 text-white px-4 py-2.5 rounded-lg font-bold hover:bg-green-600 transition-colors text-sm">
+                  WhatsApp
+                </a>
+              </div>
+
+              {relatedPosts.length > 0 && (
+                <div className="bg-white border border-gray-200 rounded-xl p-5">
+                  <h3 className="font-bold text-gray-900 mb-3">Related Articles</h3>
+                  <div className="space-y-3">
+                    {relatedPosts.map((rp) => (
+                      <Link key={rp.slug} href={`/blog/${rp.slug}`} className="block hover:text-green-700 transition-colors">
+                        <div className="font-medium text-sm text-gray-900 hover:text-green-700 leading-snug">{rp.title}</div>
+                        <div className="text-xs text-gray-400 mt-0.5">{rp.category}</div>
+                      </Link>
+                    ))}
+                  </div>
+                </div>
+              )}
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <CTASection variant="banner" />
+    </>
+  );
+}
