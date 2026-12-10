@@ -96,7 +96,7 @@ export const englishGuides: ContentPage[] = [
     status: 'awaiting-medical-review',
     indexable: true,
     title: 'Homeopathy: Evidence, Limitations and Safe Use',
-    h1: 'Homeopathy: What the Evidence Says and Its Limits',
+    h1: 'Homeopathy: What the Proof Says, and What It Cannot Do',
     metaDescription: 'What major health bodies say about the evidence for homeopathy, its limitations, and how to use it safely alongside proven medical care.',
     primaryKeyword: 'homeopathy evidence',
     secondaryKeywords: ['is homeopathy effective', 'homeopathy limitations', 'homeopathy placebo', 'homeopathy side effects'],

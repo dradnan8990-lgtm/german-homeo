@@ -152,7 +152,7 @@ export default function DiseasePage({ params }: { params: { slug: string } }) {
 
             {/* Symptoms */}
             <section>
-              <h2 className="text-2xl font-bold text-gray-900 mb-4">{disease.name} Symptoms</h2>
+              <h2 className="text-2xl font-bold text-gray-900 mb-4">Signs of {disease.name}</h2>
               <ul className="space-y-2">
                 {disease.symptoms.map((symptom) => (
                   <li key={symptom} className="flex items-start gap-3 bg-red-50 border border-red-100 rounded-lg px-4 py-3">
@@ -197,15 +197,15 @@ export default function DiseasePage({ params }: { params: { slug: string } }) {
             {guide && (
                 <section className="space-y-6">
                   <div>
-                    <h2 className="text-2xl font-bold text-gray-900 mb-4">How Doctors Diagnose {disease.name}</h2>
+                    <h2 className="text-2xl font-bold text-gray-900 mb-4">How Doctors Find Out It Is {disease.name}</h2>
                     <ul className="list-disc pl-6 space-y-2 text-gray-800">{guide.diagnosis.map((x) => <li key={x}>{x}</li>)}</ul>
                   </div>
                   <div>
-                    <h2 className="text-2xl font-bold text-gray-900 mb-4">Standard Medical Care</h2>
+                    <h2 className="text-2xl font-bold text-gray-900 mb-4">Usual Medical Treatment</h2>
                     <ul className="list-disc pl-6 space-y-2 text-gray-800">{guide.standardCare.map((x) => <li key={x}>{x}</li>)}</ul>
                   </div>
                   <div>
-                    <h2 className="text-2xl font-bold text-gray-900 mb-4">Self-Care That Helps</h2>
+                    <h2 className="text-2xl font-bold text-gray-900 mb-4">What You Can Do at Home</h2>
                     <ul className="list-disc pl-6 space-y-2 text-gray-800">{guide.selfCare.map((x) => <li key={x}>{x}</li>)}</ul>
                   </div>
                 </section>
@@ -214,14 +214,14 @@ export default function DiseasePage({ params }: { params: { slug: string } }) {
             {guide ? (
                 <section className="space-y-6">
                   <div>
-                    <h2 className="text-2xl font-bold text-gray-900 mb-4">What the Evidence Says About Homeopathy for {disease.name}</h2>
+                    <h2 className="text-2xl font-bold text-gray-900 mb-4">Homeopathy for {disease.name}: What the Proof Says</h2>
                     <div className="bg-green-50 border border-green-200 rounded-xl p-6">
                       <p className="text-gray-800 leading-relaxed">{guide.homeopathyNote}</p>
                       <p className="text-sm mt-3"><Link href="/guides/homeopathy-evidence-and-limitations" className="text-green-700 underline font-medium">Read: homeopathy evidence and limitations</Link></p>
                     </div>
                   </div>
                   <div>
-                    <h2 className="text-2xl font-bold text-gray-900 mb-4">What Happens at a Consultation</h2>
+                    <h2 className="text-2xl font-bold text-gray-900 mb-4">What Happens at Your Visit</h2>
                     <div className="bg-gray-50 border border-gray-200 rounded-xl p-6">
                       <p className="text-gray-800 leading-relaxed">{guide.consultation}</p>
                       <p className="text-sm mt-3"><Link href="/guides/what-to-bring-to-your-appointment" className="text-green-700 underline font-medium">What to bring to your appointment</Link></p>
@@ -252,7 +252,7 @@ export default function DiseasePage({ params }: { params: { slug: string } }) {
             {/* Video if available */}
             {disease.youtubeVideoId && (
               <section>
-                <h2 className="text-2xl font-bold text-gray-900 mb-4">Video – {disease.name} Treatment</h2>
+                <h2 className="text-2xl font-bold text-gray-900 mb-4">Video: {disease.name}</h2>
                 <div className="aspect-video rounded-xl overflow-hidden">
                   <iframe
                     src={`https://www.youtube.com/embed/${disease.youtubeVideoId}`}
@@ -313,7 +313,7 @@ export default function DiseasePage({ params }: { params: { slug: string } }) {
             {/* Sticky Lead Form */}
             <div className="sticky top-24">
               <LeadForm
-                title={`${disease.name} Ke Liye Visit`}
+                title={`Book a Visit for ${disease.name}`}
                 subtitle="Dr Adnan Ahmad se personalized treatment plan lein."
                 defaultProblem={disease.name}
               />
