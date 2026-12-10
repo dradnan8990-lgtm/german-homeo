@@ -13,6 +13,7 @@ const inter = Inter({ subsets: ['latin'] });
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
+  verification: { google: 'sayYnVBZoviHRTyQgV6rIJQ6Bj_hgmAQweg5pTtwHXs' },
   title: {
     default: siteConfig.title,
     template: `%s | ${siteConfig.clinicName}, Prayagraj`,
