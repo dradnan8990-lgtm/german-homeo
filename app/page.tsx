@@ -8,6 +8,7 @@ import CTASection from '@/components/CTASection';
 import Orbit3D from '@/components/Orbit3D';
 import { EnquirySliderButton } from '@/components/EnquirySliderButton';
 import type { Metadata } from 'next';
+import ShortsRail from '@/components/ShortsRail';
 import HeroVideoShowcase, { type ShowcaseVideo } from '@/components/HeroVideoShowcase';
 import { videos as allVideos, isVideoVisible, formatDuration } from '@/lib/content/videos';
 
@@ -47,7 +48,10 @@ export default function HomePage() {
   return (
     <>
       {/* Hero Section */}
-      <section className="bg-gradient-to-br from-gray-900 via-gray-800 to-green-900 text-white py-12 sm:py-20 px-4 overflow-hidden">
+      <section className="bg-gradient-to-br from-gray-900 via-gray-800 to-green-900 text-white pt-6 pb-12 sm:pt-8 sm:pb-20 px-4 overflow-hidden">
+        <div className="max-w-7xl mx-auto mb-10 sm:mb-14 pb-8 border-b border-white/10">
+          <ShortsRail />
+        </div>
         <div className="max-w-7xl mx-auto grid lg:grid-cols-2 gap-12 items-center">
           <div>
             <div className="inline-flex items-center gap-2 bg-green-700/40 border border-green-600/40 rounded-full px-4 py-1.5 text-sm text-green-300 mb-6">
