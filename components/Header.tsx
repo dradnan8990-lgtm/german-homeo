@@ -69,7 +69,7 @@ export default function Header() {
 
   return (
     <header className="sticky top-0 z-50 border-b border-gray-200 bg-white/95 shadow-sm backdrop-blur">
-      <div className="bg-green-700 px-4 py-1.5 text-xs text-white">
+      <div className="hidden bg-green-700 px-4 py-1.5 text-xs text-white sm:block">
         <div className="mx-auto flex max-w-7xl items-center justify-between gap-4">
           <span className="hidden sm:inline">German Homoeopathic Clinic · Prayagraj (Allahabad)</span>
           <div className="ml-auto flex items-center gap-4">
@@ -93,12 +93,12 @@ export default function Header() {
         </div>
       </div>
 
-      <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6">
+      <div className="mx-auto flex h-14 max-w-7xl items-center justify-between gap-3 px-4 sm:h-16 sm:px-6">
         <Link
           href="/"
           className="flex flex-col leading-tight rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-green-600 focus-visible:ring-offset-2"
         >
-          <span className="text-lg font-bold text-gray-900">Dr Adnan Ahmad</span>
+          <span className="text-base font-bold text-gray-900 sm:text-lg">Dr Adnan Ahmad</span>
           <span className="text-xs font-medium text-green-700">{siteConfig.doctorDegree ? `${siteConfig.doctorDegree} · ` : ''}{siteConfig.clinicName}</span>
         </Link>
 
@@ -203,16 +203,25 @@ export default function Header() {
           </Link>
         </div>
 
+        <div className="flex items-center gap-1.5 lg:hidden">
+        <a
+          href={telHref()}
+          aria-label="Call the clinic"
+          className="grid h-11 w-11 place-items-center rounded-xl bg-green-50 text-green-700 transition-colors hover:bg-green-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-green-600 focus-visible:ring-offset-2"
+        >
+          <Phone className="h-5 w-5" aria-hidden="true" />
+        </a>
         <button
           type="button"
-          className="rounded-md p-2 text-gray-700 transition-colors hover:bg-green-50 hover:text-green-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-green-600 focus-visible:ring-offset-2 lg:hidden"
+          className="grid h-11 w-11 place-items-center rounded-xl text-gray-800 transition-colors hover:bg-green-50 hover:text-green-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-green-600 focus-visible:ring-offset-2 lg:hidden"
           onClick={() => setMobileOpen((value) => !value)}
           aria-label={mobileOpen ? 'Close navigation menu' : 'Open navigation menu'}
           aria-expanded={mobileOpen}
           aria-controls="mobile-navigation"
         >
-          {mobileOpen ? <X className="h-5 w-5" aria-hidden="true" /> : <Menu className="h-5 w-5" aria-hidden="true" />}
+          {mobileOpen ? <X className="h-6 w-6" aria-hidden="true" /> : <Menu className="h-6 w-6" aria-hidden="true" />}
         </button>
+        </div>
       </div>
 
       {mobileOpen && (

@@ -1,30 +1,17 @@
 'use client';
 
-import { ArrowRight, Video } from 'lucide-react';
+import { PhoneCall } from 'lucide-react';
 
-export function EnquirySliderButton() {
-  function handleClick() {
-    window.dispatchEvent(new CustomEvent('open-enquiry-slider'));
-  }
-
+/** Opens the callback slide-in panel (EnquirySlider listens for the event). */
+export function EnquirySliderButton({ label = 'Get a callback' }: { label?: string }) {
   return (
     <button
       type="button"
-      onClick={handleClick}
-      className="group flex items-center justify-center gap-2 rounded-xl bg-green-600 px-6 py-3.5 font-bold text-white shadow-lg shadow-green-950/20 transition-all hover:bg-green-500 hover:shadow-green-900/40 hover:shadow-xl"
+      onClick={() => window.dispatchEvent(new CustomEvent('open-enquiry-slider'))}
+      className="inline-flex min-h-[52px] items-center justify-center gap-2 whitespace-nowrap rounded-xl bg-white px-4 sm:px-5 text-[15px] sm:text-base font-semibold text-gray-900 shadow-sm transition hover:bg-green-50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-green-300 focus-visible:ring-offset-2 focus-visible:ring-offset-gray-900"
     >
-      <span className="relative flex h-7 w-7 items-center justify-center rounded-full bg-white/15">
-        <span className="absolute inset-0 rounded-full bg-green-300/40 animate-[onlinePulse_2s_ease-out_infinite]" />
-        <Video className="relative h-4 w-4" />
-      </span>
-      <span className="flex flex-col items-start leading-tight">
-        <span className="flex items-center gap-1 text-[10px] font-bold uppercase tracking-wider text-green-100">
-          <span className="h-1.5 w-1.5 rounded-full bg-lime-300" />
-          Quick callback
-        </span>
-        <span className="text-sm">Ask the Clinic</span>
-      </span>
-      <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
+      <PhoneCall className="h-5 w-5 text-green-700" aria-hidden="true" />
+      {label}
     </button>
   );
 }

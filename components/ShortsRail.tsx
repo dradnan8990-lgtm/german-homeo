@@ -50,7 +50,7 @@ export default function ShortsRail() {
       <div className="flex items-end justify-between mb-3 gap-4">
         <div>
           <p className="text-xs font-semibold uppercase tracking-[0.18em] text-green-300">Watch &amp; learn</p>
-          <h2 className="text-lg sm:text-xl font-bold text-white">60-second health Shorts by Dr Adnan Ahmad</h2>
+          <h2 className="text-lg sm:text-xl font-bold text-white">60-second health Shorts<span className="hidden sm:inline"> by Dr Adnan Ahmad</span></h2>
         </div>
         <div className="flex items-center gap-2 shrink-0">
           <a

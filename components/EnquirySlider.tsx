@@ -156,19 +156,16 @@ export default function EnquirySlider() {
         <div className="mx-auto flex max-w-xl items-center gap-2">
           <div className="min-w-0 flex-1">
             <div className="flex items-center gap-1.5 text-[10px] font-bold uppercase tracking-[0.12em] text-green-700">
-              <span className="relative flex h-2 w-2">
-                <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-green-400 opacity-75" />
-                <span className="relative inline-flex h-2 w-2 rounded-full bg-green-600" />
-              </span>
-              Online now
+              <span className="inline-flex h-2 w-2 rounded-full bg-green-600" aria-hidden="true" />
+              Prayagraj clinic
             </div>
-            <p className="truncate text-xs font-semibold text-gray-900">Ask about appointment availability</p>
+            <p className="truncate text-xs font-semibold text-gray-900">Book a visit with Dr Adnan Ahmad</p>
           </div>
           <a
             href={whatsappUrl}
             target="_blank"
             rel="noopener noreferrer"
-            aria-label="Start WhatsApp consultation"
+            aria-label="Chat with the clinic on WhatsApp"
             className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-green-100 text-green-700 transition-colors hover:bg-green-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-green-600 focus-visible:ring-offset-2"
           >
             <MessageCircle className="h-5 w-5" aria-hidden="true" />
@@ -179,7 +176,7 @@ export default function EnquirySlider() {
             className="flex h-11 shrink-0 items-center justify-center gap-1.5 rounded-xl bg-green-700 px-3 text-xs font-bold text-white shadow-sm transition-colors hover:bg-green-800 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-green-600 focus-visible:ring-offset-2"
           >
             <CalendarCheck className="h-4 w-4" aria-hidden="true" />
-            Enquire Now
+            Book a visit
           </button>
         </div>
       </div>

@@ -1,11 +1,10 @@
 import Link from 'next/link';
-import { CheckCircle, Star, Phone, MessageCircle, ArrowRight, Shield, Award, Users, Clock } from 'lucide-react';
+import { CheckCircle, Star, MapPin, Phone, MessageCircle, ArrowRight, Shield, Award, Users, Clock } from 'lucide-react';
 import { diseases } from '@/lib/diseases';
 import { blogPosts } from '@/lib/blog-data';
 import { siteConfig } from '@/lib/site-config';
 import { telHref, waHref } from '@/lib/clinic';
 import CTASection from '@/components/CTASection';
-import Orbit3D from '@/components/Orbit3D';
 import { EnquirySliderButton } from '@/components/EnquirySliderButton';
 import type { Metadata } from 'next';
 import ShortsRail from '@/components/ShortsRail';
@@ -48,46 +47,65 @@ export default function HomePage() {
   return (
     <>
       {/* Hero Section */}
-      <section className="bg-gradient-to-br from-gray-900 via-gray-800 to-green-900 text-white pt-6 pb-12 sm:pt-8 sm:pb-20 px-4 overflow-hidden">
-        <div className="max-w-7xl mx-auto mb-10 sm:mb-14 pb-8 border-b border-white/10">
-          <ShortsRail />
-        </div>
-        <div className="max-w-7xl mx-auto grid lg:grid-cols-2 gap-12 items-center">
+      <section aria-labelledby="hero-title" className="relative bg-gradient-to-br from-gray-950 via-gray-900 to-green-950 text-white px-4 pt-8 pb-10 sm:pt-14 sm:pb-16 overflow-hidden">
+        <div aria-hidden="true" className="pointer-events-none absolute -top-40 -right-40 h-96 w-96 rounded-full bg-green-500/10 blur-3xl" />
+        <div className="relative max-w-7xl mx-auto grid lg:grid-cols-[1.05fr_1fr] gap-10 lg:gap-14 items-center">
           <div>
-            <div className="inline-flex items-center gap-2 bg-green-700/40 border border-green-600/40 rounded-full px-4 py-1.5 text-sm text-green-300 mb-6">
-              <Star className="h-4 w-4 fill-green-400 text-green-400" />
-              {siteConfig.clinicName} · Prayagraj (Allahabad)
-            </div>
-            <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold leading-tight mb-4">
-              Homeopathic Doctor in{' '}
-              <span className="text-green-400">Prayagraj (Allahabad)</span>
-            </h1>
-            <p className="text-xl text-gray-300 mb-2 font-medium">Dr Adnan Ahmad{siteConfig.doctorDegree ? ` – ${siteConfig.doctorDegree}` : ''}</p>
-            <p className="text-gray-400 mb-6 leading-relaxed">
-              Dr Adnan Ahmad sees patients at {siteConfig.clinicName} in Prayagraj. A consultation starts with listening to your symptoms, health history and current medicines. We also tell you clearly when you need a medical test, a specialist or urgent hospital care.
+            <p className="inline-flex items-center gap-2 rounded-full border border-green-500/30 bg-green-500/10 px-3 py-1 text-xs sm:text-sm font-medium text-green-200 mb-5">
+              <MapPin className="h-3.5 w-3.5" aria-hidden="true" />
+              {siteConfig.clinicName}
             </p>
-            <div className="flex flex-wrap gap-2 mb-8">
-              {['Skin & Hair', 'Digestive Health', 'Allergies', "Women's Health", 'Child Health'].map((tag) => (
-                <span key={tag} className="bg-white/10 border border-white/20 rounded-full px-3 py-1 text-sm text-gray-300">
-                  {tag}
-                </span>
-              ))}
-            </div>
-            <div className="flex flex-col sm:flex-row gap-3">
-              <a href={waUrl} target="_blank" rel="noopener noreferrer" className="flex items-center justify-center gap-2 bg-green-500 text-white px-6 py-4 rounded-xl font-bold hover:bg-green-400 transition-colors">
-                <MessageCircle className="h-5 w-5" />
-                WhatsApp Consultation
+            <h1 id="hero-title" className="text-[2rem] leading-[1.1] sm:text-5xl lg:text-[3.4rem] font-extrabold tracking-tight mb-4">
+              Homeopathic Doctor in <span className="text-green-400">Prayagraj (Allahabad)</span>
+            </h1>
+            <p className="text-[15px] sm:text-lg text-gray-300 leading-relaxed mb-6 max-w-xl">
+              Unhurried consultations with <strong className="text-white font-semibold">Dr Adnan Ahmad</strong>. Your symptoms, reports and medicines come first, then honest advice on what homeopathy can and cannot do.
+            </p>
+            <div className="grid grid-cols-2 sm:flex sm:flex-wrap gap-3 mb-6">
+              <a href={waUrl} target="_blank" rel="noopener noreferrer" className="col-span-2 sm:col-span-1 inline-flex min-h-[52px] items-center justify-center gap-2 rounded-xl bg-green-500 px-6 font-bold text-gray-950 shadow-lg shadow-green-900/40 transition hover:bg-green-400 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-green-300 focus-visible:ring-offset-2 focus-visible:ring-offset-gray-900">
+                <MessageCircle className="h-5 w-5" aria-hidden="true" />
+                Book on WhatsApp
               </a>
               <EnquirySliderButton />
-              <a href={telHref()} className="flex items-center justify-center gap-2 border-2 border-white/30 text-white px-6 py-4 rounded-xl font-bold hover:border-green-400 hover:text-green-400 transition-colors">
-                <Phone className="h-5 w-5" />
-                {siteConfig.phone}
+              <a href={telHref()} className="inline-flex min-h-[52px] items-center justify-center gap-2 rounded-xl border border-white/25 px-5 font-semibold text-white transition hover:border-green-400 hover:text-green-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-green-300">
+                <Phone className="h-5 w-5" aria-hidden="true" />
+                <span>Call<span className="hidden sm:inline"> {siteConfig.phone}</span></span>
               </a>
             </div>
+            <ul className="flex flex-wrap gap-x-5 gap-y-2 text-sm text-gray-300">
+              {['Your details stay private', 'Reports reviewed at the visit', 'Clear advice on next steps'].map((t) => (
+                <li key={t} className="flex items-center gap-1.5">
+                  <CheckCircle className="h-4 w-4 text-green-400" aria-hidden="true" />
+                  {t}
+                </li>
+              ))}
+            </ul>
           </div>
-          <div className="order-first lg:order-none">
-            {showcaseVideos.length > 0 ? <HeroVideoShowcase videos={showcaseVideos} /> : <Orbit3D />}
+          <div className="hidden lg:block">
+            {showcaseVideos.length > 0 ? (
+              <HeroVideoShowcase videos={showcaseVideos} />
+            ) : (
+              <figure className="relative mx-auto max-w-md">
+                <div className="relative aspect-[4/5] overflow-hidden rounded-3xl ring-1 ring-white/10 shadow-2xl shadow-black/40">
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img src="/images/dr-adnan-ahmad-portrait.webp" alt="Dr Adnan Ahmad, homeopathic doctor at German Homoeopathic Clinic, Prayagraj" width={960} height={1200} className="h-full w-full object-cover" fetchPriority="high" />
+                  <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 via-black/40 to-transparent p-6">
+                    <figcaption>
+                      <p className="text-xl font-bold">Dr Adnan Ahmad</p>
+                      <p className="text-sm text-gray-300">Homeopathic doctor · {siteConfig.clinicName}, Prayagraj</p>
+                    </figcaption>
+                  </div>
+                </div>
+                <div className="absolute -left-6 top-8 hidden xl:flex items-center gap-3 rounded-2xl bg-white px-4 py-3 text-gray-900 shadow-xl">
+                  <Shield className="h-5 w-5 text-green-700" aria-hidden="true" />
+                  <span className="text-sm font-semibold leading-tight">Private,<br />one-to-one visits</span>
+                </div>
+              </figure>
+            )}
           </div>
+        </div>
+        <div className="relative max-w-7xl mx-auto mt-8 sm:mt-14 pt-6 sm:pt-8 border-t border-white/10">
+          <ShortsRail />
         </div>
       </section>
 
