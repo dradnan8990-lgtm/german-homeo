@@ -2,6 +2,8 @@ import { notFound } from 'next/navigation';
 import { ogImage } from '@/lib/og';
 import type { Metadata } from 'next';
 import Link from 'next/link';
+import { ReviewBox, UrgentCareBox, SafetyLine } from '@/components/content/ArticleParts';
+import { liveHref } from '@/lib/content';
 import { Clock, ArrowRight } from 'lucide-react';
 import { getBlogPostBySlug, getAllBlogSlugs, blogPosts } from '@/lib/blog-data';
 import { getDiseaseBySlug } from '@/lib/diseases';
@@ -48,8 +50,24 @@ export async function generateMetadata({ params }: { params: { slug: string } })
   };
 }
 
+/** Wraps runs of <li> in a <ul> so lists are real lists for screen readers. */
+function groupLists(nodes: JSX.Element[]): JSX.Element[] {
+  const out: JSX.Element[] = [];
+  let run: JSX.Element[] = [];
+  const flush = () => {
+    if (run.length) out.push(<ul key={`ul-${out.length}`} className="list-disc pl-6 mb-3">{run}</ul>);
+    run = [];
+  };
+  for (const n of nodes) {
+    if (n.type === 'li') run.push(n);
+    else { flush(); out.push(n); }
+  }
+  flush();
+  return out;
+}
+
 function renderMarkdown(content: string) {
-  return content
+  return groupLists(content
     .split('\n')
     .map((line, i) => {
       // Body headings start at h2: the page already has one h1 (post title)
@@ -67,7 +85,7 @@ function renderMarkdown(content: string) {
       }
       if (line.trim() === '') return <div key={i} className="h-2" />;
       return <p key={i} className="text-gray-700 leading-relaxed mb-2">{line}</p>;
-    });
+    }));
 }
 
 export default function BlogPostPage({ params }: { params: { slug: string } }) {
@@ -113,15 +131,7 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
             </div>
             <h1 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-3 leading-tight">{post.title}</h1>
             <p className="text-gray-600 text-base mb-6 leading-relaxed">{post.excerpt}</p>
-            <div className="flex items-center gap-3 bg-gray-50 border border-gray-200 rounded-xl px-4 py-3 mb-8">
-              <div className="h-10 w-10 bg-green-100 rounded-full flex items-center justify-center shrink-0">
-                <span className="font-bold text-green-700 text-sm">GH</span>
-              </div>
-              <div>
-                <div className="font-semibold text-gray-900 text-sm">{siteConfig.clinicName} editorial team</div>
-                <div className="text-xs text-gray-500">General health information, not a diagnosis or prescription</div>
-              </div>
-            </div>
+            <ReviewBox lang={post.lang === 'hi' ? 'hi' : 'en'} className="mb-8" record={{ author: `${siteConfig.clinicName} editorial team` }} />
             <BlogArticleSchema
               headline={post.title}
               description={post.metaDescription}
@@ -133,6 +143,9 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
             <div className="prose max-w-none">
               {renderMarkdown(post.content)}
             </div>
+
+            <UrgentCareBox lang={post.lang === 'hi' ? 'hi' : 'en'} className="mt-10" moreHref={liveHref('guides', 'when-to-seek-urgent-medical-care')} />
+            <SafetyLine lang={post.lang === 'hi' ? 'hi' : 'en'} className="mt-4" />
 
             {post.faqs && post.faqs.length > 0 && (
               <>

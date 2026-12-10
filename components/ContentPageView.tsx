@@ -3,7 +3,8 @@ import Link from 'next/link';
 import type { Metadata } from 'next';
 import { ChevronRight, AlertTriangle, Info, ShieldAlert, BookOpen } from 'lucide-react';
 import type { Block, ContentPage } from '@/lib/content/types';
-import { contentPath, contentUrl, isIndexable, isLive, resolveRefs, STATUS_LABEL } from '@/lib/content';
+import { contentPath, contentUrl, isIndexable, isLive, liveHref, resolveRefs, STATUS_LABEL } from '@/lib/content';
+import { ReviewBox, ShortAnswer, UrgentCareBox, SafetyLine, ReferencesList, formatDate } from '@/components/content/ArticleParts';
 import { getDiseaseBySlug } from '@/lib/diseases';
 import { getVideo, isVideoVisible } from '@/lib/content/videos';
 
@@ -126,6 +127,7 @@ export default function ContentPageView({ page }: { page: ContentPage }) {
   const otherRelated = resolveOtherRefs(page.related);
   const translations = resolveRefs(Object.values(page.translations ?? {}).filter(Boolean) as string[]);
   const lang = HREFLANG[page.language].replace('-IN', '');
+  const aLang = page.language === 'hi' ? 'hi' : 'en';
   const crumbs = [
     { name: 'Home', url: SITE_URL },
     { name: pillar.name, url: `${SITE_URL}${pillar.href}` },
@@ -158,17 +160,17 @@ export default function ContentPageView({ page }: { page: ContentPage }) {
       <article lang={lang} className={`max-w-4xl mx-auto px-4 py-10 ${lang === "hi" ? "font-hindi-page" : ""}`}>
         <h1 className="text-3xl sm:text-4xl font-bold text-gray-900 leading-tight mb-4">{page.h1}</h1>
 
-        <div className="text-xs text-gray-500 mb-6 flex flex-wrap gap-x-4 gap-y-1">
-          <span>Written by: {page.author}</span>
-          <span>Medically reviewed by: {page.medicalReviewer || (page.type === 'policy' ? 'Not applicable' : 'Pending')}</span>
-          {page.reviewedOn && <span>Reviewed: {page.reviewedOn}</span>}
-          <span>Updated: {page.updatedOn}</span>
-        </div>
+        {page.type === 'policy' ? (
+          <p className="text-xs text-navy-600 mb-6">Updated: {formatDate(page.updatedOn, aLang)}</p>
+        ) : (
+          <ReviewBox
+            lang={aLang}
+            className="mb-6"
+            record={{ author: page.author, medicalReviewer: page.medicalReviewer, reviewedOn: page.reviewedOn, nextReviewDue: page.nextReviewDue, updatedOn: page.updatedOn }}
+          />
+        )}
 
-        <div className="bg-green-50 border border-green-200 rounded-xl p-5 mb-8">
-          <div className="text-xs font-semibold uppercase tracking-wide text-green-800 mb-1">Short answer</div>
-          <p className="text-gray-800 leading-relaxed">{page.summary}</p>
-        </div>
+        <ShortAnswer lang={aLang} className="mb-8"><p>{page.summary}</p></ShortAnswer>
 
         {translations.length > 0 && (
           <p className="text-sm text-gray-600 mb-8">
@@ -206,18 +208,11 @@ export default function ContentPageView({ page }: { page: ContentPage }) {
             </section>
           )}
 
-          {page.sources.length > 0 && (
-            <section>
-              <h2 className="text-xl font-bold text-gray-900 mb-3 flex items-center gap-2"><BookOpen className="h-5 w-5" aria-hidden="true" /> Sources</h2>
-              <ol className="list-decimal pl-6 space-y-1 text-sm text-gray-600">
-                {page.sources.map((s) => (
-                  <li key={s.url}>
-                    <a href={s.url} target="_blank" rel="noopener noreferrer" className="text-green-700 underline">{s.title}</a> — {s.publisher}. Accessed {s.accessed}.
-                  </li>
-                ))}
-              </ol>
-            </section>
-          )}
+          {page.type !== 'policy' && <UrgentCareBox lang={aLang} moreHref={page.slug === 'when-to-seek-urgent-medical-care' ? null : liveHref('guides', 'when-to-seek-urgent-medical-care')} />}
+
+          {page.type !== 'policy' && <SafetyLine lang={aLang} />}
+
+          <ReferencesList sources={page.sources} lang={aLang} />
 
           {(related.length > 0 || otherRelated.length > 0) && (
             <section>

@@ -16,8 +16,12 @@ export interface DiseaseReview {
   indexable: boolean;
   /** Plain, claim-free description used for <meta name="description"> */
   metaDescription: string;
+  /** Only a real, named, registered doctor who actually reviewed the page. */
   reviewedBy?: string;
   reviewedOn?: string;
+  nextReviewDue?: string;
+  /** Who wrote the page. Defaults to the clinic's editorial team. */
+  author?: string;
   riskNote?: string;
 }
 

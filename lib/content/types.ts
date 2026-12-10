@@ -59,6 +59,32 @@ export interface Source {
   accessed: string;
 }
 
+/**
+ * Fixed evidence words (see the article standard): strong, some, little or no reliable evidence.
+ * 'unrated' means nobody has checked the evidence for that row yet; it never shows as a rating.
+ */
+export type EvidenceLevel = 'strong' | 'some' | 'little' | 'unrated';
+
+/** One row of the "Treatment options and evidence" table. */
+export interface TreatmentOption {
+  option: string;
+  /** What it is or when it is used, in one short sentence */
+  detail?: string;
+  evidence: EvidenceLevel;
+  /** URL of the source for the evidence rating (must also be in the page's sources) */
+  sourceUrl?: string;
+}
+
+/** Medical review record shown in the review box. Reviewer and date only when a real review happened. */
+export interface ReviewRecord {
+  author: string;
+  medicalReviewer?: string;
+  reviewedOn?: string;
+  nextReviewDue?: string;
+  /** Last date the facts or sources were checked by the writer (not a medical review) */
+  updatedOn?: string;
+}
+
 export type Block =
   | { type: 'p'; text: string }
   | { type: 'ul'; items: string[] }

@@ -12,11 +12,15 @@
  * no cure claims, no timelines, no named remedies, homeopathy described as an option
  * some people choose alongside standard care.
  */
-import type { Source } from '@/lib/content/types';
+import type { Source, TreatmentOption } from '@/lib/content/types';
 import { SRC, nhsPage } from '@/lib/content/sources';
 
 export interface ConditionGuide {
+  /** 2 to 4 sentences that answer the main question. When missing, the first two sentences of intro are used. */
+  shortAnswer?: string;
   intro: string;
+  /** Rated treatment rows. When missing, standardCare rows show as "Not rated yet". */
+  treatments?: TreatmentOption[];
   whenToSeeDoctor: string[];
   redFlags: string[];
   diagnosis: string[];
