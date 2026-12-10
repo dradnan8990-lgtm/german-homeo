@@ -106,6 +106,21 @@ export const POST_SEO: Record<string, [title: string, description: string]> = {
   'gathiya-rheumatoid-arthritis-homeopathy': ['गठिया और रूमेटाइड आर्थराइटिस में होम्योपैथी | पहले यह जानें', 'रूमेटाइड आर्थराइटिस में जल्दी इलाज क्यों ज़रूरी है, कौन सी जांच होती है और होम्योपैथी के बारे में सच।'],
   'mother-tincture-uses-in-hindi': ['मदर टिंचर क्या है और इसके उपयोग | सावधानियां', 'होम्योपैथिक मदर टिंचर (Q) क्या है, पोटेंसी से कैसे अलग है और इसे लेते समय ज़रूरी सावधानियां।'],
   'kya-homeopathy-safe-hai': ['क्या होम्योपैथी सुरक्षित है? Kya Homeopathy Safe Hai', 'होम्योपैथी कब कम जोखिम वाली है और कब नहीं, और सुरक्षित रहने के आसान तरीके।'],
+  // video-based posts
+  'migraine-vs-headache-difference': ['Migraine vs Headache Difference: Symptoms & Warning Signs', `How to tell a migraine from a tension headache, common triggers and which headaches are urgent. With a short video from ${D}.`],
+  'acidity-and-gas-difference': ['Acidity and Gas Difference: Symptoms, Causes, Relief', `Acidity burns, gas bloats. How to tell them apart, what helps and the warning signs. Video explainer from ${D}.`],
+  'stomach-ache-after-party-oily-food': ['Stomach Ache After a Party or Oily Food: What to Do', 'How to settle an upset stomach after heavy food, what to eat next day and when stomach pain needs a doctor. With a short video.'],
+  'fatty-liver-symptoms-and-grades': ['Fatty Liver Symptoms and Grades 1, 2, 3 Explained', `What fatty liver grades on ultrasound mean, symptoms in men and women, tests and what reverses it. Videos from ${D}.`],
+  'haddi-tod-bukhar-dengue-chikungunya-viral-fever': ['Haddi Tod Bukhar Ke Lakshan: Dengue or Chikungunya?', 'Symptoms of bone-break fever, dengue vs chikungunya, tests, safe painkillers and hospital warning signs. With videos.'],
+  'rheumatoid-arthritis-early-symptoms': ['Rheumatoid Arthritis Symptoms in Females and Males', `Early signs of rheumatoid arthritis, how it differs from osteoarthritis, tests and why early treatment matters. Video from ${D}.`],
+  'types-of-cough-sounds': ['Types of Cough Sounds: Dry, Wet, Barking, Whooping', 'What different cough sounds mean in adults and children, when a cough needs a TB test and when to see a doctor. With videos.'],
+  'child-stomach-pain-when-to-worry': ['Child Stomach Pain: Causes, Home Care, When to Worry', 'Common causes of tummy pain in children, pain around the belly button, home care and red flags. Short video from a Prayagraj doctor.'],
+  'why-do-babies-cry-at-night': ['Why Do Babies Cry at Night Even After Feeding?', `Common reasons babies cry at night, colic, soothing steps and when to see a doctor. Videos from ${D}.`],
+  'hair-fall-reasons-in-male-and-female': ['Hair Fall Reasons in Male and Female: Causes & Tests', `Real reasons for hair fall in men and women, the hair cycle, tests to ask for and when to see a doctor. Videos from ${D}.`],
+  'thyroid-symptoms-in-female': ['Thyroid Symptoms in Female and Male: Hypo vs Hyper', 'Signs of underactive and overactive thyroid in women and men, the TSH test, pregnancy and treatment. With a short video.'],
+  'ear-discharge-causes-and-treatment': ['Ear Discharge Causes and Hearing Loss: When to Worry', 'Why the ear discharges, what not to put in the ear, hearing loss in children and when to see an ENT doctor. With a short video.'],
+  'can-kidney-stone-pass-on-its-own': ['Can a Kidney Stone Pass on Its Own? Size and Time', 'Which stone sizes pass naturally, how long it takes, symptoms, tests and emergency signs. Video explainer from a Prayagraj doctor.'],
+  'internal-and-external-piles-difference': ['Internal and External Piles Difference: Symptoms', `How internal and external piles differ, what helps at home, why bleeding needs a check-up and treatment options. Video from ${D}.`],
 };
 
 /**

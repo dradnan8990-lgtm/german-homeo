@@ -5,10 +5,12 @@ import { safetyPosts } from './safety';
 import { familyPosts } from './family';
 import { conditionPosts } from './conditions';
 import { hindiPosts } from './hindi';
+import { videoPosts } from './video-posts';
 import { POST_SEO, LOCAL_SECTION } from './seo';
 import { DEEP } from './deep';
 
 export { DEEP } from './deep';
+export { POST_CLIPS, type Clip } from './clips';
 
 export { POST_SEO } from './seo';
 
@@ -21,6 +23,7 @@ export const questionPosts: QuestionPost[] = [
   ...familyPosts,
   ...conditionPosts,
   ...hindiPosts,
+  ...videoPosts,
 ];
 
 const FOOTER_EN = `

@@ -7,6 +7,9 @@ import { siteConfig } from '@/lib/site-config';
 import { telHref, waHref } from '@/lib/clinic';
 import { DISCLAIMER } from '@/lib/site-config';
 import CTASection from '@/components/CTASection';
+import BlogClips, { type BlogClip } from '@/components/BlogClips';
+import { blogPosts } from '@/lib/blog-data';
+import { videos as videoLibrary, isVideoVisible } from '@/lib/content/videos';
 import LeadForm from '@/components/LeadForm';
 import FAQSection from '@/components/FAQSection';
 import { FAQSchema, BreadcrumbSchema } from '@/components/StructuredData';
@@ -56,6 +59,15 @@ export default function DiseasePage({ params }: { params: { slug: string } }) {
   const waUrl = waHref(siteConfig.whatsappMessage);
   const guide = getConditionGuide(disease.slug);
   const faqs = guide ? guide.faqs : disease.faqs;
+  // Topic cluster: articles that link to this condition, and their clips (Shorts, or videos visible on the site).
+  const topicPosts = blogPosts.filter((p) => p.relatedDiseases.includes(disease.slug)).slice(0, 8);
+  const topicClips: BlogClip[] = [];
+  for (const c of topicPosts.flatMap((p) => p.clips ?? [])) {
+    if (topicClips.some((x) => x.id === c.id)) continue;
+    const v = videoLibrary.find((x) => x.platformId === c.id);
+    if (c.short) topicClips.push(c);
+    else if (v && isVideoVisible(v)) topicClips.push({ ...c, videoPage: `/videos/${v.slug}` });
+  }
 
   const breadcrumbs = [
     { name: 'Home', url: siteConfig.url },
@@ -249,6 +261,24 @@ export default function DiseasePage({ params }: { params: { slug: string } }) {
                     className="w-full h-full"
                   />
                 </div>
+              </section>
+            )}
+
+            {topicClips.length > 0 && <BlogClips clips={topicClips.slice(0, 4)} />}
+
+            {topicPosts.length > 0 && (
+              <section aria-labelledby="topic-articles">
+                <h2 id="topic-articles" className="text-2xl font-bold text-gray-900 mb-4">{disease.name}: articles and answers</h2>
+                <ul className="grid sm:grid-cols-2 gap-3">
+                  {topicPosts.map((p) => (
+                    <li key={p.slug}>
+                      <Link href={`/blog/${p.slug}`} className="block h-full rounded-xl border border-gray-200 p-4 hover:border-green-400 hover:bg-green-50/50 transition-colors">
+                        <span className="block font-semibold text-gray-900 leading-snug">{p.title}</span>
+                        <span className="mt-1 block text-sm text-gray-500 line-clamp-2">{p.excerpt}</span>
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
               </section>
             )}
 

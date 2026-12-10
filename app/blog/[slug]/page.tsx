@@ -9,6 +9,8 @@ import { telHref, waHref } from '@/lib/clinic';
 import CTASection from '@/components/CTASection';
 import FAQSection from '@/components/FAQSection';
 import { FAQSchema } from '@/components/StructuredData';
+import BlogClips, { type BlogClip } from '@/components/BlogClips';
+import { videos, isVideoVisible } from '@/lib/content/videos';
 
 /** No blog post has a recorded medical review yet. Posts with serious-condition or cure framing are noindexed until rewritten and approved. */
 const NOINDEX_UNTIL_REVIEWED = new Set(['piles-ka-permanent-solution', 'pcos-natural-treatment-guide']);
@@ -64,7 +66,17 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
   const post = getBlogPostBySlug(params.slug);
   if (!post) notFound();
 
-  const relatedPosts = blogPosts.filter((p) => p.slug !== post.slug && p.category === post.category).slice(0, 3);
+  // Topic cluster: posts sharing a disease page rank first, then same category.
+  const score = (p: typeof post) =>
+    p.relatedDiseases.filter((d) => post.relatedDiseases.includes(d)).length * 3 + (p.category === post.category ? 1 : 0);
+  const relatedPosts = blogPosts
+    .filter((p) => p.slug !== post.slug && score(p) >= 1)
+    .sort((a, b) => score(b) - score(a))
+    .slice(0, 5);
+  const clips: BlogClip[] = (post.clips ?? []).map((c) => {
+    const v = videos.find((x) => x.platformId === c.id && isVideoVisible(x));
+    return { ...c, videoPage: v ? `/videos/${v.slug}` : undefined };
+  });
   const relatedDiseasePages = post.relatedDiseases.map((s) => getDiseaseBySlug(s)).filter(Boolean);
 
   return (
@@ -72,7 +84,7 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
       {/* Breadcrumb */}
       <div className="bg-gray-50 border-b border-gray-200">
         <div className="max-w-7xl mx-auto px-4 py-3">
-          <nav className="flex items-center gap-1 text-sm text-gray-500">
+          <nav aria-label="Breadcrumb" className="flex items-center gap-1 text-sm text-gray-500">
             <Link href="/" className="hover:text-green-700 transition-colors">Home</Link>
             <ChevronRight className="h-3.5 w-3.5" />
             <Link href="/blog" className="hover:text-green-700 transition-colors">Blog</Link>
@@ -113,6 +125,7 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
                 <div className="text-xs text-gray-500">Medical review pending · general information, not medical advice</div>
               </div>
             </div>
+            {clips.length > 0 && <BlogClips clips={clips} lang={post.lang} />}
             <div className="prose max-w-none">
               {renderMarkdown(post.content)}
             </div>
@@ -137,6 +150,22 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
                   ))}
                 </div>
               </div>
+            )}
+
+            {relatedPosts.length > 0 && (
+              <nav aria-labelledby="keep-reading" className="mt-8 rounded-xl border border-gray-200 p-5">
+                <h2 id="keep-reading" className="font-bold text-gray-900 mb-3">{post.lang === 'hi' ? 'इस विषय पर और पढ़ें' : 'Keep reading on this topic'}</h2>
+                <ul className="grid sm:grid-cols-2 gap-3">
+                  {relatedPosts.slice(0, 4).map((rp) => (
+                    <li key={rp.slug}>
+                      <Link href={`/blog/${rp.slug}`} className="group flex items-start gap-2 text-sm font-medium text-gray-800 hover:text-green-700">
+                        <ArrowRight className="mt-0.5 h-4 w-4 shrink-0 text-green-600 transition-transform group-hover:translate-x-0.5" aria-hidden="true" />
+                        {rp.title}
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </nav>
             )}
 
             <div className="mt-6 flex flex-wrap gap-2">

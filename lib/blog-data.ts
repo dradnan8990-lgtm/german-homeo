@@ -1,4 +1,4 @@
-import { questionPosts, questionPostContent, POST_SEO, DEEP } from './blog-questions';
+import { questionPosts, questionPostContent, POST_SEO, DEEP, POST_CLIPS, type Clip } from './blog-questions';
 
 export interface BlogPost {
   slug: string;
@@ -19,6 +19,8 @@ export interface BlogPost {
   /** Legal review note (Drugs and Magic Remedies Act) */
   legal?: string;
   faqs?: Array<{ question: string; answer: string }>;
+  /** Clips from the clinic's YouTube channel shown in the post */
+  clips?: Clip[];
 }
 
 const legacyPosts: BlogPost[] = [
@@ -337,6 +339,7 @@ const draftQuestionPosts: BlogPost[] = questionPosts.map((p) => ({
   lang: p.lang ?? 'en',
   legal: p.legal,
   faqs: DEEP[p.slug]?.faqs,
+  clips: POST_CLIPS[p.slug],
 }));
 
 export const blogPosts: BlogPost[] = [...legacyPosts, ...(PREVIEW ? draftQuestionPosts : [])];
