@@ -10,20 +10,20 @@ export const familyPosts: QuestionPost[] = [
     related: [],
     excerpt: 'What pregnant women should know before taking any homeopathic medicine: safety, alcohol, tinctures and the warning signs that need a hospital.',
     body: `## Always tell your obstetrician
-Before you take any medicine in pregnancy, including homeopathic, Ayurvedic or herbal products, tell your obstetrician or midwife.
+Before you take any medicine in pregnancy, like homeopathic, Ayurvedic or herbal products, tell your obstetrician or midwife.
 
 ## What is lower risk and what is not
-- Highly diluted globules are unlikely to harm the baby directly.
+- Highly diluted globules are not likely to harm the baby directly.
 - Mother tinctures and low potencies contain real plant substances. Some plants are unsafe in pregnancy.
 - Liquids made in alcohol should be avoided unless your doctor says otherwise.
 
 ## The real risk: delay
 Pregnancy problems can become serious quickly. Homeopathy must never delay antenatal care, scans, blood tests or urgent treatment.
 
-## Go to hospital immediately for
+## Go to hospital right away for
 - Bleeding from the vagina.
-- Severe headache, blurred vision, or swelling of the face and hands.
-- Severe tummy pain.
+- Very bad headache, blurred vision, or swelling of the face and hands.
+- Very bad tummy pain.
 - Fluid leaking from the vagina.
 - Your baby moving less than usual.
 - Fits, fever or breathing difficulty.`,
@@ -34,19 +34,19 @@ Pregnancy problems can become serious quickly. Homeopathy must never delay anten
     query: 'homeopathy pregnancy nausea',
     category: 'Pregnancy & Breastfeeding',
     related: [],
-    excerpt: 'Nausea and vomiting are common in early pregnancy. Here is what helps, what the evidence says about homeopathy and when vomiting becomes dangerous.',
+    excerpt: 'Nausea and vomiting are common in early pregnancy. Here is what helps, what the proof says about homeopathy and when vomiting becomes dangerous.',
     body: `## It is common
 Nausea and vomiting affect many women in the first trimester and usually settle by around 16 to 20 weeks.
 
 ## What helps
-- Small, frequent meals and dry snacks such as toast or biscuits.
+- Small, often meals and dry snacks such as toast or biscuits.
 - Sipping fluids often rather than large drinks.
 - Ginger may help some women.
 - Rest and avoiding smells that trigger nausea.
 - Your doctor can prescribe safe anti-sickness medicine if needed.
 
 ## Homeopathy
-Evidence that homeopathic medicines help morning sickness is limited. If you choose to try them, tell your obstetrician and avoid alcohol-based liquids.
+Proof that homeopathic medicines help morning sickness is limited. If you choose to try them, tell your obstetrician and avoid alcohol-based liquids.
 
 ## When it is dangerous: hyperemesis gravidarum
 See a doctor urgently if you cannot keep any fluids down for 24 hours, pass very little dark urine, feel dizzy or faint, are losing weight, or vomit blood. You may need fluids in hospital.`,
@@ -71,7 +71,7 @@ See a doctor urgently if you cannot keep any fluids down for 24 hours, pass very
 - Iron tablets can cause constipation. Do not stop them, but tell your doctor.
 
 ## Homeopathy
-Evidence is limited. Tell your obstetrician before you take any product and avoid alcohol-based liquids and tinctures.
+Proof is limited. Tell your obstetrician before you take any product and avoid alcohol-based liquids and tinctures.
 
 ## See a doctor promptly if
 Pain under the ribs on the right, severe headache or vision changes (these can be signs of pre-eclampsia), blood in stool, or severe tummy pain.`,
@@ -84,7 +84,7 @@ Pain under the ribs on the right, severe headache or vision changes (these can b
     related: ['migraine-headache-homeopathy-treatment'],
     excerpt: 'Most pregnancy headaches are harmless, but some are a warning sign of pre-eclampsia. Know the difference before trying any remedy.',
     body: `## Common, harmless causes
-Hormone changes, tiredness, dehydration, hunger, stress and cutting down caffeine can all cause headaches, especially early in pregnancy.
+Hormone changes, tiredness, loss of water from the body, hunger, stress and cutting down caffeine can all cause headaches, mainly early in pregnancy.
 
 ## Warning signs of pre-eclampsia
 Pre-eclampsia is a serious condition with high blood pressure, usually after 20 weeks. Get your blood pressure checked the same day, or go to hospital, if your headache comes with:
@@ -113,7 +113,7 @@ Do not use any remedy to manage headaches that come with the warning signs above
 - Arnica creams and gels contain real plant extract and should not go on broken skin.
 
 ## Arnica around birth
-Some women take homeopathic arnica after birth for bruising or swelling. Evidence that it helps is limited.
+Some women take homeopathic arnica after birth for bruising or swelling. Proof that it helps is limited.
 
 ## What to do
 - Tell your obstetrician or midwife before taking anything.
@@ -129,9 +129,9 @@ Heavy bleeding, fever, severe pain, foul-smelling discharge, a painful swollen l
     query: 'homeopathy during breastfeeding',
     category: 'Pregnancy & Breastfeeding',
     related: [],
-    excerpt: 'Highly diluted homeopathic medicines are unlikely to affect breast milk, but tinctures and alcohol-based liquids need care. Here is what to check.',
+    excerpt: 'Highly diluted homeopathic medicines are not likely to affect breast milk, but tinctures and alcohol-based liquids need care. Here is what to check.',
     body: `## Lower-risk forms
-Highly diluted globules and tablets are unlikely to pass anything significant into breast milk.
+Highly diluted globules and tablets are not likely to pass anything big into breast milk.
 
 ## Take care with
 - Mother tinctures and low potencies, which contain real plant substances.
@@ -164,11 +164,11 @@ Sweet globules are easy to give, and parents like the idea of gentle medicine.
 ## The biggest risk is delay
 Children can become seriously ill quickly. Never use homeopathy instead of medical care for the warning signs below.
 
-## Take your child to a doctor or hospital urgently if
+## Take your child to a doctor or hospital right away if
 - A baby under 3 months has a temperature of 38°C or more.
 - Breathing is fast, noisy or the ribs suck in.
 - Your child is floppy, very sleepy, hard to wake or confused.
-- There are signs of dehydration: very few wet nappies, no tears, sunken eyes.
+- There are signs of loss of water from the body: very few wet nappies, no tears, sunken eyes.
 - There is a rash that does not fade when pressed, a fit, or a stiff neck.`,
   },
   {
@@ -185,12 +185,12 @@ A cough from a cold usually improves within two to three weeks. Antibiotics do n
 - Plenty of fluids and rest.
 - Honey in warm water for children over one year. Never give honey to babies under one year.
 - Saline nose drops for a blocked nose.
-- Keep your child away from smoke, including mosquito coils and agarbattis.
+- Keep your child away from smoke, like mosquito coils and agarbattis.
 
 ## Homeopathy
 Evidence that homeopathic cough products work for children is weak. If you use them, choose globules rather than alcohol-based syrups and tell your child's doctor.
 
-## See a doctor urgently if
+## See a doctor right away if
 - Breathing is fast, difficult or noisy, or the skin between the ribs sucks in.
 - Lips look blue or grey.
 - Coughing fits end in a "whoop" or vomiting.
@@ -215,13 +215,13 @@ Fever usually means the body is fighting an infection. What matters most is how 
 - Do not sponge with cold water.
 
 ## Homeopathy
-There is no reliable evidence that homeopathic products reduce fever. In India, malaria, dengue, typhoid and pneumonia are common causes of fever in children and need proper tests and treatment.
+There is no strong proof that homeopathic products reduce fever. In India, malaria, dengue, typhoid and pneumonia are common causes of fever in children and need proper tests and treatment.
 
 ## See a doctor the same day if
 - Fever lasts more than two days, or keeps coming back.
-- Your child has pain on passing urine, ear pain or a sore throat with difficulty swallowing.
+- Your child has pain on passing urine, ear pain or a sore throat with trouble swallowing.
 
-## Go to hospital immediately if
+## Go to hospital right away if
 - A baby under 3 months has a temperature of 38°C or more.
 - Your child has a fit, a stiff neck, a rash that does not fade, breathing difficulty, is floppy or hard to wake, or shows signs of dehydration.`,
   },
@@ -242,7 +242,7 @@ Not drinking enough, a low-fibre diet, too much milk, holding in stools during t
 - Your doctor may advise a safe stool softener for a while.
 
 ## Homeopathy
-Evidence is limited. If you try it, use globules, not liquids, and keep the doctor informed.
+Proof is limited. If you try it, use globules, not liquids, and keep the doctor informed.
 
 ## See a doctor if
 - Constipation started in the first weeks of life.
@@ -266,7 +266,7 @@ Teething can cause drooling, chewing, swollen gums and fussiness. It does not ca
 - Cuddles and distraction.
 
 ## A warning about teething products
-In 2016–2017, the US FDA warned against homeopathic teething tablets and gels after some were found to contain inconsistent amounts of belladonna, a toxic plant. Avoid teething tablets and numbing gels unless your doctor recommends a specific product.
+In 2016–2017, the US FDA warned against homeopathic teething tablets and gels after some were found to contain inconsistent amounts of belladonna, a toxic plant. Avoid teething tablets and numbing gels unless your doctor suggests a specific product.
 
 ## Never
 - Tie amber or other necklaces around a baby's neck. This is a choking and strangling risk.
@@ -293,7 +293,7 @@ Overtiredness, an irregular routine, screens before bed, hunger, fears, illness,
 - Daytime play outdoors.
 
 ## Homeopathy
-Evidence for homeopathic sleep products in children is limited. Routines work better and are free.
+Proof for homeopathic sleep products in children is limited. Routines work better and are free.
 
 ## See a doctor if your child
 - Snores loudly and seems to stop breathing at night.
@@ -321,10 +321,10 @@ Eczema (atopic dermatitis) causes dry, itchy, inflamed skin. It often runs in fa
 - Avoid known triggers such as perfumed products and woollen clothes.
 
 ## Treatment
-A doctor may prescribe creams to calm flares. Used correctly, they are safe and effective.
+A doctor may prescribe creams to calm flares. Used the right way, they are safe and effective.
 
 ## Homeopathy
-Evidence that homeopathy helps eczema is weak. If you try it, keep the moisturiser routine and any creams your doctor prescribed.
+Proof that homeopathy helps eczema is weak. If you try it, keep the moisturiser routine and any creams your doctor prescribed.
 
 ## See a doctor quickly if
 Skin is weeping, crusted, has blisters or painful sores, or your child has a fever. These can be signs of infection.`,
@@ -342,7 +342,7 @@ Skin is weeping, crusted, has blisters or painful sores, or your child has a fev
 - Food allergy: reactions to foods such as peanuts, egg, milk or shellfish.
 
 ## Anaphylaxis: an emergency
-Call 112 or go to hospital immediately if a child has swelling of the lips or tongue, difficulty breathing, wheeze, hoarse voice, collapse or vomiting after a food or sting.
+Call 112 or go to hospital right away if a child has swelling of the lips or tongue, trouble breathing, wheeze, hoarse voice, collapse or vomiting after a food or sting.
 
 ## Everyday care
 - Reduce dust and mould. Wash bedding in hot water weekly.

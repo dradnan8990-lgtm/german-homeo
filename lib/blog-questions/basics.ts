@@ -1,6 +1,6 @@
 import type { QuestionPost } from './types';
 
-/** Basics, history, evidence and regulation. */
+/** Basics, history, proof and regulation. */
 export const basicsPosts: QuestionPost[] = [
   {
     slug: 'what-is-homeopathy',
@@ -8,7 +8,7 @@ export const basicsPosts: QuestionPost[] = [
     query: 'what is homeopathy',
     category: 'Homeopathy Basics',
     related: [],
-    excerpt: 'Homeopathy is a system of medicine started in Germany in the 1790s. Here is what it is, how its medicines are made, and what the evidence says, in simple words.',
+    excerpt: 'Homeopathy is a system of medicine started in Germany in the 1790s. Here is what it is, how its medicines are made, and what the proof says, in simple words.',
     body: `## The short answer
 Homeopathy is a system of medicine developed by the German doctor Samuel Hahnemann at the end of the 18th century. It uses medicines made by diluting a plant, mineral or other substance again and again, with vigorous shaking at each step.
 
@@ -17,9 +17,9 @@ Homeopathy is a system of medicine developed by the German doctor Samuel Hahnema
 - Potentisation: the starting substance is diluted step by step and shaken. Homeopaths believe this keeps or increases its effect while removing toxicity.
 
 ## How a homeopath works
-A homeopath asks about your main complaint and also about sleep, appetite, mood, what makes symptoms better or worse, and your medical history. Two people with the same diagnosis may be given different medicines.
+A homeopath asks about your main complaint and also about sleep, hunger, mood, what makes symptoms better or worse, and your medical history. Two people with the same diagnosis may be given different medicines.
 
-## What the evidence says
+## What the proof says
 Large reviews, such as the 2015 review by Australia's National Health and Medical Research Council, did not find reliable evidence that homeopathy works better than placebo for any health condition. Many patients still report feeling better, and a careful, unhurried consultation can help in its own right. A responsible homeopath is honest about this and refers you on when you need tests or other treatment.
 
 ## Homeopathy in India
@@ -38,12 +38,12 @@ Homeopaths believe a correctly chosen medicine stimulates the body's own healing
 ## Why scientists are sceptical
 - Many homeopathic medicines are diluted so far that no molecule of the original substance is likely to remain. This happens beyond about 12C.
 - There is no accepted scientific explanation for how such a dilution could have a specific effect.
-- Systematic reviews of trials have found that results are, overall, consistent with a placebo effect.
+- Systematic reviews of trials have found that results are, overall, consistent with a dummy pill effect.
 
 ## Why some people still feel better
 - Many problems, such as colds and mild aches, get better on their own with time.
-- A long consultation, reassurance and lifestyle advice can genuinely help.
-- Symptoms naturally go up and down, so improvement after starting any treatment can be coincidence.
+- A long visit, reassurance and lifestyle advice can genuinely help.
+- Symptoms on its own go up and down, so change for the better after starting any treatment can be coincidence.
 
 ## What this means for you
 If you choose homeopathy, use it alongside proper diagnosis, not instead of it. Agree a review date with your doctor, and get tested or referred if you are not improving.`,
@@ -83,7 +83,7 @@ Samuel Hahnemann (1755–1843) was a German physician who became unhappy with ha
 Hahnemann published his main ideas in 1796 and his key book, the Organon of the Healing Art, in 1810. He later developed the method of diluting and shaking medicines in steps.
 
 ## How homeopathy came to India
-Homeopathy reached India in the 19th century. A frequently told story is that the physician Johann Martin Honigberger treated Maharaja Ranjit Singh in Lahore around 1839. Homeopathy spread through Bengal in the following decades and became popular across the country.
+Homeopathy reached India in the 19th century. A often told story is that the doctor Johann Martin Honigberger treated Maharaja Ranjit Singh in Lahore around 1839. Homeopathy spread through Bengal in the following decades and became popular across the country.
 
 ## Homeopathy in India today
 India has a large number of homeopathic colleges and practitioners. The National Commission for Homoeopathy regulates education and practice, and the Ministry of Ayush funds research through the Central Council for Research in Homoeopathy.`,
@@ -107,7 +107,7 @@ Medicines start from plants, minerals or other substances. For plants, the mater
 The diluted liquid is dropped onto small sugar globules or tablets, or given as liquid drops.
 
 ## How manufacturing is regulated in India
-Manufacturers need a licence under the Drugs and Cosmetics Act, and standards are set in the Homoeopathic Pharmacopoeia of India. Buy from a licensed pharmacy and check the label for the manufacturer, batch number and dates.
+Makers need a licence under the Drugs and Cosmetics Act, and standards are set in the Homoeopathic Pharmacopoeia of India. Buy from a licensed pharmacy and check the label for the maker, batch number and dates.
 
 ## A point to remember
 Mother tinctures and very low dilutions still contain real amounts of the original substance, so they can have real effects and interactions. Use them only as advised by a qualified doctor.`,
@@ -127,7 +127,7 @@ Homeopathic medicines are made from plants (for example onion or chamomile), min
 - Liquids and mother tinctures: usually alcohol and water.
 
 ## Why this matters to you
-- Diabetes: a few globules contain very little sugar, but frequent doses add up. Ask your doctor about alternatives such as drops in water.
+- Diabetes: a few globules contain very little sugar, but often doses add up. Ask your doctor about other choices such as drops in water.
 - Lactose intolerance: tablets may contain lactose.
 - Alcohol: liquids can contain a high percentage of alcohol. This matters for children, pregnancy, people avoiding alcohol for religious or health reasons, and people taking medicines such as metronidazole or disulfiram, which react badly with alcohol.
 
@@ -142,7 +142,7 @@ In high dilutions such as 30C, almost certainly none of the original substance r
     related: [],
     excerpt: 'A homeopathy doctor in India holds a BHMS or higher degree and must be registered. Here is what they study, what they can do and what they should not do.',
     body: `## Training
-In India, a homeopathic doctor usually holds a BHMS degree (Bachelor of Homoeopathic Medicine and Surgery). The course runs about five and a half years including a one-year internship, and covers anatomy, physiology, pathology and medicine as well as homeopathy. Some go on to an MD (Hom).
+In India, a homeopathic doctor usually holds a BHMS degree (Bachelor of Homoeopathic Medicine and Surgery). The course runs about five and a half years like a one-year internship, and covers anatomy, physiology, pathology and medicine as well as homeopathy. Some go on to an MD (Hom).
 
 ## Registration
 To practise, a homeopath must be registered with the state board or council of homoeopathy, or on the central register. You can ask to see the registration number.
@@ -162,25 +162,25 @@ Read our guide on how to check a homeopathic doctor's registration before you bo
   },
   {
     slug: 'what-happens-in-homeopathy-treatment',
-    title: 'What Is Homeopathy Treatment Like? Your First Consultation, Step by Step',
+    title: 'What Is Homeopathy Treatment Like? Your First Visit, Step by Step',
     query: 'what is homeopathy treatment',
     category: 'Homeopathy Basics',
     related: [],
-    excerpt: 'A homeopathy consultation is usually longer than a typical clinic visit. Here is what you will be asked, how medicines are given, and how follow-ups work.',
+    excerpt: 'A homeopathy visit is usually longer than a typical clinic visit. Here is what you will be asked, how medicines are given, and how follow-ups work.',
     body: `## Before the visit
 Bring your reports, prescriptions and a list of every medicine you take. A short symptom diary for a week helps a lot. Our free first-visit checklist has a printable template.
 
-## During the first consultation
+## During the first visit
 - Your main complaint: when it started, how it feels, what makes it better or worse.
-- Your general health: sleep, appetite, digestion, energy, stress, periods for women.
+- Your general health: sleep, hunger, digestion, energy, stress, periods for women.
 - Your history: past illnesses, family history, current medicines.
-- An examination where needed, and a check of any reports.
+- An check-up where needed, and a check of any reports.
 
 ## The prescription
 You may be given globules, tablets or drops, with clear instructions on how often to take them and for how long.
 
 ## Follow-ups
-Follow-up visits check what has changed. A good doctor agrees with you in advance what improvement to look for and by when, and what happens if it does not come.
+Follow-up visits check what has changed. A good doctor agrees with you in advance what change for the better to look for and by when, and what happens if it does not come.
 
 ## When you will be referred
 If your symptoms suggest something that needs tests, a specialist or hospital care, you should be told clearly and promptly.`,
@@ -191,15 +191,15 @@ If your symptoms suggest something that needs tests, a specialist or hospital ca
     query: 'why homeopathy',
     category: 'Homeopathy Basics',
     related: [],
-    excerpt: 'People choose homeopathy for gentle medicines, long consultations and personal attention. Here are the real reasons, and the limits you should know.',
+    excerpt: 'People choose homeopathy for gentle medicines, long visits and personal attention. Here are the real reasons, and the limits you should know.',
     body: `## Common reasons people give
-- Longer consultations where they feel listened to.
-- Medicines that are easy to take, including for children.
+- Longer visits where they feel listened to.
+- Medicines that are easy to take, like for children.
 - A wish to try something different for long-standing, non-urgent problems.
 - Family tradition and trust in a particular doctor.
 
 ## What homeopathy is not good for
-- Emergencies such as heart attack, stroke, severe asthma attack, serious injury or heavy bleeding.
+- Emergencies such as heart attack, stroke, very bad asthma attack, serious injury or heavy bleeding.
 - Serious infections such as tuberculosis, malaria, pneumonia or meningitis.
 - Conditions that need surgery, or cancer treatment.
 - Situations where a delay in effective treatment could cause harm.
@@ -226,7 +226,7 @@ High-quality scientific reviews have not shown that homeopathic medicines work b
 In Hindi it is written होम्योपैथी (homyopaithi), and homeopathic medicine is होम्योपैथिक दवा.
 
 ## Related words
-- Homeopath: a practitioner of homeopathy.
+- Homeopath: a doctor of homeopathy.
 - Remedy: the usual word for a homeopathic medicine.
 - Potency: the strength or dilution level, such as 30C or 200C.
 - Mother tincture: the concentrated starting liquid, written Q or Ø.`,
@@ -237,17 +237,17 @@ In Hindi it is written होम्योपैथी (homyopaithi), and homeopa
     query: 'is homeopathy effective',
     category: 'Evidence & Regulation',
     related: [],
-    excerpt: 'Major scientific reviews have not found reliable evidence that homeopathy works better than placebo. Here is what that means for patients.',
+    excerpt: 'Major scientific reviews have not found strong proof that homeopathy works better than a dummy pill. Here is what that means for patients.',
     body: `## What the major reviews found
 - Australia's National Health and Medical Research Council reviewed the evidence in 2015 and found no reliable evidence that homeopathy is effective for any health condition.
 - The UK's House of Commons Science and Technology Committee reached a similar conclusion in 2010.
-- A widely cited 2005 analysis in The Lancet concluded that effects of homeopathy were compatible with placebo.
+- A widely cited 2005 analysis in The Lancet concluded that effects of homeopathy were compatible with dummy pill.
 
 ## What supporters say
-Homeopathy organisations argue that trials do not suit individualised prescribing and point to some positive studies. Most independent scientists consider the overall evidence weak.
+Homeopathy organisations argue that trials do not suit individualised prescribing and point to some positive studies. Most outside scientists consider the overall proof weak.
 
 ## Why patients report feeling better
-Natural recovery, the placebo effect, a long and caring consultation and lifestyle changes can all make people feel better, whatever the medicine.
+Natural recovery, the dummy-pill effect, a long and caring visit and lifestyle changes can all make people feel better, whatever the medicine.
 
 ## What this means in practice
 - Never use homeopathy instead of effective treatment for a serious or worsening condition.
@@ -256,13 +256,13 @@ Natural recovery, the placebo effect, a long and caring consultation and lifesty
   },
   {
     slug: 'is-homeopathy-scientifically-proven',
-    title: 'Is Homeopathy Scientifically Proven? The Evidence Explained Simply',
+    title: 'Is Homeopathy Scientifically Proven? The Proof Explained Simply',
     query: 'is homeopathy scientifically proven',
     category: 'Evidence & Regulation',
     related: [],
-    excerpt: 'No. Homeopathy has not been scientifically proven to work beyond placebo, and its proposed mechanism conflicts with basic chemistry. Here is why.',
+    excerpt: 'No. Homeopathy has not been scientifically proven to work better than a dummy pill, and its proposed mechanism conflicts with basic chemistry. Here is why.',
     body: `## Two separate questions
-- Does it work in trials? Systematic reviews have not found reliable evidence of benefit beyond placebo.
+- Does it work in trials? Systematic reviews have not found strong proof of benefit better than a dummy pill.
 - How would it work? There is no accepted scientific mechanism for medicines so dilute that none of the original substance remains.
 
 ## The dilution problem
@@ -283,11 +283,11 @@ The Central Council for Research in Homoeopathy funds studies in India. When rea
     excerpt: 'Many scientists call homeopathy pseudoscience because its ideas conflict with chemistry and trials do not show clear benefit. Here is the reasoning.',
     body: `## The main criticisms
 - Its central claims, that extreme dilution increases strength and that "like cures like", are not supported by physics or chemistry.
-- High-quality trials, taken together, do not show effects beyond placebo.
+- High-quality trials, taken together, do not show effects better than a dummy pill.
 - Positive results often come from small or poorly designed studies.
 
 ## What "pseudoscience" means
-The word describes ideas presented as scientific that do not meet scientific standards of evidence and testing. Many scientific bodies apply it to homeopathy.
+The word describes ideas presented as scientific that do not meet scientific standards of proof and testing. Many scientific bodies apply it to homeopathy.
 
 ## The other side
 Supporters say homeopathy is a holistic system that standard trials do not capture well, and many patients value it. These views are sincerely held but have not changed the overall scientific verdict.
@@ -327,7 +327,7 @@ The German debate reflects the scientific view that evidence for homeopathy is w
 In most countries, homeopathic medicines remain legal. What has changed is public funding and rules about advertising.
 
 ## Examples
-- United Kingdom: NHS England stopped funding homeopathy prescriptions in 2017, after a review found no clear evidence of benefit.
+- United Kingdom: NHS England stopped funding homeopathy prescriptions in 2017, after a review found no clear proof of benefit.
 - France: the national health insurance stopped reimbursing homeopathic medicines in 2021.
 - Germany: proposals to end statutory insurance coverage have been debated since 2024.
 - Australia: the national health research council's 2015 review found no reliable evidence of effectiveness.
@@ -347,7 +347,7 @@ The moves in other countries come from the evidence review, not from homeopathy 
     related: [],
     excerpt: 'The WHO does not "approve" homeopathy as a treatment. It has warned against using homeopathy for serious diseases. Here is the context.',
     body: `## The WHO does not approve treatments this way
-The World Health Organization does not issue approvals for systems of medicine. It works on traditional and complementary medicine policy, including safety and regulation.
+The World Health Organization does not issue approvals for systems of medicine. It works on traditional and extra medicine policy, like safety and regulation.
 
 ## Its warning on serious diseases
 In 2009, WHO officials warned that homeopathy should not be used for serious illnesses such as HIV, tuberculosis, malaria, influenza and diarrhoea in infants. That warning still matters today.
@@ -364,18 +364,18 @@ For serious infections, children with diarrhoea or dehydration, and any emergenc
     query: 'homeopathy worked for me reddit',
     category: 'Evidence & Regulation',
     related: [],
-    excerpt: 'Online stories of homeopathy working are real experiences, but they cannot show the medicine caused the improvement. Here is how to read them.',
+    excerpt: 'Online stories of homeopathy working are real experiences, but they cannot show the medicine caused the change for the better. Here is how to read them.',
     body: `## Why stories are convincing
 A personal story is vivid and easy to relate to. It often describes a long problem that finally got better after starting homeopathy.
 
 ## Why stories can mislead
 - Natural course: many conditions improve on their own or come and go.
-- Regression to the mean: people often start a new treatment when symptoms are at their worst, so improvement is likely anyway.
+- Regression to the mean: people often start a new treatment when symptoms are at their worst, so change for the better is likely anyway.
 - Other changes: diet, stress, sleep or other medicines may have changed at the same time.
 - Silent failures: people whose treatment did not work are less likely to post.
 
 ## How to use stories well
-Use them to come up with questions for your doctor, not to make treatment decisions. Ask what the evidence is, what a realistic outcome looks like, and when you should switch approach.
+Use them to come up with questions for your doctor, not to make treatment decisions. Ask what the proof is, what a realistic outcome looks like, and when you should switch approach.
 
 ## On our site
 We do not publish patient testimonials as proof of results, and we do not show ratings we cannot verify.`,
@@ -392,7 +392,7 @@ We do not publish patient testimonials as proof of results, and we do not show r
 - Electro-homeopathy (also called electropathy) was developed by Count Cesare Mattei in Italy in the 19th century. Despite the name, it does not use electricity.
 
 ## Recognition in India
-Homeopathy is regulated under the National Commission for Homoeopathy Act 2020, and its practitioners need a recognised degree such as BHMS and registration. Electro-homeopathy is not part of that recognised system. Courts and government orders have discussed its status over the years, so check the current position before relying on any electro-homeopathy qualification.
+Homeopathy is regulated under the National Commission for Homoeopathy Act 2020, and its doctors need a recognised degree such as BHMS and registration. Electro-homeopathy is not part of that recognised system. Courts and government orders have discussed its status over the years, so check the current position before relying on any electro-homeopathy qualification.
 
 ## What to check when you see a doctor
 - Ask for the degree (for example BHMS or MD Hom) and the registration number.
@@ -407,7 +407,7 @@ Homeopathy is regulated under the National Commission for Homoeopathy Act 2020, 
     related: [],
     excerpt: 'In general, homeopathic doctors in India may not prescribe allopathic medicines or perform surgery, with limited state exceptions. Here is what the rules say.',
     body: `## The general rule
-In India, a doctor is generally allowed to practise only the system of medicine they are qualified and registered in. The Supreme Court has held that practising another system without the right qualification can amount to negligence.
+In India, a doctor is usually allowed to practise only the system of medicine they are qualified and registered in. The Supreme Court has held that practising another system without the right qualification can amount to negligence.
 
 ## State exceptions
 Some states have issued rules allowing homeopathic doctors who complete a specified course to prescribe a limited list of allopathic medicines. These rules vary by state and change over time, so ask your doctor what applies to them.

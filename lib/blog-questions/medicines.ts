@@ -10,7 +10,7 @@ export const medicinePosts: QuestionPost[] = [
     related: [],
     excerpt: 'Three systems, three different ideas about illness and medicine. A clear side-by-side comparison, and how to use them safely together.',
     body: `## Allopathy (modern medicine)
-Based on biology, chemistry and clinical trials. Diagnosis uses examination and tests. Treatments include medicines, surgery and vaccines, tested for safety and effect.
+Based on biology, chemistry and clinical trials. Diagnosis uses check-up and tests. Treatments include medicines, surgery and vaccines, tested for safety and effect.
 
 ## Ayurveda
 A traditional Indian system based on balance of the three doshas (vata, pitta, kapha). Uses herbs, minerals, diet, routine and therapies such as panchakarma. Herbal medicines contain real active substances and can have side effects and interactions.
@@ -19,9 +19,9 @@ A traditional Indian system based on balance of the three doshas (vata, pitta, k
 Developed in Germany in the 1790s. Uses highly diluted medicines chosen on the principle of "like cures like" and the patient's whole symptom picture.
 
 ## How they differ in practice
-- Evidence: modern medicine has the strongest evidence base. Evidence for homeopathy is weak overall. Evidence for Ayurveda varies by treatment.
+- Proof: modern medicine has the strongest proof base. Proof for homeopathy is weak overall. Proof for Ayurveda varies by treatment.
 - Emergencies and surgery: only modern medicine is suited to these.
-- Safety: Ayurvedic and herbal products may contain active or even toxic ingredients if poorly made. Diluted homeopathic medicines are unlikely to cause direct harm, but delaying effective treatment can.
+- Safety: Ayurvedic and herbal products may contain active or even toxic ingredients if poorly made. Diluted homeopathic medicines are not likely to cause direct harm, but delaying effective treatment can.
 
 ## Using more than one
 Tell every doctor about every medicine you take. Never stop a prescribed medicine without asking the doctor who prescribed it.`,
@@ -51,17 +51,17 @@ Some shop products mix the words "herbal", "Ayurvedic" and "homeopathic". Read t
     query: 'can i take homeopathy and allopathic medicine together',
     category: 'Taking Other Medicines',
     related: [],
-    excerpt: 'Most people can take homeopathic medicines alongside their regular medicines, but there are important exceptions. Here are the rules that keep you safe.',
+    excerpt: 'Most people can take homeopathic medicines along with their regular medicines, but there are important exceptions. Here are the rules that keep you safe.',
     body: `## The main rule
 Never stop or reduce medicine prescribed by your doctor because you have started homeopathy. Stopping medicines for blood pressure, diabetes, thyroid, epilepsy, asthma, heart disease or mental health can be dangerous.
 
 ## Are there interactions?
-- Highly diluted medicines such as 30C are very unlikely to interact chemically with other medicines.
-- Mother tinctures and low dilutions contain real amounts of plant substances and can interact. For example, hawthorn (Crataegus) can affect heart and blood pressure medicines.
+- Highly diluted medicines such as 30C are very not likely to react chemically with other medicines.
+- Mother tinctures and low dilutions contain real amounts of plant substances and can react. For example, hawthorn (Crataegus) can affect heart and blood pressure medicines.
 - Liquids made in alcohol can react with medicines such as metronidazole or disulfiram.
 
 ## Practical tips
-- Keep a written list of everything you take, including homeopathic, Ayurvedic and herbal products.
+- Keep a written list of everything you take, like homeopathic, Ayurvedic and herbal products.
 - Show it to every doctor and pharmacist.
 - Many homeopaths suggest a gap of about 30 minutes between homeopathic and other medicines. Follow your own doctor's advice.
 
@@ -79,7 +79,7 @@ Pregnancy, young children, older people on many medicines, and anyone on blood t
 Many families in India use both systems. There is no rule that forbids taking them together.
 
 ## Why caution is needed
-- Ayurvedic medicines often contain active herbs and sometimes metals, which can have side effects and interact with modern medicines.
+- Ayurvedic medicines often contain active herbs and sometimes metals, which can have side effects and react with modern medicines.
 - Taking several products at once makes it hard to know which one is helping or causing a problem.
 - Some products from unlicensed sellers have been found to contain undeclared ingredients.
 
@@ -100,11 +100,11 @@ Many families in India use both systems. There is no rule that forbids taking th
 Homeopathy does not treat or cure cancer. Delaying or stopping cancer treatment can cost lives. Any clinic that says otherwise should be avoided.
 
 ## Supportive care questions
-Some patients ask about homeopathy for side effects such as nausea, mouth sores or tiredness. Evidence is limited. Proven supportive treatments exist for many of these, so ask your cancer team first.
+Some patients ask about homeopathy for side effects such as nausea, mouth sores or tiredness. Proof is limited. Proven supportive treatments exist for many of these, so ask your cancer team first.
 
 ## Talk to your oncologist before taking anything
-- Herbal products, mother tinctures and some supplements can interact with chemotherapy or affect liver and kidney function.
-- Alcohol-based liquids may not be suitable.
+- Herbal products, mother tinctures and some supplements can react with chemotherapy or affect liver and kidney function.
+- Alcohol-based liquids may not be right.
 - Your team needs a full list of everything you take.
 
 ## Get urgent help for
@@ -116,19 +116,19 @@ Fever during chemotherapy (this can be a medical emergency), bleeding, severe vo
     query: 'homeopathy mother tincture for heart',
     category: 'Taking Other Medicines',
     related: [],
-    excerpt: 'Mother tinctures sold "for the heart" contain real plant substances that can interact with heart medicines. Read this before you take one.',
+    excerpt: 'Mother tinctures sold "for the heart" contain real plant substances that can react with heart medicines. Read this before you take one.',
     body: `## Why heart tinctures need care
-Mother tinctures are concentrated plant extracts, not high dilutions. A tincture such as Crataegus (hawthorn) contains active compounds that can affect heart rate and blood pressure, and may interact with medicines such as digoxin and blood pressure tablets.
+Mother tinctures are concentrated plant extracts, not high dilutions. A tincture such as Crataegus (hawthorn) contains active compounds that can affect heart rate and blood pressure, and may react with medicines such as digoxin and blood pressure tablets.
 
 ## Do not self-treat heart symptoms
-- Chest pain, pressure or tightness, especially with sweating, breathlessness or pain spreading to the arm or jaw, can be a heart attack. Call 112 now.
-- Palpitations with dizziness or fainting need urgent assessment.
-- Breathlessness on lying flat or swollen legs need a doctor soon.
+- Chest pain, pressure or tightness, mainly with sweating, short breath or pain spreading to the arm or jaw, can be a heart attack. Call 112 now.
+- Palpitations with dizziness or fainting need urgent check-up.
+- Short breath on lying flat or swollen legs need a doctor soon.
 
 ## If you already take a heart tincture
 - Tell your cardiologist and show them the bottle.
 - Do not stop your heart medicines.
-- Report any dizziness, slow pulse or fainting immediately.
+- Report any dizziness, slow pulse or fainting right away.
 
 ## Our approach
 We do not offer homeopathy as a replacement for cardiac care. We work alongside your cardiologist and refer urgently when needed.`,
@@ -141,7 +141,7 @@ We do not offer homeopathy as a replacement for cardiac care. We work alongside 
     related: ['liver-issues-homeopathy-treatment'],
     excerpt: 'There is no proof alcohol "cancels" homeopathic medicine, but alcohol harms many of the problems people seek help for. Here is the practical advice.',
     body: `## Does alcohol stop homeopathy working?
-There is no reliable evidence either way. Many homeopathic liquids are themselves made in alcohol.
+There is no strong proof either way. Many homeopathic liquids are themselves made in alcohol.
 
 ## Why many doctors still advise avoiding it
 - Alcohol worsens acidity, liver problems, sleep, anxiety, skin conditions such as psoriasis, gout and many others.
@@ -157,7 +157,7 @@ Tell your doctor honestly how much and how often. If you find it hard to cut dow
   },
   {
     slug: 'how-to-take-homeopathic-pills',
-    title: 'How to Take Homeopathic Pills Correctly: A Simple Guide',
+    title: 'How to Take Homeopathic Pills The right way: A Simple Guide',
     query: 'homeopathic pills how to take',
     category: 'How to Take Homeopathic Medicine',
     related: [],
@@ -195,10 +195,10 @@ Keep all medicines out of reach. Sweet globules can look like sweets to a child.
 Most homeopaths ask patients to take medicine with a clean mouth, about 15 to 30 minutes before or after eating or drinking anything other than water.
 
 ## Empty stomach?
-An empty stomach is not essential for most homeopathic medicines. A morning dose before breakfast is simply an easy routine to remember.
+An empty stomach is not needed for most homeopathic medicines. A morning dose before breakfast is simply an easy routine to remember.
 
 ## Drinking water
-Plain water before or after a dose is generally fine. If your doctor asked you to dissolve drops in water, use clean drinking water.
+Plain water before or after a dose is usually fine. If your doctor asked you to dissolve drops in water, use clean drinking water.
 
 ## Is this proven?
 These timing rules are traditional. There is little research on them. Taking your medicine regularly matters more than the exact minute.
@@ -220,7 +220,7 @@ Dry globules and tablets can usually be carried in hand luggage. Keep them in th
 Liquid medicines and mother tinctures count as liquids. On international flights, security rules usually limit liquids in hand luggage to small containers. Medicines may be allowed in larger amounts with a prescription, but check your airline and airport rules before you travel.
 
 ## Airport scanners
-There is no good evidence that X-ray scanners affect homeopathic medicines. If you are worried, you can ask for a hand check, but security staff decide.
+There is no good proof that X-ray scanners affect homeopathic medicines. If you are worried, you can ask for a hand check, but security staff decide.
 
 ## Practical tips
 - Carry a copy of your prescription.
@@ -245,7 +245,7 @@ Globules are sold in sizes such as No. 10, 20, 30 and 40. Higher numbers are big
 Some medicines come as lactose tablets or sugar powders. These carry the medicine in the same way.
 
 ## Safety points
-- People with diabetes should ask about sugar content if doses are frequent.
+- People with diabetes should ask about sugar content if doses are often.
 - People with lactose intolerance should ask about tablets.
 - Keep globules sealed and away from strong smells, heat and sunlight.
 - Never take plain globules sold as "medicine" from an unknown seller.`,
@@ -256,14 +256,14 @@ Some medicines come as lactose tablets or sugar powders. These carry the medicin
     query: 'homeopathy sugar medicine in hindi',
     category: 'How to Take Homeopathic Medicine',
     related: [],
-    excerpt: 'People with diabetes often worry about the sugar in homeopathic globules. Here is how much sugar is involved and what alternatives exist.',
+    excerpt: 'People with diabetes often worry about the sugar in homeopathic globules. Here is how much sugar is involved and what other choices exist.',
     body: `## How much sugar?
-A few small globules contain a very small amount of sugar, much less than a teaspoon. For most people with diabetes, occasional doses have little effect on blood sugar.
+A few small globules contain a very small amount of sugar, much less than a teaspoon. For most people with diabetes, now-and-then doses have little effect on blood sugar.
 
 ## When it adds up
-Frequent doses through the day, sugar powders or syrups can add up. Count them as part of your daily sugar intake if you take a lot.
+Often doses through the day, sugar powders or syrups can add up. Count them as part of your daily sugar intake if you take a lot.
 
-## Alternatives to ask about
+## Other choices to ask about
 - Liquid drops in water.
 - Smaller numbers of globules per dose.
 
@@ -303,7 +303,7 @@ Your doctor should choose the form that suits your age, health and preferences. 
     body: `## Basic storage rules
 - Keep medicines in their original, labelled bottle with the cap closed.
 - Store in a cool, dry place away from direct sunlight.
-- Keep away from strong smells such as perfume, camphor and essential oils. This is a traditional instruction.
+- Keep away from strong smells such as perfume, camphor and needed oils. This is a traditional instruction.
 - Do not move medicines between bottles. You lose the label and batch details.
 
 ## Containers
@@ -313,7 +313,7 @@ Glass bottles are traditional. If you buy plastic, use bottles meant for medicin
 Avoid leaving medicines in a parked car, near a stove or in a sunny window.
 
 ## Children and pets
-Keep all medicines, including homeopathic ones, out of reach. Liquids may contain a lot of alcohol, which is dangerous for a small child.
+Keep all medicines, like homeopathic ones, out of reach. Liquids may contain a lot of alcohol, which is dangerous for a small child.
 
 ## When to throw away
 If the globules change colour, become sticky, smell unusual, or the liquid looks cloudy or has particles, do not use it.`,
@@ -335,7 +335,7 @@ Potency is the dilution level of a homeopathic medicine. Homeopaths believe that
 - LM or Q (fifty-millesimal): diluted 1 in 50,000 at each step.
 
 ## A sense of scale
-At 12C, the original substance has been diluted by a factor of 10 to the power of 24. Beyond this point, it is unlikely that even one molecule of the original substance remains.
+At 12C, the original substance has been diluted by a factor of 10 to the power of 24. Beyond this point, it is not likely that even one molecule of the original substance remains.
 
 ## Who chooses the potency?
 Choosing potency is part of the prescription. Do not change potency or repeat high potencies on your own.`,
@@ -354,7 +354,7 @@ Choosing potency is part of the prescription. Do not change potency or repeat hi
 Both are far beyond the point where any original molecule is likely to remain.
 
 ## How homeopaths use them
-Many homeopaths use lower potencies such as 30C for frequent doses and higher potencies such as 200C for less frequent doses. Practices differ widely between homeopaths.
+Many homeopaths use lower potencies such as 30C for often doses and higher potencies such as 200C for less often doses. Practices differ widely between homeopaths.
 
 ## Common mistakes
 - Buying 200C because "higher must be stronger".
@@ -414,7 +414,7 @@ Some homeopaths prescribe mother tinctures in drops, often in water, for particu
     query: 'homeopathy mother tincture dosage',
     category: 'Potency & Mother Tincture',
     related: [],
-    excerpt: 'There is no universal safe dose for mother tinctures. Here is why the dose must come from your doctor, and how to measure it correctly.',
+    excerpt: 'There is no universal safe dose for mother tinctures. Here is why the dose must come from your doctor, and how to measure it the right way.',
     body: `## Why there is no single dose
 Each mother tincture comes from a different plant with different active compounds. The right amount depends on the tincture, your age, weight, health and other medicines.
 

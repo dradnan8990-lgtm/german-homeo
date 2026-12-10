@@ -29,8 +29,8 @@ export const questionPosts: QuestionPost[] = [
 const FOOTER_EN = `
 ## Before you decide
 - Keep taking any medicine your doctor has prescribed. Do not stop or change it without asking them.
-- Tell every doctor you see about all the medicines you take, including homeopathic, Ayurvedic and herbal ones.
-- Emergency signs such as chest pain, severe breathlessness, fainting, heavy bleeding or a fit need hospital care now: call 112.
+- Tell every doctor you see about all the medicines you take, like homeopathic, Ayurvedic and herbal ones.
+- Emergency signs such as chest pain, very bad short breath, fainting, heavy bleeding or a fit need hospital care now: call 112.
 
 This article is general information, not a diagnosis or prescription.`;
 

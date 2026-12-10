@@ -1,6 +1,6 @@
 import type { QuestionPost } from './types';
 
-/** Diet, precautions, side effects, expiry and buying. */
+/** Diet, safety steps, side effects, expiry and buying. */
 export const safetyPosts: QuestionPost[] = [
   {
     slug: 'coffee-and-homeopathic-medicine',
@@ -8,16 +8,16 @@ export const safetyPosts: QuestionPost[] = [
     query: 'can i drink coffee with homeopathic medicine',
     category: 'Diet & Precautions',
     related: [],
-    excerpt: 'Many homeopaths tell patients to avoid coffee. Is there evidence? Here is where the rule came from and what to do in practice.',
+    excerpt: 'Many homeopaths tell patients to avoid coffee. Is there proof? Here is where the rule came from and what to do in practice.',
     body: `## Where the rule comes from
 Traditional homeopathy teaches that strong substances such as coffee, camphor and mint may "antidote" or weaken homeopathic medicines. Some homeopaths follow this strictly and others do not.
 
-## What the evidence says
+## What the proof says
 There is no good-quality research showing that coffee stops homeopathic medicines working.
 
 ## Practical advice
 - Follow the advice your own doctor gives you.
-- If you are asked to avoid coffee, keep at least 30 minutes between coffee and your dose as a sensible middle path, if your doctor agrees.
+- If you are asked to avoid coffee, keep at least 30 minutes between coffee and your dose as a wise middle path, if your doctor agrees.
 - Coffee can worsen acidity, palpitations, anxiety and poor sleep, whatever treatment you take.
 
 ## Stopping coffee suddenly
@@ -29,12 +29,12 @@ If you drink a lot, cutting down suddenly can cause headaches and tiredness for 
     query: 'onion with homeopathic medicine',
     category: 'Diet & Precautions',
     related: [],
-    excerpt: 'Patients are often told to avoid raw onion and garlic during homeopathy. Here is the reasoning, the evidence and a practical approach.',
+    excerpt: 'Patients are often told to avoid raw onion and garlic during homeopathy. Here is the reasoning, the proof and a practical approach.',
     body: `## The traditional advice
 Some homeopaths advise avoiding raw onion, garlic and other strong-smelling foods around the time of a dose, because of the old idea that strong smells interfere with medicines.
 
-## The evidence
-There is no reliable scientific evidence that onion or garlic reduce the effect of homeopathic medicines.
+## The proof
+There is no trusted proof from science that onion or garlic reduce the effect of homeopathic medicines.
 
 ## A practical approach
 - Ask your doctor whether they want you to avoid these foods, and for how long.
@@ -52,7 +52,7 @@ There is no reliable scientific evidence that onion or garlic reduce the effect 
     related: [],
     excerpt: 'There is no general rule against eggs, meat or fish during homeopathy. Here is when food changes do matter.',
     body: `## The short answer
-Homeopathy does not require a vegetarian diet. There is no evidence that eggs, meat or fish stop homeopathic medicines from working.
+Homeopathy does not need a vegetarian diet. There is no proof that eggs, meat or fish stop homeopathic medicines from working.
 
 ## When diet does matter
 Your diet can matter because of your condition, not your medicine:
@@ -70,11 +70,11 @@ If your doctor gives you food advice, ask why, and for how long. Advice should b
     query: 'homeopathy diet chart',
     category: 'Diet & Precautions',
     related: [],
-    excerpt: 'There is no proven "homeopathy diet". Here is a simple, healthy eating guide and the few precautions homeopaths commonly ask for.',
+    excerpt: 'There is no proven "homeopathy diet". Here is a simple, healthy eating guide and the few safety steps homeopaths often ask for.',
     body: `## No single homeopathy diet
 You will find many "homeopathy diet charts" online. None is backed by research as a way to make homeopathic medicines work better.
 
-## What homeopaths commonly ask
+## What homeopaths often ask
 - Keep a clean mouth around doses.
 - Avoid strong mint, camphor or coffee near doses, if your doctor asks.
 - Limit alcohol and tobacco.
@@ -90,11 +90,11 @@ Diabetes, kidney disease, heart disease and pregnancy need diets from your treat
   },
   {
     slug: 'precautions-while-taking-homeopathic-medicine',
-    title: 'Precautions While Taking Homeopathic Medicine: 10 Simple Rules',
+    title: 'Safety steps While Taking Homeopathic Medicine: 10 Simple Rules',
     query: 'precautions while having homeopathic medicine',
     category: 'Diet & Precautions',
     related: [],
-    excerpt: 'Ten practical precautions that keep you safe during homeopathic treatment, from medicine lists to red-flag symptoms.',
+    excerpt: 'Ten practical safety steps that keep you safe during homeopathic treatment, from medicine lists to red-flag symptoms.',
     body: `## The 10 rules
 - Do not stop medicines prescribed by another doctor.
 - Tell every doctor everything you take.
@@ -116,12 +116,12 @@ Chest pain, breathing difficulty, fainting, confusion, severe pain, blood in vom
     query: 'homeopathic safe toothpaste',
     category: 'Diet & Precautions',
     related: [],
-    excerpt: 'Some homeopaths advise against strong mint toothpaste. Here is why, what the evidence says and how to protect your teeth.',
+    excerpt: 'Some homeopaths advise against strong mint toothpaste. Here is why, what the proof says and how to protect your teeth.',
     body: `## The traditional advice
 Strong mint, menthol and camphor are traditionally said to interfere with homeopathic medicines, so some homeopaths suggest a mild toothpaste.
 
-## The evidence
-There is no reliable research showing that mint toothpaste affects homeopathic medicines.
+## The proof
+There is no trusted research showing that mint toothpaste affects homeopathic medicines.
 
 ## Do not compromise your teeth
 - Keep brushing twice a day with a fluoride toothpaste. This is proven to prevent tooth decay.
@@ -181,19 +181,19 @@ Plant extracts in tinctures and creams can cause contact allergy. Patch-test new
     query: 'is homeopathy safe',
     category: 'Safety',
     related: [],
-    excerpt: 'Diluted homeopathic medicines are generally low-risk in themselves. The real safety questions are about delay, product quality and stopping other treatment.',
+    excerpt: 'Diluted homeopathic medicines are usually low-risk in themselves. The real safety questions are about delay, product quality and stopping other treatment.',
     body: `## Generally low-risk
-Properly made, highly diluted homeopathic medicines are unlikely to harm you directly.
+Properly made, highly diluted homeopathic medicines are not likely to harm you directly.
 
 ## When homeopathy is not safe
-- When it replaces urgent or proven treatment, for example for infections, asthma attacks, heart problems, cancer or dehydration in children.
+- When it replaces urgent or proven treatment, for example for infections, asthma attacks, heart problems, cancer or loss of water from the body in children.
 - When someone stops insulin, blood pressure, epilepsy, thyroid or mental health medicines.
 - When the product is fake, contaminated or a concentrated tincture taken without advice.
 - When alcohol-based liquids are given to small children or in pregnancy without advice.
 
 ## How to stay safe
-- Get a proper diagnosis.
-- Use a registered practitioner and a licensed pharmacy.
+- Get a proper check-up.
+- Use a registered doctor and a licensed pharmacy.
 - Set a review date and get reassessed if you are not better.
 - Learn the warning signs that mean you should go to hospital.`,
   },
@@ -203,7 +203,7 @@ Properly made, highly diluted homeopathic medicines are unlikely to harm you dir
     query: 'does homeopathy medicine expire',
     category: 'Safety',
     related: [],
-    excerpt: 'Homeopathic medicines can go bad, especially if stored badly. Here is how to read the label and when to throw a bottle away.',
+    excerpt: 'Homeopathic medicines can go bad, mainly if stored badly. Here is how to read the label and when to throw a bottle away.',
     body: `## Can it expire?
 Yes, homeopathic products can degrade. Globules can absorb moisture, liquids can evaporate or become contaminated, and mother tinctures can lose quality.
 
@@ -247,7 +247,7 @@ Replace it. Homeopathic medicines are usually inexpensive, and it is not worth t
     query: 'does homeopathy medicine have alcohol',
     category: 'Safety',
     related: [],
-    excerpt: 'Many homeopathic liquids and mother tinctures contain alcohol. Globules generally do not. Here is who should take care.',
+    excerpt: 'Many homeopathic liquids and mother tinctures contain alcohol. Globules usually do not. Here is who should take care.',
     body: `## Where the alcohol is
 - Mother tinctures and liquid dilutions are usually made in alcohol, often at high strength.
 - Globules and tablets are medicated with the liquid, then the alcohol evaporates, leaving very little.
@@ -272,7 +272,7 @@ Ask your doctor for globules or tablets instead of liquid, or for drops diluted 
     excerpt: 'Videos show how to make homeopathic remedies at home. Here is why that is a bad idea, and what home care actually helps.',
     body: `## Why homemade remedies are risky
 - Mother tinctures start from real plants, some of which are toxic.
-- Home preparation has no quality control, so you cannot know what you are taking.
+- Home making has no quality control, so you cannot know what you are taking.
 - Contamination with bacteria or mould is possible.
 - Children may confuse home preparations with drinks or sweets.
 
@@ -281,7 +281,7 @@ Kitchen remedies such as honey for a cough (not for babies under one year), warm
 
 ## Better options
 - Rest, fluids and simple home care for mild, short illnesses.
-- See a doctor for anything severe, lasting or worrying.
+- See a doctor for anything very bad, lasting or worrying.
 - If you want homeopathy, get licensed medicines prescribed by a registered practitioner.`,
   },
   {
@@ -293,9 +293,9 @@ Kitchen remedies such as honey for a cough (not for babies under one year), warm
     excerpt: 'Online ordering is convenient, but fake and poorly stored medicines are a real problem. A checklist for buying safely.',
     body: `## Checklist before you order
 - The seller is a licensed pharmacy or the manufacturer's official store.
-- The product page shows the manufacturer, potency and pack size clearly.
+- The product page shows the maker, potency and pack size clearly.
 - Prices are not suspiciously low.
-- Reviews are not the only evidence of quality.
+- Reviews are not the only proof of quality.
 
 ## When the parcel arrives
 - The seal is intact and the label is complete.
@@ -317,7 +317,7 @@ Kitchen remedies such as honey for a cough (not for babies under one year), warm
     body: `## Look for the cause first
 Poor sleep is often caused by stress, anxiety, depression, pain, caffeine, screen use late at night, irregular hours, snoring and sleep apnoea, thyroid problems or medicines.
 
-## Habits with good evidence
+## Habits with good proof
 - Wake up at the same time every day, even after a bad night.
 - Avoid caffeine after early afternoon and heavy meals late at night.
 - Keep the bedroom dark, cool and quiet. Put phones away.
@@ -325,7 +325,7 @@ Poor sleep is often caused by stress, anxiety, depression, pain, caffeine, scree
 - Cognitive behavioural therapy for insomnia (CBT-I) is a well-tested treatment.
 
 ## Homeopathic sleep products
-Evidence for homeopathic sleep pills is weak. They are not a substitute for treating the cause.
+Proof for homeopathic sleep pills is weak. They are not a replacement for treating the cause.
 
 ## See a doctor if
 Loud snoring with pauses in breathing, daytime sleepiness that affects driving or work, low mood, or thoughts of self-harm. In a crisis, call 112 or the Tele-MANAS helpline 14416.`,

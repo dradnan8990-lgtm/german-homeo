@@ -30,9 +30,9 @@ A tension-type headache is usually a dull, band-like pressure on both sides of t
 - Often linked to stress, poor sleep, long screen time or neck strain
 
 ## Common triggers to track
-Missed meals, poor sleep, dehydration, stress, bright light, strong smells, some foods, and hormonal changes around periods. A headache diary for four to six weeks often shows a pattern.
+Missed meals, poor sleep, loss of water from the body, stress, bright light, strong smells, some foods, and hormonal changes around periods. A headache diary for four to six weeks often shows a pattern.
 
-## Medication-overuse headache
+## Medicine-overuse headache
 Taking painkillers on more than about 10 to 15 days a month can itself cause daily headaches. Tell your doctor how often you take them.
 
 ## Get urgent help if
@@ -64,7 +64,7 @@ Air or gas builds up in the stomach or intestines.
 - Worse with eating fast, fizzy drinks, some pulses and vegetables, and constipation
 
 ## Can you have both?
-Yes. Overeating and late heavy dinners commonly cause both together.
+Yes. Overeating and late heavy dinners often cause both together.
 
 ## Simple steps that help
 - Eat smaller meals and finish dinner 2 to 3 hours before bed
@@ -74,12 +74,12 @@ Yes. Overeating and late heavy dinners commonly cause both together.
 - Keep a food diary to find your own triggers
 
 ## See a doctor soon if
-- Difficulty or pain when swallowing, vomiting, weight loss without trying
+- Trouble or pain when swallowing, vomiting, weight loss without trying
 - Black stools, vomiting blood, anaemia
 - Symptoms starting after age 45 to 50, or not settling in 2 to 3 weeks
 
 ## Chest pain is not always acidity
-Chest pain with sweating, breathlessness, or pain spreading to the arm or jaw can be a heart attack. Call 112.
+Chest pain with sweating, short breath, or pain spreading to the arm or jaw can be a heart attack. Call 112.
 
 ## Homeopathy
 Some patients use homeopathy for recurring acidity or gas alongside diet changes. Evidence beyond placebo is weak, and warning signs above need proper tests first.`,
@@ -98,7 +98,7 @@ Large, rich meals slow stomach emptying and relax the valve that keeps acid down
 Fullness, bloating, burping, acidity, mild cramps or loose motions. Most cases settle within 24 to 48 hours.
 
 ## What helps at home
-- Sip water, ORS or clear fluids often, especially with loose motions or vomiting
+- Sip water, ORS or clear fluids often, mainly with loose motions or vomiting
 - Rest the stomach for a few hours, then eat light food: khichdi, curd rice, banana, toast, dal water
 - Avoid oily, spicy food, alcohol, tea and coffee until you feel better
 - Do not take painkillers like ibuprofen on an upset stomach without advice
@@ -106,10 +106,10 @@ Fullness, bloating, burping, acidity, mild cramps or loose motions. Most cases s
 ## What to eat the next day
 Small portions of plain, home-cooked food. Add normal food back slowly over a day or two.
 
-## See a doctor urgently if
-- Severe or constant pain, especially in the lower right belly
+## See a doctor right away if
+- Very bad or constant pain, mainly in the lower right belly
 - Blood in vomit or stool, or black stools
-- Signs of dehydration: very little urine, dizziness, dry mouth
+- Signs of loss of water from the body: very little urine, dizziness, dry mouth
 - High fever, or vomiting that stops you keeping fluids down
 - Symptoms in a young child, an older person, a pregnant woman, or someone with diabetes or kidney disease
 
@@ -129,17 +129,17 @@ Fatty liver is often found by chance on an ultrasound. Some people notice tiredn
 ## What the ultrasound grades mean
 - Grade 1 (mild): a little extra fat in the liver
 - Grade 2 (moderate): more fat, the liver looks brighter
-- Grade 3 (severe): a lot of fat, making deeper structures hard to see
+- Grade 3 (very bad): a lot of fat, making deeper structures hard to see
 The grade shows fat, not scarring. Scarring (fibrosis) needs other tests such as a FibroScan or blood scores.
 
 ## Common causes
-Excess weight, especially around the waist, diabetes or prediabetes, high triglycerides, inactivity, and alcohol. It can also occur in slim people.
+Excess weight, mainly around the waist, diabetes or prediabetes, high triglycerides, inactivity, and alcohol. It can also occur in slim people.
 
 ## Tests your doctor may suggest
 Liver function tests, sugar (HbA1c), cholesterol, and sometimes a FibroScan to check stiffness.
 
 ## What actually helps
-- Losing 7 to 10 percent of body weight can reduce liver fat significantly
+- Losing 7 to 10 percent of body weight can reduce liver fat a lot
 - Cut sugary drinks, sweets, refined flour and fried food
 - 150 minutes of brisk activity a week
 - Avoid alcohol
@@ -163,10 +163,10 @@ There is no good evidence that homeopathic medicines remove liver fat. Lifestyle
     excerpt: '"Bone-break fever" usually means dengue or chikungunya. Here are the symptoms, the tests, the warning signs and why you should not self-treat.',
     legal: DMR,
     body: `## What "haddi tod bukhar" means
-It is the common name for fever with severe body and joint pain, usually dengue or chikungunya. Both spread through Aedes mosquito bites, mostly after the rains.
+It is the common name for fever with very bad body and joint pain, usually dengue or chikungunya. Both spread through Aedes mosquito bites, mostly after the rains.
 
 ## Dengue
-- Sudden high fever, severe headache, pain behind the eyes
+- Sudden high fever, very bad headache, pain behind the eyes
 - Body and muscle pain, rash, nausea
 - Platelets can fall, usually around days 3 to 7 as the fever settles
 
@@ -178,16 +178,16 @@ It is the common name for fever with severe body and joint pain, usually dengue 
 Your doctor may order a blood count (with platelets), dengue NS1 or antibody tests, or a chikungunya test, depending on the day of fever.
 
 ## What to do
-- See a doctor, especially in the first days of high fever
+- See a doctor, mainly in the first days of high fever
 - Drink plenty of fluids: water, ORS, coconut water, soups
 - Use paracetamol for fever as advised. Avoid aspirin and ibuprofen, which can increase bleeding risk in dengue
 - Rest and use mosquito nets and repellents so others are not infected
 
 ## Warning signs: go to hospital
-- Severe belly pain or persistent vomiting
+- Very bad belly pain or long-lasting vomiting
 - Bleeding from gums or nose, blood in vomit or stool, black stools
 - Cold, clammy skin, drowsiness or restlessness
-- Very little urine, or breathing difficulty
+- Very little urine, or breathing trouble
 These often appear just as the fever comes down.
 
 ## Homeopathy
@@ -214,7 +214,7 @@ An autoimmune disease in which the immune system attacks the lining of joints. I
 Osteoarthritis is wear-related, usually affects knees, hips and the ends of fingers, and stiffness lasts less than 30 minutes. RA is inflammatory, with longer stiffness and soft swelling.
 
 ## Tests
-Blood tests (rheumatoid factor, anti-CCP, ESR, CRP) and X-rays or ultrasound. A rheumatologist confirms the diagnosis.
+Blood tests (rheumatoid factor, anti-CCP, ESR, CRP) and X-rays or ultrasound. A rheumatologist confirms what is wrong.
 
 ## Why early treatment matters
 Disease-modifying medicines (DMARDs) started early can prevent permanent joint damage. Delaying them for months can lead to deformity.
@@ -248,9 +248,9 @@ Bouts of coughing followed by a "whoop" as the child breathes in, sometimes with
 A whistling sound when breathing out. Can be asthma or a chest infection.
 
 ## Cough lasting more than 3 weeks
-Needs a check-up. In India, a cough for more than 2 weeks, especially with fever, weight loss or night sweats, should be tested for tuberculosis.
+Needs a check-up. In India, a cough for more than 2 weeks, mainly with fever, weight loss or night sweats, should be tested for tuberculosis.
 
-## See a doctor urgently if
+## See a doctor right away if
 - Breathing is fast or difficult, or lips look blue
 - Coughing up blood
 - Chest pain, high fever, or a child who is drowsy or not feeding
@@ -267,14 +267,14 @@ Homeopathy is sometimes used for simple coughs. Evidence is limited, and warning
     related: ['child-diseases-homeopathy-treatment'],
     excerpt: 'Most tummy aches in children are mild and pass. Here are the common causes, what helps at home, and the red flags that need a doctor today.',
     body: `## Common causes
-- Constipation, the most common cause of recurring tummy pain
+- Constipation, the most common cause of repeat tummy pain
 - Gas, overeating or eating too fast
 - Stomach infections, often with vomiting or loose motions
 - Worry or stress, for example before school
-- Urine infection, especially with burning or frequent urine
+- Urine infection, mainly with burning or often urine
 
 ## Pain around the belly button
-Common in children and often harmless, especially if the child is playing normally between episodes. Appendicitis pain often starts near the belly button and moves to the lower right side.
+Common in children and often harmless, mainly if the child is playing normally between episodes. Appendicitis pain often starts near the belly button and moves to the lower right side.
 
 ## What helps at home
 - Rest, and small sips of fluids or ORS
@@ -283,10 +283,10 @@ Common in children and often harmless, especially if the child is playing normal
 - For constipation: more water, fruit, vegetables, and regular toilet time
 
 ## See a doctor today if
-- Pain is severe, constant, or moves to the lower right belly
+- Pain is very bad, constant, or moves to the lower right belly
 - The child cannot walk normally, jump or is bent over in pain
 - Green or bloody vomit, blood in stool, or a swollen hard belly
-- High fever, signs of dehydration, or the child is unusually sleepy
+- High fever, signs of loss of water from the body, or the child is unusually sleepy
 - Pain wakes the child at night, or comes with weight loss
 
 ## Medicines
@@ -321,11 +321,11 @@ Some parents use homeopathy for mild colic or tummy aches. The red flags above a
 ## It is OK to take a break
 If you feel overwhelmed, place the baby safely in the cot and step away for a few minutes. Never shake a baby.
 
-## See a doctor urgently if
+## See a doctor right away if
 - Fever of 38°C or more in a baby under 3 months
 - High-pitched or weak cry, floppiness, or unusual sleepiness
-- Vomiting (especially green), blood in stool, or refusing feeds
-- Fewer wet nappies, breathing difficulty, or a rash that does not fade when pressed
+- Vomiting (mainly green), blood in stool, or refusing feeds
+- Fewer wet nappies, breathing trouble, or a rash that does not fade when pressed
 
 ## Homeopathy
 Some parents try homeopathy for colic or teething. Evidence is weak. Rule out illness first and ask your doctor before giving any product to a baby.`,
@@ -348,7 +348,7 @@ Losing up to about 100 hairs a day is normal. More shedding, thinning or patches
 
 ## Reasons in women
 - Thyroid problems (both under- and overactive)
-- Iron deficiency, especially with heavy periods
+- Iron deficiency, mainly with heavy periods
 - PCOS, often with irregular periods, acne or facial hair
 - After childbirth (usually recovers in 6 to 12 months)
 - Female pattern thinning at the parting
@@ -381,11 +381,11 @@ This small gland in the neck makes hormones that control energy use, heart rate,
 ## Underactive thyroid (hypothyroidism)
 - Tiredness, feeling cold, weight gain
 - Dry skin, hair fall, constipation
-- Heavy or irregular periods, difficulty conceiving
+- Heavy or irregular periods, trouble conceiving
 - Low mood, slow thinking, puffy face
 
 ## Overactive thyroid (hyperthyroidism)
-- Weight loss despite good appetite
+- Weight loss despite good hunger
 - Fast heartbeat, anxiety, tremor, sweating
 - Loose motions, light periods
 - Bulging eyes in Graves' disease
@@ -400,7 +400,7 @@ Thyroid levels matter for the baby's development. Women planning pregnancy or ne
 Hypothyroidism is treated with daily thyroxine tablets, taken on an empty stomach, with regular TSH checks. Hyperthyroidism has several medical options. Do not stop thyroid tablets on your own.
 
 ## See a doctor soon if
-A lump or swelling in the neck, difficulty swallowing, or palpitations with breathlessness.
+A lump or swelling in the neck, trouble swallowing, or palpitations with short breath.
 
 ## Homeopathy
 Homeopathy does not replace thyroid hormone. Keep taking prescribed thyroid medicine and check TSH as advised.`,
@@ -429,11 +429,11 @@ Discharge with muffled hearing suggests the eardrum or middle ear is involved. R
 
 ## See an ENT doctor if
 - Discharge lasts more than a few days or keeps coming back
-- Any hearing loss, especially in a child
+- Any hearing loss, mainly in a child
 - Ear pain with fever
 
-## Go urgently if
-Swelling or redness behind the ear, the ear sticking out, severe headache, facial weakness, dizziness or confusion.
+## Go right away if
+Swelling or redness behind the ear, the ear sticking out, very bad headache, facial weakness, dizziness or confusion.
 
 ## Treatment
 Depends on the cause: ear cleaning by a doctor, prescribed drops or antibiotics, and sometimes surgery to repair the eardrum.
@@ -459,8 +459,8 @@ A stone does not normally pass "in one day", though small stones can move quickl
 Minerals in urine crystallise when urine is concentrated. Low water intake, hot weather, high salt, a lot of animal protein, and family history raise the risk.
 
 ## Symptoms
-- Severe pain in the side or back that comes in waves and spreads to the groin
-- Blood in urine, burning, frequent urge to pass urine
+- Very bad pain in the side or back that comes in waves and spreads to the groin
+- Blood in urine, burning, often urge to pass urine
 - Nausea or vomiting
 
 ## Tests
@@ -469,9 +469,9 @@ Urine test, ultrasound or CT scan to see size and position, and kidney function 
 ## Helping a small stone pass
 Your doctor may advise pain relief, plenty of fluids and sometimes a medicine that relaxes the ureter. Strain urine to catch the stone for testing.
 
-## Go to hospital urgently if
+## Go to hospital right away if
 - Fever or chills with stone pain (infection behind a stone is an emergency)
-- Pain not controlled by medicine, or persistent vomiting
+- Pain not controlled by medicine, or long-lasting vomiting
 - Little or no urine, or only one working kidney
 
 ## Preventing stones
@@ -495,8 +495,8 @@ Swollen veins inside the back passage.
 
 ## External piles
 Swollen veins under the skin around the anus.
-- A soft lump, itching, discomfort when sitting
-- Sudden severe pain and a hard bluish lump if a clot forms (thrombosed pile)
+- A soft lump, itching, pain when sitting
+- Sudden very bad pain and a hard bluish lump if a clot forms (thrombosed pile)
 
 ## Common causes
 Constipation and straining, sitting long on the toilet, low fibre diet, pregnancy, heavy lifting and long sitting.
@@ -508,7 +508,7 @@ Constipation and straining, sitting long on the toilet, low fibre diet, pregnanc
 - Warm sitz baths for 10 to 15 minutes, two or three times a day
 
 ## Bleeding always needs a check-up
-Bleeding from the back passage can also come from a fissure, polyp or bowel cancer. See a doctor, especially if you are over 40, have changed bowel habits, weight loss, anaemia, or dark blood mixed with stool.
+Bleeding from the back passage can also come from a fissure, polyp or bowel cancer. See a doctor, mainly if you are over 40, have changed bowel habits, weight loss, anaemia, or dark blood mixed with stool.
 
 ## Treatments
 Diet and creams for mild piles. Banding, other clinic procedures or surgery for larger or prolapsing piles.

@@ -25,12 +25,12 @@ const stats = [
 const conditions = diseases.slice(0, 12).map((d) => ({ name: d.name, slug: d.slug }));
 
 const whyChoose = [
-  { title: 'Personal Care Plan', desc: 'We listen to your symptoms, history, and daily life before suggesting a care plan.' },
-  { title: 'Guided and Careful Support', desc: 'Your doctor explains the care plan clearly and helps you understand the next step.' },
-  { title: 'Clinic Visits in Prayagraj', desc: 'Ask the clinic about appointment availability. Online consultation details will be shared once confirmed.' },
-  { title: 'Care for Your Needs', desc: 'Every patient is different. Your questions and health history guide the consultation.' },
-  { title: 'Honest Information', desc: 'We explain what homeopathy can and cannot do, and when you should see another doctor or go to hospital.' },
-  { title: 'Clear Treatment Information', desc: 'Ask about the consultation process, expected follow-up, and available care options.' },
+  { title: 'Personal Care Plan', desc: 'We listen to your problem and ask about your daily life first. Then we make a plan just for you.' },
+  { title: 'Help at Every Step', desc: 'The doctor explains your plan in simple words and tells you what to do next.' },
+  { title: 'Clinic Visits in Prayagraj', desc: 'Visit our clinic in Prayagraj. Call or WhatsApp us to ask for a time.' },
+  { title: 'Care Made for You', desc: 'Every patient is different. Your questions and your health story guide the visit.' },
+  { title: 'Honest Information', desc: 'We tell you what homeopathy can and cannot do. We also tell you when to see another doctor or go to hospital.' },
+  { title: 'No Hidden Surprises', desc: 'Ask us anything about your visit, your next check-up and your choices.' },
 ];
 
 const SUIT_ORDER: Record<string, number> = { educational: 0, 'needs-edit': 1, 'not-for-website': 9 };
@@ -59,7 +59,7 @@ export default function HomePage() {
               Homeopathic Doctor in <span className="text-green-400">Prayagraj (Allahabad)</span>
             </h1>
             <p className="text-[15px] sm:text-lg text-gray-300 leading-relaxed mb-6 max-w-xl">
-              Unhurried consultations with <strong className="text-white font-semibold">Dr Adnan Ahmad</strong>. Your symptoms, reports and medicines come first, then honest advice on what homeopathy can and cannot do.
+              Meet <strong className="text-white font-semibold">Dr Adnan Ahmad</strong>. He listens to your problem, checks your reports and tells you the truth about what homeopathy can do for you.
             </p>
             <div className="grid grid-cols-2 sm:flex sm:flex-wrap gap-3 mb-6">
               <a href={waUrl} target="_blank" rel="noopener noreferrer" className="col-span-2 sm:col-span-1 inline-flex min-h-[52px] items-center justify-center gap-2 rounded-xl bg-green-500 px-6 font-bold text-gray-950 shadow-lg shadow-green-900/40 transition hover:bg-green-400 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-green-300 focus-visible:ring-offset-2 focus-visible:ring-offset-gray-900">
@@ -73,7 +73,7 @@ export default function HomePage() {
               </a>
             </div>
             <ul className="flex flex-wrap gap-x-5 gap-y-2 text-sm text-gray-300">
-              {['Your details stay private', 'Reports reviewed at the visit', 'Clear advice on next steps'].map((t) => (
+              {['Your details stay private', 'Bring your reports, the doctor will check them', 'Simple, clear advice'].map((t) => (
                 <li key={t} className="flex items-center gap-1.5">
                   <CheckCircle className="h-4 w-4 text-green-400" aria-hidden="true" />
                   {t}
@@ -127,7 +127,7 @@ export default function HomePage() {
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-10">
             <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-3">Health Topics and Conditions</h2>
-            <p className="text-gray-600 max-w-2xl mx-auto">Learn about symptoms, common causes, homeopathy care, and questions for each condition. Choose the right page for your health concern.</p>
+            <p className="text-gray-600 max-w-2xl mx-auto">Pick your health problem. Read about signs, causes and care in simple words.</p>
           </div>
           <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3">
             {conditions.map((cond) => (
@@ -168,13 +168,13 @@ export default function HomePage() {
             <div className="text-sm font-semibold text-green-700 uppercase tracking-wide mb-2">About the Doctor</div>
             <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-4">Dr Adnan Ahmad{siteConfig.doctorDegree ? ` – ${siteConfig.doctorDegree}` : ''}</h2>
             <p className="text-gray-600 leading-relaxed mb-4">
-              Dr Adnan Ahmad is a homeopathic doctor at {siteConfig.clinicName} in Prayagraj (Allahabad). His qualification and registration details are shown on the About page once verified.
+              Dr Adnan Ahmad is a homeopathic doctor at {siteConfig.clinicName} in Prayagraj (Allahabad). You can read more about him on the About page.
             </p>
             <p className="text-gray-600 leading-relaxed mb-6">
-              Homeopathy is not a substitute for emergency care or for treatment of serious illness. Keep taking any medicine prescribed by your doctor, and bring your reports and prescriptions to the consultation.
+              Homeopathy is not for emergencies or serious illness. Do not stop the medicines your doctor gave you. Bring your reports and medicine list when you visit.
             </p>
             <ul className="space-y-2 mb-6">
-              {['Detailed first consultation', 'Bring your reports and medicine list', 'Clear advice on when to see another doctor', 'Confidential consultation'].map((item) => (
+              {['A long, careful first visit', 'Bring your reports and medicine list', 'We tell you when to see another doctor', 'Your talk with the doctor stays private'].map((item) => (
                 <li key={item} className="flex items-center gap-2 text-sm text-gray-700">
                   <CheckCircle className="h-4 w-4 text-green-600 shrink-0" />
                   {item}
@@ -193,7 +193,7 @@ export default function HomePage() {
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-10">
             <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-3">Why Patients Choose Dr Adnan Ahmad</h2>
-            <p className="text-gray-600">Clear advice, personal care, and support for long-term health goals</p>
+            <p className="text-gray-600">Clear advice, care made for you, and help for the long run</p>
           </div>
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
             {whyChoose.map((item) => (
@@ -210,13 +210,13 @@ export default function HomePage() {
       {/* How it works */}
       <section className="py-16 px-4 bg-gray-50">
         <div className="max-w-4xl mx-auto text-center">
-          <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-3">How to Book a Homeopathy Consultation</h2>
+          <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-3">How to Book a Visit</h2>
           <p className="text-gray-600 mb-10">Start in three simple steps</p>
           <div className="grid sm:grid-cols-3 gap-6">
             {[
-              { step: '01', title: 'Tell Us Your Concern', desc: 'Send a message, call, or fill in the form. Tell us what health problem you need help with.' },
-              { step: '02', title: 'Talk to the Doctor', desc: 'Dr Adnan Ahmad will ask about your symptoms, health history, and daily routine.' },
-              { step: '03', title: 'Follow Your Care Plan', desc: 'Get personal guidance and follow-up. Keep your regular doctor informed about any treatment you take.' },
+              { step: '01', title: 'Tell Us Your Concern', desc: 'Send a message, call or fill in the form. Tell us what is wrong.' },
+              { step: '02', title: 'Talk to the Doctor', desc: 'Dr Adnan Ahmad will ask about your problem, your past health and your daily life.' },
+              { step: '03', title: 'Follow Your Plan', desc: 'Come back for check-ups. Tell your other doctors about every medicine you take.' },
             ].map((item) => (
               <div key={item.step} className="bg-white border border-gray-200 rounded-xl p-6 relative overflow-hidden">
                 <div className="text-5xl font-bold text-green-50 absolute top-2 right-3 select-none">{item.step}</div>
