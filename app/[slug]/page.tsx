@@ -1,4 +1,5 @@
 import { notFound } from 'next/navigation';
+import { ogImage } from '@/lib/og';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { CircleCheck as CheckCircle, CircleAlert as AlertCircle, Phone, MessageCircle, User, ChevronRight } from 'lucide-react';
@@ -35,13 +36,13 @@ export async function generateMetadata({ params }: { params: { slug: string } })
       description: review.metaDescription || disease.metaDescription,
       url: `${siteConfig.url}/${disease.slug}`,
       type: 'article',
-      images: [{ url: '/images/og-dr-adnan-ahmad.jpg', width: 1200, height: 630, alt: 'Dr Adnan Ahmad, German Homoeopathic Clinic, Prayagraj' }],
+      images: [ogImage(disease.heroTitle, 'Health Guide')],
     },
     twitter: {
       card: 'summary_large_image',
       title: disease.metaTitle,
       description: review.metaDescription || disease.metaDescription,
-      images: ['/images/og-dr-adnan-ahmad.jpg'],
+      images: [ogImage(disease.heroTitle, 'Health Guide').url],
     },
     alternates: {
       canonical: `${siteConfig.url}/${disease.slug}`,

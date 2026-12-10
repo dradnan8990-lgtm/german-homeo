@@ -8,6 +8,7 @@ import EnquirySlider from '@/components/EnquirySlider';
 import ConversionTracker from '@/components/ConversionTracker';
 import { MedicalBusinessSchema, PersonSchema } from '@/components/StructuredData';
 import { siteConfig } from '@/lib/site-config';
+import { ogImage } from '@/lib/og';
 
 const inter = Inter({ subsets: ['latin'] });
 
@@ -31,13 +32,13 @@ export const metadata: Metadata = {
     siteName: siteConfig.clinicName,
     title: siteConfig.title,
     description: siteConfig.description,
-    images: [{ url: '/images/og-dr-adnan-ahmad.jpg', width: 1200, height: 630, alt: 'Dr Adnan Ahmad, homeopathic doctor at German Homoeopathic Clinic, Prayagraj' }],
+    images: [ogImage('Dr Adnan Ahmad – Homeopathy Doctor in Prayagraj (Allahabad)', 'German Homoeopathic Clinic')],
   },
   twitter: {
     card: 'summary_large_image',
     title: siteConfig.title,
     description: siteConfig.description,
-    images: ['/images/og-dr-adnan-ahmad.jpg'],
+    images: [ogImage('Dr Adnan Ahmad – Homeopathy Doctor in Prayagraj (Allahabad)', 'German Homoeopathic Clinic').url],
   },
   // Canonicals are set per page. A global canonical here would point every page without
   // its own canonical at the homepage.

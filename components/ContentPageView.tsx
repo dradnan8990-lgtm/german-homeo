@@ -1,3 +1,4 @@
+import { ogImage } from '@/lib/og';
 import Link from 'next/link';
 import type { Metadata } from 'next';
 import { ChevronRight, AlertTriangle, Info, ShieldAlert, BookOpen } from 'lucide-react';
@@ -60,7 +61,8 @@ export function contentMetadata(p: ContentPage): Metadata {
     description: p.metaDescription,
     alternates: { canonical: url, ...(Object.keys(languages).length ? { languages } : {}) },
     robots: isIndexable(p) ? { index: true, follow: true } : { index: false, follow: true },
-    openGraph: { title: p.title, description: p.metaDescription, url, type: 'article', locale: p.language === 'hi' ? 'hi_IN' : 'en_IN' },
+    openGraph: { title: p.title, description: p.metaDescription, url, type: 'article', locale: p.language === 'hi' ? 'hi_IN' : 'en_IN', images: [ogImage(p.h1 || p.title)] },
+    twitter: { card: 'summary_large_image', title: p.title, description: p.metaDescription, images: [ogImage(p.h1 || p.title).url] },
   };
 }
 

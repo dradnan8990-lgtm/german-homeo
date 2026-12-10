@@ -1,4 +1,5 @@
 import { notFound } from 'next/navigation';
+import { ogImage } from '@/lib/og';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { Clock, ChevronRight, ArrowRight } from 'lucide-react';
@@ -32,7 +33,13 @@ export async function generateMetadata({ params }: { params: { slug: string } })
       description: post.metaDescription,
       url: `${siteConfig.url}/blog/${post.slug}`,
       type: 'article',
-      images: [{ url: '/images/og-dr-adnan-ahmad.jpg', width: 1200, height: 630, alt: 'Dr Adnan Ahmad, German Homoeopathic Clinic, Prayagraj' }],
+      images: [ogImage(post.title, post.category || 'Blog')],
+    },
+    twitter: {
+      card: 'summary_large_image',
+      title: post.metaTitle,
+      description: post.metaDescription,
+      images: [ogImage(post.title, post.category || 'Blog').url],
     },
     alternates: {
       canonical: `${siteConfig.url}/blog/${post.slug}`,
