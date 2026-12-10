@@ -22,7 +22,7 @@ export async function generateMetadata({ params }: { params: { slug: string } })
   return {
     title: post.metaTitle,
     description: post.metaDescription,
-    robots: NOINDEX_UNTIL_REVIEWED.has(post.slug) ? { index: false, follow: true } : { index: true, follow: true },
+    robots: post.draft || NOINDEX_UNTIL_REVIEWED.has(post.slug) ? { index: false, follow: true } : { index: true, follow: true },
     openGraph: {
       title: post.metaTitle,
       description: post.metaDescription,
@@ -82,7 +82,14 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
       <div className="max-w-7xl mx-auto px-4 py-12">
         <div className="grid lg:grid-cols-3 gap-10">
           {/* Main content */}
-          <article className="lg:col-span-2">
+          <article className="lg:col-span-2" lang={post.lang === 'hi' ? 'hi' : undefined}>
+            {post.draft && (
+              <div className="mb-6 rounded-xl border border-amber-300 bg-amber-50 p-4 text-sm text-amber-900">
+                <strong>Draft, preview only.</strong> Awaiting review by a registered doctor before publishing. Not shown on the live site and set to noindex.
+                {post.query && <span className="block mt-1">Answers the real Google search: &ldquo;{post.query}&rdquo;</span>}
+                {post.legal && <span className="block mt-1 text-red-800">Legal check needed: {post.legal}</span>}
+              </div>
+            )}
             <div className="flex items-center gap-3 mb-4">
               <span className="text-xs font-semibold text-green-700 uppercase tracking-wide bg-green-50 px-2 py-1 rounded">
                 {post.category}
@@ -115,7 +122,7 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
                   {relatedDiseasePages.map((d) => d && (
                     <Link key={d.slug} href={`/${d.slug}`} className="flex items-center gap-2 text-green-700 hover:text-green-800 font-medium text-sm transition-colors">
                       <ArrowRight className="h-3.5 w-3.5" />
-                      {d.name} Ka Homeopathic Treatment
+                      {d.name}: symptoms, care and when to see a doctor
                     </Link>
                   ))}
                 </div>
@@ -133,13 +140,16 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
           <div className="space-y-6">
             <div className="sticky top-24 space-y-5">
               <div className="bg-green-700 text-white rounded-xl p-5">
-                <h3 className="font-bold text-lg mb-2">Consultation Lein</h3>
-                <p className="text-green-100 text-sm mb-4">Dr Adnan Ahmad se personally baat karein aur personalized treatment plan lein.</p>
+                <h3 className="font-bold text-lg mb-2">Have a question about this?</h3>
+                <p className="text-green-100 text-sm mb-4">Talk to Dr Adnan Ahmad at German Homoeopathic Clinic, Prayagraj. Bring your reports for an honest opinion.</p>
                 <Link href="/consultation" className="block text-center bg-white text-green-700 px-4 py-2.5 rounded-lg font-bold hover:bg-green-50 transition-colors text-sm mb-2">
-                  Book Consultation
+                  Request a consultation
+                </Link>
+                <Link href="/consultation-checklist" className="block text-center text-green-100 hover:text-white text-xs font-medium mb-3 underline underline-offset-2">
+                  Free printable first-visit checklist
                 </Link>
                 <a href={waHref(siteConfig.whatsappMessage)} target="_blank" rel="noopener noreferrer" className="block text-center border border-white/50 text-white px-4 py-2.5 rounded-lg font-bold hover:bg-green-600 transition-colors text-sm">
-                  WhatsApp
+                  Chat on WhatsApp
                 </a>
               </div>
 

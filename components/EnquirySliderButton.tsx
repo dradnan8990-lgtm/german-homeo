@@ -20,9 +20,9 @@ export function EnquirySliderButton() {
       <span className="flex flex-col items-start leading-tight">
         <span className="flex items-center gap-1 text-[10px] font-bold uppercase tracking-wider text-green-100">
           <span className="h-1.5 w-1.5 rounded-full bg-lime-300" />
-          Online Consultation
+          Quick callback
         </span>
-        <span className="text-sm">Enquire Now</span>
+        <span className="text-sm">Ask the Clinic</span>
       </span>
       <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
     </button>

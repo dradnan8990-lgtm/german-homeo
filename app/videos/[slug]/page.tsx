@@ -6,7 +6,6 @@ import { notFound } from 'next/navigation';
 import { ChevronRight, AlertTriangle, ExternalLink } from 'lucide-react';
 import { siteConfig } from '@/lib/site-config';
 import CTASection from '@/components/CTASection';
-import Changed from '@/components/Changed';
 import { BreadcrumbSchema, VideoSchema } from '@/components/StructuredData';
 import { videos, getVideo, isVideoVisible, isVideoLive, formatDuration, isoDuration } from '@/lib/content/videos';
 import { getDiseaseBySlug } from '@/lib/diseases';
@@ -92,7 +91,6 @@ export default function VideoPage({ params }: { params: { slug: string } }) {
         </div>
       )}
 
-      <Changed label="New: video page">
         <article className="max-w-5xl mx-auto px-4 py-10" lang="en">
           <h1 className="text-3xl sm:text-4xl font-bold text-gray-900 leading-tight">{v.title}</h1>
           <p className="text-lg text-gray-600 mt-2" lang="hi">{v.titleHi}</p>
@@ -172,7 +170,6 @@ export default function VideoPage({ params }: { params: { slug: string } }) {
             )}
           </section>
         </article>
-      </Changed>
 
       <CTASection variant="banner" title="Questions About This Topic?" subtitle="Contact the clinic to ask about a consultation. Bring your reports and a list of your current medicines." />
     </>

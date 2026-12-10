@@ -1,6 +1,5 @@
 'use client';
 
-import Changed from '@/components/Changed';
 import { useState } from 'react';
 import { usePathname } from 'next/navigation';
 import { Send, CircleCheck as CheckCircle, Loader as Loader2 } from 'lucide-react';
@@ -16,7 +15,7 @@ interface LeadFormProps {
   defaultProblem?: string;
 }
 
-export default function LeadForm({ title = 'Request a Homeopathy Consultation', subtitle = 'Tell us about your concern. Dr Adnan Ahmad will reply as soon as possible.', compact = false, defaultProblem = '' }: LeadFormProps) {
+export default function LeadForm({ title = 'Request a Callback', subtitle = 'Leave your name and number. The clinic will call you back during clinic hours to arrange your consultation.', compact = false, defaultProblem = '' }: LeadFormProps) {
   const pathname = usePathname();
   const [form, setForm] = useState({ name: '', phone: '', problem: defaultProblem });
   const [consent, setConsent] = useState(false);
@@ -47,7 +46,7 @@ export default function LeadForm({ title = 'Request a Homeopathy Consultation', 
         track('lead_form_submit', { form: 'lead_form' });
         setSuccess(true);
       } else {
-        setError('Kuch problem hui. Please call karein ya WhatsApp karein.');
+        setError('Sorry, that did not send. Please call or WhatsApp the clinic instead.');
       }
     } catch {
       setError('Network error. Please try again.');
@@ -109,7 +108,7 @@ export default function LeadForm({ title = 'Request a Homeopathy Consultation', 
             className="w-full px-3 py-2.5 border border-gray-300 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-green-500 focus:border-transparent resize-none"
           />
         </div>
-        <Changed label="New: consent checkbox"><ConsentCheckbox id={`consent-${compact ? 'c' : 'f'}`} checked={consent} onChange={setConsent} /></Changed>
+        <ConsentCheckbox id={`consent-${compact ? 'c' : 'f'}`} checked={consent} onChange={setConsent} />
         {error && <p className="text-red-600 text-xs" role="alert">{error}</p>}
         <button
           type="submit"
@@ -124,7 +123,7 @@ export default function LeadForm({ title = 'Request a Homeopathy Consultation', 
           ) : (
             <>
               <Send className="h-4 w-4" />
-              Send Consultation Request
+              Request My Callback
             </>
           )}
         </button>

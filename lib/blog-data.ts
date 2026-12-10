@@ -1,3 +1,5 @@
+import { questionPosts, questionPostContent } from './blog-questions';
+
 export interface BlogPost {
   slug: string;
   title: string;
@@ -9,9 +11,16 @@ export interface BlogPost {
   relatedDiseases: string[];
   metaTitle: string;
   metaDescription: string;
+  /** Draft awaiting doctor review: shown only in preview, always noindex */
+  draft?: boolean;
+  /** Exact Google autocomplete query the post answers */
+  query?: string;
+  lang?: 'en' | 'hi';
+  /** Legal review note (Drugs and Magic Remedies Act) */
+  legal?: string;
 }
 
-export const blogPosts: BlogPost[] = [
+const legacyPosts: BlogPost[] = [
   {
     slug: 'kya-homeopathy-effective-hai',
     title: 'Is Homeopathy Effective? A Simple Guide to Evidence and Safety',
@@ -307,6 +316,28 @@ Results individual vary karte hain – koi guarantee nahi di jaati.
 **Koi bhi questions? Call ya WhatsApp karein.**`,
   },
 ];
+
+/** Drafts render only in development or a private preview deploy (CONTENT_PREVIEW=1). */
+const PREVIEW = process.env.NODE_ENV !== 'production' || process.env.CONTENT_PREVIEW === '1';
+
+const draftQuestionPosts: BlogPost[] = questionPosts.map((p) => ({
+  slug: p.slug,
+  title: p.title,
+  excerpt: p.excerpt,
+  content: questionPostContent(p),
+  category: p.category,
+  tags: [p.query],
+  publishedAt: '2026-12-10',
+  relatedDiseases: p.related,
+  metaTitle: p.title,
+  metaDescription: p.excerpt.length > 158 ? `${p.excerpt.slice(0, 155).trimEnd()}...` : p.excerpt,
+  draft: true,
+  query: p.query,
+  lang: p.lang ?? 'en',
+  legal: p.legal,
+}));
+
+export const blogPosts: BlogPost[] = [...legacyPosts, ...(PREVIEW ? draftQuestionPosts : [])];
 
 export function getBlogPostBySlug(slug: string): BlogPost | undefined {
   return blogPosts.find((p) => p.slug === slug);

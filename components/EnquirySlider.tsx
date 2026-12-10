@@ -1,6 +1,5 @@
 'use client';
 
-import Changed from '@/components/Changed';
 import { useState, useEffect, useRef } from 'react';
 import { usePathname } from 'next/navigation';
 import { siteConfig } from '@/lib/site-config';
@@ -111,7 +110,7 @@ export default function EnquirySlider() {
         track('lead_form_submit', { form: 'enquiry_slider' });
         setSuccess(true);
       } else {
-        setError('Kuch problem hui. Please call karein ya WhatsApp karein.');
+        setError('Sorry, that did not send. Please call or WhatsApp the clinic instead.');
       }
     } catch {
       setError('Network error. Please try again.');
@@ -210,8 +209,8 @@ export default function EnquirySlider() {
         <div className="flex h-full flex-col">
           <div className="flex items-center justify-between bg-gradient-to-r from-green-700 to-green-600 px-6 py-4">
             <div>
-              <h3 id="enquiry-title" className="font-bold text-white text-lg">Consultation Enquiry</h3>
-              <p id="enquiry-subtitle" className="text-green-100 text-xs mt-0.5">Dr Adnan Ahmad jald contact karenge</p>
+              <h3 id="enquiry-title" className="font-bold text-white text-lg">Request a Callback</h3>
+              <p id="enquiry-subtitle" className="text-green-100 text-xs mt-0.5">The clinic will call you back to arrange your visit</p>
             </div>
             <button
               type="button"
@@ -277,14 +276,14 @@ export default function EnquirySlider() {
                   <textarea
                     id="es-problem"
                     rows={4}
-                    placeholder="Tell us briefly about your symptoms..."
+                    placeholder="Optional: a few words (please don't share reports or sensitive details here)"
                     value={form.problem}
                     onChange={(e) => setForm({ ...form, problem: e.target.value })}
                     className="w-full resize-none rounded-lg border border-gray-300 px-3 py-2.5 text-sm focus:border-transparent focus:outline-none focus:ring-2 focus:ring-green-500"
                   />
                 </div>
                 {error && <p role="alert" className="text-red-500 text-xs">{error}</p>}
-                <Changed label="New: consent checkbox"><ConsentCheckbox id="consent-slider" checked={consent} onChange={setConsent} /></Changed>
+                <ConsentCheckbox id="consent-slider" checked={consent} onChange={setConsent} />
                 <button
                   type="submit"
                   disabled={loading}
@@ -298,7 +297,7 @@ export default function EnquirySlider() {
                   ) : (
                     <>
                       <Send className="h-4 w-4" />
-                      Send Consultation Request
+                      Request My Callback
                     </>
                   )}
                 </button>

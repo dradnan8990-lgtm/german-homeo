@@ -137,33 +137,3 @@
     animation: none !important;
   }
 }
-
-/* Dev/preview-only review highlight for changed sections (see components/Changed.tsx) */
-.seo-changed {
-  position: relative;
-  display: block;
-  outline: 4px dashed #ec4899;
-  outline-offset: -4px;
-  background-color: rgba(236, 72, 153, 0.06);
-  border-radius: 6px;
-  padding-top: 28px;
-}
-span.seo-changed { display: inline; padding-top: 0; outline-width: 2px; outline-offset: 2px; }
-span.seo-changed::before { display: none; }
-.seo-changed::before {
-  content: 'CHANGED: ' attr(data-changed);
-  position: absolute;
-  top: 6px;
-  left: 8px;
-  z-index: 40;
-  background: #ec4899;
-  color: #fff;
-  font-size: 11px;
-  font-weight: 700;
-  line-height: 1;
-  padding: 3px 6px;
-  border-radius: 4px;
-  letter-spacing: 0.02em;
-  pointer-events: none;
-  white-space: nowrap;
-}

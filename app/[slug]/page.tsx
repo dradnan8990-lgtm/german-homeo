@@ -13,7 +13,6 @@ import { FAQSchema, BreadcrumbSchema } from '@/components/StructuredData';
 import { getDiseaseReview } from '@/lib/content/disease-review';
 import { STATUS_LABEL } from '@/lib/content';
 import { getConditionGuide } from '@/lib/content/condition-guides';
-import Changed from '@/components/Changed';
 
 export async function generateStaticParams() {
   return getAllSlugs().map((slug) => ({ slug }));
@@ -125,20 +124,16 @@ export default function DiseasePage({ params }: { params: { slug: string } }) {
             <section>
               <h2 className="text-2xl font-bold text-gray-900 mb-4">What Is {disease.name}? Causes and Basic Facts</h2>
               {guide ? (
-                <Changed label="Rewritten intro (no cure claims)">
                   <p className="text-gray-700 leading-relaxed text-base">{guide.intro}</p>
-                </Changed>
               ) : (
                 <p className="text-gray-700 leading-relaxed text-base">{disease.introduction}</p>
               )}
             </section>
 
             {guide?.serious && (
-              <Changed label="Safety notice for serious condition">
                 <div className="bg-red-50 border border-red-200 rounded-xl p-5 text-red-900 text-sm leading-relaxed">
                   <strong>This is a serious or potentially serious condition.</strong> It needs diagnosis and treatment from a qualified medical doctor or specialist. This page is for education only. Do not stop or reduce prescribed medicine. In an emergency call 112.
                 </div>
-              </Changed>
             )}
 
             {/* Symptoms */}
@@ -168,7 +163,6 @@ export default function DiseasePage({ params }: { params: { slug: string } }) {
             </section>
 
             {guide && (
-              <Changed label="New: when to see a doctor + red flags">
                 <section className="space-y-6">
                   <div>
                     <h2 className="text-2xl font-bold text-gray-900 mb-4">When to See a Doctor About {disease.name}</h2>
@@ -184,11 +178,9 @@ export default function DiseasePage({ params }: { params: { slug: string } }) {
                     <p className="text-xs text-red-800 mt-3">Emergency in India: call 112. <Link href="/guides/when-to-seek-urgent-medical-care" className="underline">More warning signs</Link></p>
                   </div>
                 </section>
-              </Changed>
             )}
 
             {guide && (
-              <Changed label="New: diagnosis, standard care, self-care">
                 <section className="space-y-6">
                   <div>
                     <h2 className="text-2xl font-bold text-gray-900 mb-4">How Doctors Diagnose {disease.name}</h2>
@@ -203,11 +195,9 @@ export default function DiseasePage({ params }: { params: { slug: string } }) {
                     <ul className="list-disc pl-6 space-y-2 text-gray-800">{guide.selfCare.map((x) => <li key={x}>{x}</li>)}</ul>
                   </div>
                 </section>
-              </Changed>
             )}
 
             {guide ? (
-              <Changed label="Rewritten: honest evidence on homeopathy">
                 <section className="space-y-6">
                   <div>
                     <h2 className="text-2xl font-bold text-gray-900 mb-4">What the Evidence Says About Homeopathy for {disease.name}</h2>
@@ -228,7 +218,6 @@ export default function DiseasePage({ params }: { params: { slug: string } }) {
                     <ul className="list-disc pl-6 space-y-2 text-gray-800">{guide.questions.map((x) => <li key={x}>{x}</li>)}</ul>
                   </div>
                 </section>
-              </Changed>
             ) : (
               <>
                 <section>
@@ -263,15 +252,12 @@ export default function DiseasePage({ params }: { params: { slug: string } }) {
 
             {/* FAQ */}
             {guide ? (
-              <Changed label="Rewritten FAQs (no cure claims)">
                 <FAQSection faqs={faqs} title={`${disease.name} Frequently Asked Questions`} />
-              </Changed>
             ) : (
               <FAQSection faqs={faqs} title={`${disease.name} Frequently Asked Questions`} />
             )}
 
             {guide && (
-              <Changed label="New: sources">
                 <section>
                   <h2 className="text-xl font-bold text-gray-900 mb-3">Sources</h2>
                   <ul className="list-disc pl-6 space-y-1 text-sm text-gray-700">
@@ -282,7 +268,6 @@ export default function DiseasePage({ params }: { params: { slug: string } }) {
                     ))}
                   </ul>
                 </section>
-              </Changed>
             )}
 
             {/* Disclaimer */}

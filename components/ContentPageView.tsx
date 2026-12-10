@@ -1,4 +1,3 @@
-import Changed from '@/components/Changed';
 import Link from 'next/link';
 import type { Metadata } from 'next';
 import { ChevronRight, AlertTriangle, Info, ShieldAlert, BookOpen } from 'lucide-react';
@@ -153,7 +152,6 @@ export default function ContentPageView({ page }: { page: ContentPage }) {
         </div>
       )}
 
-      <Changed label={`New page (${STATUS_LABEL[page.status]})`}>
       <article lang={lang} className="max-w-4xl mx-auto px-4 py-10">
         <h1 className="text-3xl sm:text-4xl font-bold text-gray-900 leading-tight mb-4">{page.h1}</h1>
 
@@ -247,7 +245,6 @@ export default function ContentPageView({ page }: { page: ContentPage }) {
           </p>
         </div>
       </article>
-      </Changed>
 
       {page.cta === 'appointment' && <CTASection variant="banner" title="Ask About an Appointment" subtitle="Contact the clinic to ask about availability. Bring your reports and medicine list." />}
       {page.cta === 'consultation-guide' && (

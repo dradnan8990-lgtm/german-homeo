@@ -3,7 +3,6 @@ import type { Metadata } from 'next';
 import { PlayCircle, Clock, AlertTriangle } from 'lucide-react';
 import { siteConfig } from '@/lib/site-config';
 import CTASection from '@/components/CTASection';
-import Changed from '@/components/Changed';
 import { BreadcrumbSchema } from '@/components/StructuredData';
 import { videos, visibleVideos, isVideoLive, formatDuration } from '@/lib/content/videos';
 import { PREVIEW, STATUS_LABEL } from '@/lib/content';
@@ -29,7 +28,6 @@ export default function VideosPage() {
   return (
     <>
       <BreadcrumbSchema items={[{ name: 'Home', url: siteConfig.url }, { name: 'Videos', url: `${siteConfig.url}/videos` }]} />
-      <Changed label="New: video library (replaces placeholder gallery)">
         <section className="bg-gradient-to-br from-gray-900 to-green-900 text-white py-14 px-4">
           <div className="max-w-4xl mx-auto text-center">
             <h1 className="text-3xl sm:text-4xl font-bold mb-4">Health Videos in Hindi by Dr Adnan Ahmad</h1>
@@ -100,7 +98,6 @@ export default function VideosPage() {
             </div>
           )}
         </section>
-      </Changed>
       <CTASection variant="banner" />
     </>
   );

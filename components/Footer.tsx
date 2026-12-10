@@ -1,4 +1,3 @@
-import Changed from '@/components/Changed';
 import Link from 'next/link';
 import { Phone, MessageCircle, MapPin, Clock, Instagram } from 'lucide-react';
 import { siteConfig, DISCLAIMER } from '@/lib/site-config';
@@ -76,10 +75,10 @@ export default function Footer() {
             <li><Link href="/contact" className="hover:text-green-400 transition-colors">Contact Us</Link></li>
             <li><Link href="/privacy-policy" className="hover:text-green-400 transition-colors">Privacy Policy</Link></li>
             <li><Link href="/terms" className="hover:text-green-400 transition-colors">Terms of Use</Link></li>
-            <li><Changed inline label="New"><Link href="/guides" className="hover:text-green-400 transition-colors">Patient Guides</Link></Changed></li>
-            <li><Changed inline label="New"><Link href="/clinic-locations" className="hover:text-green-400 transition-colors">Clinic Locations</Link></Changed></li>
-            <li><Changed inline label="New"><Link href="/policies/medical-disclaimer" className="hover:text-green-400 transition-colors">Medical Disclaimer</Link></Changed></li>
-            <li><Changed inline label="New"><Link href="/policies/editorial-policy" className="hover:text-green-400 transition-colors">Editorial Policy</Link></Changed></li>
+            <li><Link href="/guides" className="hover:text-green-400 transition-colors">Patient Guides</Link></li>
+            <li><Link href="/clinic-locations" className="hover:text-green-400 transition-colors">Clinic Locations</Link></li>
+            <li><Link href="/policies/medical-disclaimer" className="hover:text-green-400 transition-colors">Medical Disclaimer</Link></li>
+            <li><Link href="/policies/editorial-policy" className="hover:text-green-400 transition-colors">Editorial Policy</Link></li>
           </ul>
         </div>
 
