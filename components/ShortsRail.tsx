@@ -57,7 +57,7 @@ export default function ShortsRail() {
             href={YT_CHANNEL_SHORTS}
             target="_blank"
             rel="noopener noreferrer"
-            className="hidden sm:inline-flex items-center gap-1.5 text-sm font-medium text-gray-300 hover:text-white transition-colors"
+            className="hidden sm:inline-flex min-h-[44px] items-center gap-1.5 text-sm font-medium text-gray-300 hover:text-white transition-colors"
           >
             <Youtube className="h-4 w-4 text-red-500" /> All Shorts
           </a>
@@ -112,7 +112,7 @@ export default function ShortsRail() {
             <div className="relative w-[min(88vw,calc(86vh*9/16))] aspect-[9/16] rounded-2xl overflow-hidden bg-black shadow-2xl ring-1 ring-white/10">
               <iframe
                 key={shorts[open].id}
-                src={`https://www.youtube-nocookie.com/embed/${shorts[open].id}?autoplay=1&rel=0&playsinline=1&modestbranding=1`}
+                src={`https://www.youtube-nocookie.com/embed/${shorts[open].id}?autoplay=1&rel=0&playsinline=1&modestbranding=1&cc_load_policy=1&cc_lang_pref=hi`}
                 title={shorts[open].label}
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                 allowFullScreen

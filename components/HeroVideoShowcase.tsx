@@ -27,13 +27,13 @@ export default function HeroVideoShowcase({ videos }: { videos: ShowcaseVideo[] 
 
   return (
     <div className="relative">
-      <div className="absolute -inset-6 bg-green-500/10 blur-3xl rounded-[3rem] pointer-events-none" aria-hidden />
+      
       <div className="relative rounded-2xl bg-white/[0.04] ring-1 ring-white/10 backdrop-blur-sm p-3 shadow-2xl shadow-black/40">
         {/* Featured player */}
         <div className="relative aspect-video rounded-xl overflow-hidden bg-black">
           {playing ? (
             <iframe
-              src={`https://www.youtube-nocookie.com/embed/${v.platformId}?autoplay=1&rel=0&modestbranding=1`}
+              src={`https://www.youtube-nocookie.com/embed/${v.platformId}?autoplay=1&rel=0&modestbranding=1&cc_load_policy=1&cc_lang_pref=hi&hl=hi`}
               title={v.title}
               className="absolute inset-0 w-full h-full"
               allow="autoplay; encrypted-media; picture-in-picture"
@@ -42,11 +42,10 @@ export default function HeroVideoShowcase({ videos }: { videos: ShowcaseVideo[] 
           ) : (
             <button type="button" onClick={() => setPlaying(true)} className="group absolute inset-0 w-full h-full text-left" aria-label={`Play video: ${v.title}`}>
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src={`https://i.ytimg.com/vi/${v.platformId}/hqdefault.jpg`} alt={`Dr Adnan Ahmad explains in Hindi: ${v.title}`} className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
+              <img loading="lazy" decoding="async" width={480} height={360} src={`https://i.ytimg.com/vi/${v.platformId}/hqdefault.jpg`} alt={`Dr Adnan Ahmad explains in Hindi: ${v.title}`} className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
               <span className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/20 to-transparent" />
               <span className="absolute inset-0 flex items-center justify-center">
                 <span className="relative flex h-16 w-16 items-center justify-center rounded-full bg-white text-green-700 shadow-xl transition-transform group-hover:scale-110">
-                  <span className="absolute inset-0 rounded-full bg-white/50 animate-ping [animation-duration:2s]" />
                   <Play className="relative h-7 w-7 translate-x-0.5 fill-current" />
                 </span>
               </span>

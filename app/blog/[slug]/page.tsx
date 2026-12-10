@@ -94,7 +94,7 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
       <div className="max-w-7xl mx-auto px-4 py-12">
         <div className="grid lg:grid-cols-3 gap-10">
           {/* Main content */}
-          <article className="lg:col-span-2" lang={post.lang === 'hi' ? 'hi' : undefined}>
+          <article className={`lg:col-span-2 ${post.lang === 'hi' ? 'font-hindi-page' : ''}`} lang={post.lang === 'hi' ? 'hi' : undefined}>
             {post.draft && (
               <div className="mb-6 rounded-xl border border-amber-300 bg-amber-50 p-4 text-sm text-amber-900">
                 <strong>Draft, preview only.</strong> Awaiting review by a registered doctor before publishing. Not shown on the live site and set to noindex.
@@ -106,7 +106,7 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
               <span className="text-xs font-semibold text-green-700 uppercase tracking-wide bg-green-50 px-2 py-1 rounded">
                 {post.category}
               </span>
-              <span className="text-xs text-gray-400 flex items-center gap-1">
+              <span className="text-xs text-gray-500 flex items-center gap-1">
                 <Clock className="h-3 w-3" />
                 {new Date(post.publishedAt).toLocaleDateString('en-IN', { day: 'numeric', month: 'long', year: 'numeric' })}
               </span>
@@ -191,9 +191,7 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
                 <Link href="/consultation-checklist" className="block text-center text-green-100 hover:text-white text-xs font-medium mb-3 underline underline-offset-2">
                   Free printable first-visit checklist
                 </Link>
-                <a href={waHref(siteConfig.whatsappMessage)} target="_blank" rel="noopener noreferrer" className="block text-center border border-white/50 text-white px-4 py-2.5 rounded-lg font-bold hover:bg-green-600 transition-colors text-sm">
-                  Chat on WhatsApp
-                </a>
+                <Link href="/consultation" className="block text-center border border-white/50 text-white px-4 py-2.5 rounded-lg font-bold hover:bg-white/10 transition-colors text-sm">Book an appointment</Link>
               </div>
 
               {relatedPosts.length > 0 && (
@@ -203,7 +201,7 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
                     {relatedPosts.map((rp) => (
                       <Link key={rp.slug} href={`/blog/${rp.slug}`} className="block hover:text-green-700 transition-colors">
                         <div className="font-medium text-sm text-gray-900 hover:text-green-700 leading-snug">{rp.title}</div>
-                        <div className="text-xs text-gray-400 mt-0.5">{rp.category}</div>
+                        <div className="text-xs text-gray-500 mt-0.5">{rp.category}</div>
                       </Link>
                     ))}
                   </div>

@@ -16,7 +16,7 @@ export default function Breadcrumbs({ items, width = 'max-w-7xl' }: { items: Cru
       <BreadcrumbSchema items={trail.map((c) => ({ name: c.name, url: c.path === '/' ? SITE_URL : `${SITE_URL}${c.path}` }))} />
       <div className="bg-gray-50 border-b border-gray-200">
         <nav aria-label="Breadcrumb" className={`${width} mx-auto px-4 py-3`}>
-          <ol className="flex flex-wrap items-center gap-1 text-sm text-gray-500">
+          <ol className="flex flex-wrap items-center gap-1 text-sm text-gray-600">
             {trail.map((c, i) => {
               const last = i === trail.length - 1;
               return (
@@ -25,7 +25,7 @@ export default function Breadcrumbs({ items, width = 'max-w-7xl' }: { items: Cru
                   {last ? (
                     <span className="text-gray-900 font-medium line-clamp-1" aria-current="page">{c.name}</span>
                   ) : (
-                    <Link href={c.path} className="hover:text-green-700 transition-colors">{c.name}</Link>
+                    <Link href={c.path} className="inline-flex min-h-[24px] items-center hover:text-green-700 hover:underline underline-offset-4">{c.name}</Link>
                   )}
                 </li>
               );

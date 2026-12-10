@@ -1,16 +1,25 @@
 'use client';
 
 import { PhoneCall } from 'lucide-react';
+import { buttonVariants } from '@/components/ds/Button';
+import { cn } from '@/lib/utils';
+import type { VariantProps } from 'class-variance-authority';
 
-/** Opens the callback slide-in panel (EnquirySlider listens for the event). */
-export function EnquirySliderButton({ label = 'Get a callback' }: { label?: string }) {
+/** Opens the callback panel (EnquirySlider listens for the event). */
+export function EnquirySliderButton({
+  label = 'Request a callback',
+  variant = 'inverseOutline',
+  size = 'lg',
+  block = false,
+  className,
+}: { label?: string; className?: string } & VariantProps<typeof buttonVariants>) {
   return (
     <button
       type="button"
       onClick={() => window.dispatchEvent(new CustomEvent('open-enquiry-slider'))}
-      className="inline-flex min-h-[52px] items-center justify-center gap-2 whitespace-nowrap rounded-xl bg-white px-4 sm:px-5 text-[15px] sm:text-base font-semibold text-gray-900 shadow-sm transition hover:bg-green-50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-green-300 focus-visible:ring-offset-2 focus-visible:ring-offset-gray-900"
+      className={cn(buttonVariants({ variant, size, block }), className)}
     >
-      <PhoneCall className="h-5 w-5 text-green-700" aria-hidden="true" />
+      <PhoneCall aria-hidden="true" />
       {label}
     </button>
   );

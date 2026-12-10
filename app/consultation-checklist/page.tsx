@@ -1,8 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import { ClipboardList, MessageCircle } from 'lucide-react';
+import { ClipboardList, CalendarCheck } from 'lucide-react';
 import { siteConfig } from '@/lib/site-config';
-import { waHref } from '@/lib/clinic';
 import PrintButton from './PrintButton';
 import Breadcrumbs from '@/components/Breadcrumbs';
 
@@ -32,7 +31,7 @@ export default function ChecklistPage() {
           <p className="text-gray-300">Print it or save it on your phone. Arriving prepared helps any doctor understand your problem faster.</p>
           <div className="mt-6 flex flex-col sm:flex-row justify-center gap-3">
             <PrintButton />
-            <a href={waHref('Namaste, I have my first-visit checklist ready. I would like to book a consultation.')} target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 rounded-xl bg-green-500 px-5 py-3 font-semibold hover:bg-green-400"><MessageCircle className="h-5 w-5" /> Book on WhatsApp</a>
+            <Link href="/consultation" className="inline-flex min-h-[48px] items-center justify-center gap-2 rounded-xl bg-green-300 px-5 py-3 font-semibold text-navy-950 hover:bg-green-200"><CalendarCheck aria-hidden="true" className="h-5 w-5" /> Book an appointment</Link>
           </div>
         </div>
       </section>

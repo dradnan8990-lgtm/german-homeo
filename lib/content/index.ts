@@ -75,3 +75,9 @@ export const STATUS_LABEL: Record<ContentPage['status'], string> = {
   'needs-update': 'Needs update',
   archived: 'Archived',
 };
+
+/** Link to a content page only when it is visible in this build (published, or preview mode). Avoids links to 404s. */
+export function liveHref(route: ContentPage['route'], slug: string): string | null {
+  const p = getContent(route, slug);
+  return p && isVisible(p) ? contentPath(p) : null;
+}

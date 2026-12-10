@@ -2,10 +2,13 @@ import { notFound } from 'next/navigation';
 import { ogImage } from '@/lib/og';
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import { CircleCheck as CheckCircle, CircleAlert as AlertCircle, Phone, MessageCircle, User, ChevronRight } from 'lucide-react';
+import { CircleCheck as CheckCircle, CircleAlert as AlertCircle, Phone, MessageCircle, User, ChevronRight, CalendarCheck } from 'lucide-react';
 import { getDiseaseBySlug, getAllSlugs, getRelatedDiseases, diseases } from '@/lib/diseases';
 import { siteConfig } from '@/lib/site-config';
-import { telHref, waHref } from '@/lib/clinic';
+import { telHref, waHref, hasVerifiedPhone, hasVerifiedWhatsapp } from '@/lib/clinic';
+import Breadcrumbs from '@/components/Breadcrumbs';
+import { buttonVariants } from '@/components/ds/Button';
+import { EnquirySliderButton } from '@/components/EnquirySliderButton';
 import { DISCLAIMER } from '@/lib/site-config';
 import CTASection from '@/components/CTASection';
 import BlogClips, { type BlogClip } from '@/components/BlogClips';
@@ -13,7 +16,7 @@ import { blogPosts } from '@/lib/blog-data';
 import { videos as videoLibrary, isVideoVisible } from '@/lib/content/videos';
 import LeadForm from '@/components/LeadForm';
 import FAQSection from '@/components/FAQSection';
-import { FAQSchema, BreadcrumbSchema, ConditionPageSchema } from '@/components/StructuredData';
+import { FAQSchema, ConditionPageSchema } from '@/components/StructuredData';
 import { getDiseaseReview } from '@/lib/content/disease-review';
 import { STATUS_LABEL } from '@/lib/content';
 import { getConditionGuide } from '@/lib/content/condition-guides';
@@ -70,30 +73,12 @@ export default function DiseasePage({ params }: { params: { slug: string } }) {
     else if (v && isVideoVisible(v)) topicClips.push({ ...c, videoPage: `/videos/${v.slug}` });
   }
 
-  const breadcrumbs = [
-    { name: 'Home', url: siteConfig.url },
-    { name: 'Diseases', url: `${siteConfig.url}/diseases` },
-    { name: disease.name, url: `${siteConfig.url}/${disease.slug}` },
-  ];
-
   return (
     <>
       {reviewed && <FAQSchema faqs={faqs} />}
-      <BreadcrumbSchema items={breadcrumbs} />
       <ConditionPageSchema name={disease.name} url={`${siteConfig.url}/${disease.slug}`} description={review.metaDescription || disease.metaDescription} />
 
-      {/* Breadcrumb */}
-      <div className="bg-gray-50 border-b border-gray-200">
-        <div className="max-w-7xl mx-auto px-4 py-3">
-          <nav aria-label="Breadcrumb" className="flex items-center gap-1 text-sm text-gray-500">
-            <Link href="/" className="hover:text-green-700 transition-colors">Home</Link>
-            <ChevronRight className="h-3.5 w-3.5" />
-            <Link href="/diseases" className="hover:text-green-700 transition-colors">Diseases</Link>
-            <ChevronRight className="h-3.5 w-3.5" />
-            <span className="text-gray-900 font-medium">{disease.name}</span>
-          </nav>
-        </div>
-      </div>
+      <Breadcrumbs items={[{ name: 'Health topics', path: '/diseases' }, { name: disease.name, path: `/${disease.slug}` }]} />
 
       {!reviewed && (
         <div className="bg-amber-50 border-b border-amber-200 text-amber-900 text-sm">
@@ -105,28 +90,23 @@ export default function DiseasePage({ params }: { params: { slug: string } }) {
       )}
 
       {/* Hero */}
-      <section className="bg-gradient-to-br from-gray-900 to-green-900 text-white py-12 sm:py-16 px-4">
-        <div className="max-w-7xl mx-auto grid lg:grid-cols-2 gap-10 items-center">
-          <div>
-            <div className="text-sm text-green-300 font-medium uppercase tracking-wide mb-3">{disease.category.toUpperCase()} | HEALTH GUIDE</div>
-            <h1 className="text-3xl sm:text-4xl font-bold leading-tight mb-3">{disease.heroTitle}</h1>
-            {disease.nameHindi && (
-              <p lang="hi" className="text-green-300 text-lg mb-3">{disease.nameHindi}</p>
-            )}
-            <p className="text-gray-300 mb-6">{disease.heroSubtitle}</p>
-            <div className="flex flex-wrap gap-3">
-              <a href={waUrl} target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 bg-green-500 text-white px-5 py-3 rounded-xl font-bold hover:bg-green-400 transition-colors">
-                <MessageCircle className="h-4 w-4" />
-                WhatsApp Consultation
-              </a>
-              <a href={telHref()} className="flex items-center gap-2 border-2 border-white/30 text-white px-5 py-3 rounded-xl font-bold hover:border-green-400 transition-colors">
-                <Phone className="h-4 w-4" />
-                Call Now
-              </a>
+      <section className="on-dark bg-navy-950 px-4 py-12 text-white sm:px-6 sm:py-16">
+        <div className="mx-auto max-w-7xl">
+          <div className="max-w-3xl">
+            <p className="mb-3 text-sm font-semibold uppercase tracking-[0.14em] text-green-300">Health guide · {disease.category}</p>
+            <h1 className="text-[clamp(1.9rem,1.4rem+2vw,2.75rem)] font-extrabold leading-tight">{disease.heroTitle}</h1>
+            {disease.nameHindi && <p lang="hi" className="mt-2 text-lg text-green-200">{disease.nameHindi}</p>}
+            <p className="mt-4 text-lg leading-relaxed text-navy-200">{disease.heroSubtitle}</p>
+            <div className="mt-7 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
+              <Link href="/consultation" className={buttonVariants({ variant: 'inverse', size: 'lg' })}><CalendarCheck aria-hidden="true" /> Book an appointment</Link>
+              <EnquirySliderButton label="Request a callback" />
+              {hasVerifiedWhatsapp() && (
+                <a href={waUrl} target="_blank" rel="noopener noreferrer" className={buttonVariants({ variant: 'whatsapp', size: 'lg' })}><MessageCircle aria-hidden="true" /> WhatsApp us</a>
+              )}
+              {hasVerifiedPhone() && (
+                <a href={telHref()} className={buttonVariants({ variant: 'inverseOutline', size: 'lg' })}><Phone aria-hidden="true" /> {siteConfig.phone}</a>
+              )}
             </div>
-          </div>
-          <div>
-            <LeadForm compact title="" subtitle="" defaultProblem={disease.name} />
           </div>
         </div>
       </section>
@@ -315,32 +295,14 @@ export default function DiseasePage({ params }: { params: { slug: string } }) {
             {/* Sticky Lead Form */}
             <div className="sticky top-24">
               <LeadForm
-                title={`Book a Visit for ${disease.name}`}
-                subtitle="Dr Adnan Ahmad se personalized treatment plan lein."
+                idPrefix="side"
+                placement="condition_sidebar"
+                title={`Ask about ${disease.name}`}
+                subtitle="Leave your number. The clinic will call you back."
                 defaultProblem={disease.name}
               />
 
-              {/* Quick Contact */}
-              <div className="mt-4 bg-gray-900 text-white rounded-xl p-5">
-                <h3 className="font-bold mb-3">Direct Contact</h3>
-                <div className="space-y-3">
-                  <a href={waUrl} target="_blank" rel="noopener noreferrer" className="flex items-center gap-3 bg-green-600 rounded-lg px-4 py-3 hover:bg-green-700 transition-colors">
-                    <MessageCircle className="h-5 w-5" />
-                    <div>
-                      <div className="font-semibold text-sm">WhatsApp</div>
-                      <div className="text-xs text-green-200">Click to start chat</div>
-                    </div>
-                  </a>
-                  <a href={telHref()} className="flex items-center gap-3 border border-gray-700 rounded-lg px-4 py-3 hover:border-green-600 transition-colors">
-                    <Phone className="h-5 w-5" />
-                    <div>
-                      <div className="font-semibold text-sm">{siteConfig.phone}</div>
-                      <div className="text-xs text-gray-400">{siteConfig.openingHours || 'Call or message for timings'}</div>
-                    </div>
-                  </a>
-                </div>
-              </div>
-
+              <div className="mt-4"><CTASection variant="compact" title="Other ways to book" subtitle="Ask for a callback, or book a full appointment." /></div>
             </div>
           </div>
         </div>

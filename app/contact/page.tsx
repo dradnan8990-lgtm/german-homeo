@@ -1,114 +1,100 @@
 import Link from 'next/link';
 import type { Metadata } from 'next';
-import { Phone, MessageCircle, MapPin, Clock, Mail } from 'lucide-react';
+import { Phone, MessageCircle, MapPin, Clock, Mail, CalendarCheck, ArrowRight } from 'lucide-react';
 import { siteConfig } from '@/lib/site-config';
-import { telHref, waHref } from '@/lib/clinic';
+import { telHref, waHref, hasVerifiedPhone, hasVerifiedWhatsapp } from '@/lib/clinic';
 import LeadForm from '@/components/LeadForm';
-import CTASection from '@/components/CTASection';
 import Breadcrumbs from '@/components/Breadcrumbs';
+import { Card, IconBadge, Notice } from '@/components/ds/Section';
+import { buttonVariants } from '@/components/ds/Button';
 
 export const metadata: Metadata = {
   title: 'Contact Dr Adnan Ahmad – Homeopathy Clinic Allahabad',
   description:
-    'Contact Dr Adnan Ahmad, homeopathic doctor in Allahabad (Prayagraj). Call, WhatsApp, or send an online enquiry for homeopathy visit across India.',
+    'Contact Dr Adnan Ahmad, homeopathic doctor in Allahabad (Prayagraj). Book a visit or ask for a callback from German Homoeopathic Clinic.',
   alternates: { canonical: `${siteConfig.url}/contact` },
 };
 
 export default function ContactPage() {
-  const waUrl = waHref(siteConfig.whatsappMessage);
+  const wa = hasVerifiedWhatsapp();
+  const tel = hasVerifiedPhone();
 
   return (
-    <>
+    <div className="bg-navy-50 pb-16">
       <Breadcrumbs items={[{ name: 'Contact', path: '/contact' }]} />
-      <section className="bg-gradient-to-br from-gray-900 to-green-900 text-white py-14 px-4">
-        <div className="max-w-4xl mx-auto text-center">
-          <h1 className="text-3xl sm:text-4xl font-bold mb-4">Contact Dr Adnan Ahmad</h1>
-          <p className="text-gray-300">
-            Call, use WhatsApp, or send the form below. We will reply soon.
-          </p>
+      <section className="on-dark bg-navy-950 px-4 py-12 text-white sm:px-6 sm:py-16">
+        <div className="mx-auto max-w-7xl">
+          <h1 className="text-[clamp(1.9rem,1.4rem+2vw,2.75rem)] font-extrabold leading-tight">Contact the clinic</h1>
+          <p className="mt-3 max-w-2xl text-lg text-navy-200">Book a visit or leave your number. The clinic will get back to you.</p>
         </div>
       </section>
 
-      <section className="max-w-7xl mx-auto px-4 py-12">
-        <div className="grid lg:grid-cols-2 gap-10">
-          {/* Contact details */}
-          <div className="space-y-4">
-            <a
-              href={telHref()}
-              className="flex items-start gap-4 bg-white border border-gray-200 rounded-xl p-5 hover:border-green-400 transition-colors"
-            >
-              <div className="h-11 w-11 bg-green-100 rounded-full flex items-center justify-center shrink-0">
-                <Phone className="h-5 w-5 text-green-600" />
-              </div>
-              <div>
-                <div className="font-bold text-gray-900">Call the Clinic</div>
-                <div className="text-gray-600 text-sm">{siteConfig.phone}</div>
-                <div className="text-xs text-gray-400 mt-1">{siteConfig.openingHours || 'Timings will be listed after verification'}</div>
-              </div>
-            </a>
-
-            <a
-              href={waUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="flex items-start gap-4 bg-white border border-gray-200 rounded-xl p-5 hover:border-green-400 transition-colors"
-            >
-              <div className="h-11 w-11 bg-green-100 rounded-full flex items-center justify-center shrink-0">
-                <MessageCircle className="h-5 w-5 text-green-600" />
-              </div>
-              <div>
-                <div className="font-bold text-gray-900">WhatsApp Consultation</div>
-                <div className="text-gray-600 text-sm">Send a message to the clinic</div>
-                <div className="text-xs text-gray-400 mt-1">Replies during clinic hours</div>
-              </div>
-            </a>
-
-            <div className="flex items-start gap-4 bg-white border border-gray-200 rounded-xl p-5">
-              <div className="h-11 w-11 bg-green-100 rounded-full flex items-center justify-center shrink-0">
-                <MapPin className="h-5 w-5 text-green-600" />
-              </div>
-              <div>
-                <div className="font-bold text-gray-900">Clinic Address</div>
-                <div className="text-gray-600 text-sm">{siteConfig.clinicName}</div>
-                <div className="text-xs text-gray-400 mt-1">{siteConfig.address} · <Link href="/clinic-locations" className="underline">Branch locations</Link></div>
-              </div>
+      <div className="mx-auto mt-8 grid max-w-7xl gap-8 px-4 sm:px-6 lg:grid-cols-[1fr_1.1fr]">
+        <div className="space-y-4">
+          <Card className="flex gap-4">
+            <IconBadge><CalendarCheck /></IconBadge>
+            <div className="min-w-0">
+              <h2 className="text-lg font-bold text-navy-950">Book an appointment</h2>
+              <p className="mt-1 text-navy-600">Fill in a short form. The clinic calls you to confirm a time.</p>
+              <Link href="/consultation" className={`${buttonVariants({ variant: 'primary', size: 'sm' })} mt-3`}>Book now <ArrowRight aria-hidden="true" /></Link>
             </div>
+          </Card>
 
-            {siteConfig.email && (
-            <div className="flex items-start gap-4 bg-white border border-gray-200 rounded-xl p-5">
-              <div className="h-11 w-11 bg-green-100 rounded-full flex items-center justify-center shrink-0">
-                <Mail className="h-5 w-5 text-green-600" />
-              </div>
+          {tel && (
+            <Card className="flex gap-4">
+              <IconBadge><Phone /></IconBadge>
               <div>
-                <div className="font-bold text-gray-900">Email</div>
-                <div className="text-gray-600 text-sm">{siteConfig.email}</div>
+                <h2 className="text-lg font-bold text-navy-950">Call the clinic</h2>
+                <a href={telHref()} className="mt-1 inline-flex min-h-[44px] items-center font-semibold text-green-800 underline underline-offset-4">{siteConfig.phone}</a>
               </div>
-            </div>
-            )}
+            </Card>
+          )}
 
-            <div className="flex items-start gap-4 bg-gray-50 border border-gray-200 rounded-xl p-5">
-              <div className="h-11 w-11 bg-white border border-gray-200 rounded-full flex items-center justify-center shrink-0">
-                <Clock className="h-5 w-5 text-gray-600" />
-              </div>
+          {wa && (
+            <Card className="flex gap-4">
+              <IconBadge><MessageCircle /></IconBadge>
               <div>
-                <div className="font-bold text-gray-900">Timing</div>
-                <div className="text-gray-600 text-sm">{siteConfig.openingHours || 'Please call or message the clinic for current timings'}</div>
-                <div className="text-xs text-gray-400 mt-1">Answered during clinic hours</div>
+                <h2 className="text-lg font-bold text-navy-950">WhatsApp</h2>
+                <a href={waHref(siteConfig.whatsappMessage)} target="_blank" rel="noopener noreferrer" className="mt-1 inline-flex min-h-[44px] items-center font-semibold text-green-800 underline underline-offset-4">Send a message</a>
               </div>
-            </div>
-          </div>
+            </Card>
+          )}
 
-          {/* Lead form */}
-          <div>
-            <LeadForm
-              title="Online Contact Form"
-              subtitle="Leave your name and number. The clinic will call you back during clinic hours."
-            />
-          </div>
+          <Card className="flex gap-4">
+            <IconBadge><MapPin /></IconBadge>
+            <div>
+              <h2 className="text-lg font-bold text-navy-950">Where we are</h2>
+              <p className="mt-1 text-navy-700">{siteConfig.clinicName}</p>
+              <p className="text-navy-700">Mundera and Kareli, {siteConfig.address}</p>
+              <p className="mt-1 text-sm text-navy-600">Exact address and map: coming soon, after we check them.</p>
+            </div>
+          </Card>
+
+          <Card className="flex gap-4">
+            <IconBadge><Clock /></IconBadge>
+            <div>
+              <h2 className="text-lg font-bold text-navy-950">Timings</h2>
+              <p className="mt-1 text-navy-700">{siteConfig.openingHours || 'Please ask the clinic for today’s timings.'}</p>
+            </div>
+          </Card>
+
+          {siteConfig.email && (
+            <Card className="flex gap-4">
+              <IconBadge><Mail /></IconBadge>
+              <div>
+                <h2 className="text-lg font-bold text-navy-950">Email</h2>
+                <a href={`mailto:${siteConfig.email}`} className="mt-1 inline-flex min-h-[44px] items-center font-semibold text-green-800 underline underline-offset-4">{siteConfig.email}</a>
+              </div>
+            </Card>
+          )}
+
+          <Notice tone="danger" title="Emergency?">This page is not for emergencies. Go to the nearest hospital or call 112.</Notice>
         </div>
-      </section>
 
-      <CTASection variant="banner" />
-    </>
+        <div className="lg:sticky lg:top-24 lg:self-start">
+          <LeadForm idPrefix="contact" placement="contact_page" title="Request a callback" subtitle="Leave your name and number. The clinic will call you back." />
+        </div>
+      </div>
+    </div>
   );
 }

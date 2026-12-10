@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import type { Metadata } from 'next';
 import { MapPin, Phone, Clock, AlertCircle } from 'lucide-react';
-import { clinic, isPublic, verifiedBranches, telHref, phoneLabel, SITE_URL } from '@/lib/clinic';
+import { clinic, isPublic, verifiedBranches, telHref, phoneLabel, hasVerifiedPhone, SITE_URL } from '@/lib/clinic';
 import { PREVIEW } from '@/lib/content';
 import Breadcrumbs from '@/components/Breadcrumbs';
 
@@ -47,9 +47,11 @@ export default function ClinicLocationsPage() {
                 <div className="space-y-2 text-sm text-gray-700">
                   <div className="flex gap-2"><MapPin className="h-4 w-4 text-green-600 mt-0.5" aria-hidden="true" />{b.address.value}</div>
                   <div className="flex gap-2"><Clock className="h-4 w-4 text-green-600 mt-0.5" aria-hidden="true" />{isPublic(b.hours) ? b.hours.value : 'Timings: please contact the clinic'}</div>
-                  <div className="flex gap-2"><Phone className="h-4 w-4 text-green-600 mt-0.5" aria-hidden="true" />
-                    <a href={isPublic(b.phone) ? `tel:${b.phone.value}` : telHref()} className="text-green-700 underline">{isPublic(b.phone) ? b.phone.value : phoneLabel()}</a>
-                  </div>
+                  {(isPublic(b.phone) || hasVerifiedPhone()) && (
+                    <div className="flex gap-2"><Phone className="h-4 w-4 text-green-600 mt-0.5" aria-hidden="true" />
+                      <a href={isPublic(b.phone) ? `tel:${b.phone.value}` : telHref()} className="text-green-700 underline">{isPublic(b.phone) ? b.phone.value : phoneLabel()}</a>
+                    </div>
+                  )}
                   {isPublic(b.mapUrl) && (
                     <a href={b.mapUrl.value} target="_blank" rel="noopener noreferrer" className="inline-block mt-2 text-green-700 underline">Get directions on Google Maps</a>
                   )}

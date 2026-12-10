@@ -1,130 +1,96 @@
-import Link from 'next/link';
-import { Phone, MessageCircle, MapPin, Clock, Instagram } from 'lucide-react';
-import { siteConfig, DISCLAIMER } from '@/lib/site-config';
-import { telHref, waHref } from '@/lib/clinic';
-import { diseases } from '@/lib/diseases';
+'use client';
 
-export default function Footer() {
-  const featuredDiseases = diseases.slice(0, 12);
+import Link from 'next/link';
+import { Phone, MessageCircle, MapPin, Clock, Instagram, Youtube, CalendarCheck, PhoneCall } from 'lucide-react';
+import { siteConfig, DISCLAIMER } from '@/lib/site-config';
+import { telHref, waHref, hasVerifiedPhone, hasVerifiedWhatsapp } from '@/lib/clinic';
+import { useLocale } from '@/lib/i18n/client';
+import { buttonVariants } from '@/components/ds/Button';
+
+const YOUTUBE = 'https://www.youtube.com/@Thehomeopath07';
+
+export default function Footer({ topics }: { topics: Array<{ slug: string; name: string }> }) {
+  const { t, locale } = useLocale();
+  const hi = locale === 'hi';
+  const linkCls = 'inline-flex min-h-[32px] min-w-[24px] items-center text-navy-300 hover:text-white hover:underline underline-offset-4';
 
   return (
-    <footer className="bg-gray-900 text-gray-300">
-      {/* Main footer */}
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 py-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
-        {/* About */}
+    <footer className="on-dark bg-navy-950 text-navy-300 pb-20 lg:pb-0">
+      <div className="mx-auto grid max-w-7xl gap-10 px-4 py-14 sm:grid-cols-2 sm:px-6 lg:grid-cols-[1.3fr_1fr_1fr_1.1fr]">
         <div>
-          <h3 className="text-white font-bold text-lg mb-4">Dr Adnan Ahmad</h3>
-          <p className="text-sm leading-relaxed mb-4">
-            {siteConfig.clinicName}<br />
-            Homeopathic consultation in Prayagraj (Allahabad)
-          </p>
-          <div className="space-y-2 text-sm">
-            <div className="flex items-start gap-2">
-              <MapPin className="h-4 w-4 mt-0.5 text-green-400 shrink-0" />
-              <span>{siteConfig.address}</span>
-            </div>
-            <div className="flex items-center gap-2">
-              <Clock className="h-4 w-4 text-green-400 shrink-0" />
-              <span>{siteConfig.openingHours || 'Timings: please call or message the clinic'}</span>
-            </div>
-            <div className="flex items-center gap-2">
-              <Phone className="h-4 w-4 text-green-400 shrink-0" />
-              <a href={telHref()} className="hover:text-green-400 transition-colors">
-                {siteConfig.phone}
+          <p className="font-display text-lg font-bold text-white">Dr Adnan Ahmad</p>
+          <p className="mt-1 text-sm">{siteConfig.clinicName}</p>
+          <ul className="mt-5 space-y-3 text-sm">
+            <li className="flex items-start gap-2.5"><MapPin aria-hidden="true" className="mt-0.5 h-4 w-4 shrink-0 text-green-300" />{hi ? t.home.contact.city : siteConfig.address}</li>
+            <li className="flex items-start gap-2.5"><Clock aria-hidden="true" className="mt-0.5 h-4 w-4 shrink-0 text-green-300" />{siteConfig.openingHours || t.home.clinic.hoursPending}</li>
+            {hasVerifiedPhone() && (
+              <li className="flex items-start gap-2.5"><Phone aria-hidden="true" className="mt-0.5 h-4 w-4 shrink-0 text-green-300" /><a href={telHref()} className="hover:text-white">{siteConfig.phone}</a></li>
+            )}
+          </ul>
+          <div className="mt-5 flex gap-2">
+            {siteConfig.socialLinks.instagram && (
+              <a href={siteConfig.socialLinks.instagram} target="_blank" rel="noopener noreferrer" aria-label="Instagram" className="grid h-11 w-11 place-items-center rounded-xl bg-white/5 text-navy-200 hover:bg-white/10 hover:text-white">
+                <Instagram aria-hidden="true" className="h-5 w-5" />
               </a>
-            </div>
+            )}
+            <a href={YOUTUBE} target="_blank" rel="noopener noreferrer" aria-label="YouTube" className="grid h-11 w-11 place-items-center rounded-xl bg-white/5 text-navy-200 hover:bg-white/10 hover:text-white">
+              <Youtube aria-hidden="true" className="h-5 w-5" />
+            </a>
           </div>
-          {siteConfig.socialLinks.instagram && (
-            <div className="flex gap-3 mt-4">
-              <a href={siteConfig.socialLinks.instagram} target="_blank" rel="noopener noreferrer" aria-label="Instagram" className="text-gray-400 hover:text-green-400 transition-colors">
-                <Instagram className="h-5 w-5" />
-              </a>
-            </div>
-          )}
         </div>
 
-        {/* Conditions */}
-        <div>
-          <h3 className="text-white font-bold mb-4">Health Topics</h3>
-          <ul className="space-y-1.5 text-sm">
-            {featuredDiseases.map((d) => (
-              <li key={d.slug}>
-                <Link href={`/${d.slug}`} className="hover:text-green-400 transition-colors">
-                  {d.name}
-                </Link>
-              </li>
+        <nav aria-labelledby="ft-topics">
+          <h2 id="ft-topics" className="mb-3 text-sm font-semibold uppercase tracking-[0.12em] text-white">{t.nav.health}</h2>
+          <ul className="space-y-1 text-sm">
+            {topics.map((d) => (
+              <li key={d.slug}><Link href={`/${d.slug}`} className={linkCls}>{d.name}</Link></li>
             ))}
-            <li>
-              <Link href="/diseases" className="text-green-400 hover:text-green-300 transition-colors font-medium">
-                View All Conditions →
-              </Link>
-            </li>
+            <li><Link href="/diseases" className="inline-flex min-h-[32px] items-center font-semibold text-green-300 hover:text-green-200">{t.nav.allTopics} →</Link></li>
           </ul>
-        </div>
+        </nav>
 
-        {/* Quick links */}
-        <div>
-          <h3 className="text-white font-bold mb-4">Quick Links</h3>
-          <ul className="space-y-1.5 text-sm">
-            <li><Link href="/" className="hover:text-green-400 transition-colors">Home</Link></li>
-            <li><Link href="/about" className="hover:text-green-400 transition-colors">About Dr Adnan</Link></li>
-            <li><Link href="/diseases" className="hover:text-green-400 transition-colors">All Diseases</Link></li>
-            <li><Link href="/blog" className="hover:text-green-400 transition-colors">Health Blog</Link></li>
-            <li><Link href="/videos" className="hover:text-green-400 transition-colors">Video Gallery</Link></li>
-            <li><Link href="/consultation" className="hover:text-green-400 transition-colors">Book Consultation</Link></li>
-            <li><Link href="/contact" className="hover:text-green-400 transition-colors">Contact Us</Link></li>
-            <li><Link href="/privacy-policy" className="hover:text-green-400 transition-colors">Privacy Policy</Link></li>
-            <li><Link href="/terms" className="hover:text-green-400 transition-colors">Terms of Use</Link></li>
-            <li><Link href="/guides" className="hover:text-green-400 transition-colors">Patient Guides</Link></li>
-            <li><Link href="/clinic-locations" className="hover:text-green-400 transition-colors">Clinic Locations</Link></li>
-            <li><Link href="/policies/medical-disclaimer" className="hover:text-green-400 transition-colors">Medical Disclaimer</Link></li>
-            <li><Link href="/policies/editorial-policy" className="hover:text-green-400 transition-colors">Editorial Policy</Link></li>
+        <nav aria-labelledby="ft-links">
+          <h2 id="ft-links" className="mb-3 text-sm font-semibold uppercase tracking-[0.12em] text-white">{hi ? 'जानकारी' : 'Information'}</h2>
+          <ul className="space-y-1 text-sm">
+            <li><Link href="/about" className={linkCls}>{t.nav.about}</Link></li>
+            <li><Link href="/consultation" className={linkCls}>{t.nav.consult}</Link></li>
+            <li><Link href="/videos" className={linkCls}>{t.nav.videos}</Link></li>
+            <li><Link href="/blog" className={linkCls}>{t.nav.blog}</Link></li>
+            <li><Link href="/clinic-locations" className={linkCls}>{hi ? 'क्लिनिक की जगहें' : 'Clinic locations'}</Link></li>
+            <li><Link href="/consultation-checklist" className={linkCls}>{hi ? 'पहली मुलाक़ात की चेकलिस्ट' : 'First-visit checklist'}</Link></li>
+            <li><Link href="/contact" className={linkCls}>{t.nav.contact}</Link></li>
           </ul>
-        </div>
+        </nav>
 
-        {/* Contact CTA */}
         <div>
-          <h3 className="text-white font-bold mb-4">Consultation Book Karein</h3>
-          <p className="text-sm mb-4">Appointment availability ke liye call, WhatsApp ya form ka use karein.</p>
-          <div className="space-y-3">
-            <a
-              href={waHref(siteConfig.whatsappMessage)}
-              className="flex items-center gap-2 bg-green-600 text-white px-4 py-3 rounded-lg text-sm font-medium hover:bg-green-700 transition-colors w-full justify-center"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              <MessageCircle className="h-4 w-4" />
-              WhatsApp Consultation
-            </a>
-            <a
-              href={telHref()}
-              className="flex items-center gap-2 border border-gray-600 text-white px-4 py-3 rounded-lg text-sm font-medium hover:border-green-500 hover:text-green-400 transition-colors w-full justify-center"
-            >
-              <Phone className="h-4 w-4" />
-              Call Now
-            </a>
-            <Link
-              href="/consultation"
-              className="flex items-center gap-2 bg-gray-700 text-white px-4 py-3 rounded-lg text-sm font-medium hover:bg-gray-600 transition-colors w-full justify-center"
-            >
-              Online Form
-            </Link>
+          <h2 className="mb-3 text-sm font-semibold uppercase tracking-[0.12em] text-white">{t.cta.book}</h2>
+          <p className="mb-4 text-sm leading-relaxed">{t.home.contact.intro}</p>
+          <div className="grid gap-2">
+            <Link href="/consultation" className={buttonVariants({ variant: 'inverse', size: 'md', block: true })}><CalendarCheck aria-hidden="true" /> {t.cta.book}</Link>
+            <button type="button" onClick={() => window.dispatchEvent(new CustomEvent('open-enquiry-slider'))} className={buttonVariants({ variant: 'inverseOutline', size: 'md', block: true })}>
+              <PhoneCall aria-hidden="true" /> {t.cta.callback}
+            </button>
+            {hasVerifiedWhatsapp() && (
+              <a href={waHref(siteConfig.whatsappMessage)} target="_blank" rel="noopener noreferrer" className={buttonVariants({ variant: 'inverseOutline', size: 'md', block: true })}>
+                <MessageCircle aria-hidden="true" /> {t.cta.whatsapp}
+              </a>
+            )}
           </div>
         </div>
       </div>
 
-      {/* Disclaimer */}
-      <div className="border-t border-gray-800">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 py-4">
-          <p className="text-xs text-gray-500 text-center leading-relaxed">{DISCLAIMER}</p>
-        </div>
-      </div>
-
-      {/* Copyright */}
-      <div className="border-t border-gray-800">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 py-3 flex flex-col sm:flex-row items-center justify-between gap-2">
-          <p className="text-xs text-gray-600">© {new Date().getFullYear()} {siteConfig.clinicName}. All rights reserved.</p>
-          <p className="text-xs text-gray-600">Allahabad (Prayagraj), Uttar Pradesh, India</p>
+      <div className="border-t border-white/10">
+        <div className="mx-auto max-w-7xl px-4 py-6 sm:px-6">
+          <p className="text-sm leading-relaxed text-navy-300">{DISCLAIMER}</p>
+          <div className="mt-4 flex flex-col gap-3 text-sm sm:flex-row sm:items-center sm:justify-between">
+            <p>© {new Date().getFullYear()} {siteConfig.clinicName}</p>
+            <ul className="flex flex-wrap gap-x-5 gap-y-1">
+              <li><Link href="/privacy-policy" className={linkCls}>{hi ? 'प्राइवेसी' : 'Privacy policy'}</Link></li>
+              <li><Link href="/terms" className={linkCls}>{hi ? 'शर्तें' : 'Terms of use'}</Link></li>
+              <li><Link href="/policies/medical-disclaimer" className={linkCls}>{hi ? 'चिकित्सा अस्वीकरण' : 'Medical disclaimer'}</Link></li>
+              <li><Link href="/policies/editorial-policy" className={linkCls}>{hi ? 'संपादकीय नीति' : 'Editorial policy'}</Link></li>
+            </ul>
+          </div>
         </div>
       </div>
     </footer>

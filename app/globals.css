@@ -2,47 +2,33 @@
 @tailwind components;
 @tailwind utilities;
 
-:root {
-  --foreground-rgb: 0, 0, 0;
-  --background-start-rgb: 214, 219, 220;
-  --background-end-rgb: 255, 255, 255;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --foreground-rgb: 255, 255, 255;
-    --background-start-rgb: 0, 0, 0;
-    --background-end-rgb: 0, 0, 0;
-  }
-}
-
 @layer base {
   :root {
     --background: 0 0% 100%;
-    --foreground: 0 0% 3.9%;
+    --foreground: 214 60% 10%;
     --card: 0 0% 100%;
     --card-foreground: 0 0% 3.9%;
     --popover: 0 0% 100%;
     --popover-foreground: 0 0% 3.9%;
-    --primary: 0 0% 9%;
-    --primary-foreground: 0 0% 98%;
+    --primary: 160 81% 23%;
+    --primary-foreground: 0 0% 100%;
     --secondary: 0 0% 96.1%;
     --secondary-foreground: 0 0% 9%;
     --muted: 0 0% 96.1%;
-    --muted-foreground: 0 0% 45.1%;
+    --muted-foreground: 213 19% 44%;
     --accent: 0 0% 96.1%;
     --accent-foreground: 0 0% 9%;
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 0 0% 98%;
-    --border: 0 0% 89.8%;
-    --input: 0 0% 89.8%;
-    --ring: 0 0% 3.9%;
+    --border: 214 30% 88%;
+    --input: 214 25% 80%;
+    --ring: 160 81% 27%;
     --chart-1: 12 76% 61%;
     --chart-2: 173 58% 39%;
     --chart-3: 197 37% 24%;
     --chart-4: 43 74% 66%;
     --chart-5: 27 87% 67%;
-    --radius: 0.5rem;
+    --radius: 0.75rem;
   }
   .dark {
     --background: 0 0% 3.9%;
@@ -78,14 +64,36 @@
   }
   html {
     scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+    text-rendering: optimizeLegibility;
   }
   body {
-    @apply bg-background text-foreground;
+    @apply bg-background text-foreground antialiased;
+    font-feature-settings: 'cv11', 'ss01';
   }
+  h1, h2, h3, h4 {
+    @apply font-display tracking-tight text-balance;
+  }
+  /* Hindi snippets on English pages use the phone's own Devanagari font (no download).
+     Whole Hindi pages opt in to the web font with .font-hindi-page. */
+  [lang='hi'] { line-height: 1.7; }
+  .font-hindi-page, .font-hindi-page [lang='hi'] {
+    font-family: var(--font-hindi), var(--font-sans), system-ui, sans-serif;
+  }
+  [lang='hi'] h1, [lang='hi'] h2, [lang='hi'] h3 { letter-spacing: 0; line-height: 1.35; }
+  /* WCAG 2.4.7 / 2.4.11: a strong, visible focus ring everywhere */
   :focus-visible {
-    outline: 3px solid rgb(22 163 74);
+    outline: 3px solid #0b6a4b;
     outline-offset: 3px;
+    border-radius: 4px;
   }
+  .on-dark :focus-visible, .bg-navy-950 :focus-visible, .bg-gray-900 :focus-visible, .bg-gray-950 :focus-visible {
+    outline-color: #7dd3b0;
+  }
+  /* Anchor targets are not hidden under the sticky header (WCAG 2.4.11) */
+  [id] { scroll-margin-top: 6rem; }
+  ::selection { background: #b2e6cf; color: #0a1628; }
+  img, video { max-width: 100%; height: auto; }
 }
 
 @keyframes spinY {
@@ -129,11 +137,19 @@
   }
 }
 
+/* WCAG 2.3.3: respect "reduce motion" everywhere */
 @media (prefers-reduced-motion: reduce) {
-  .animate-\[spinY_24s_linear_infinite\],
-  .animate-\[pulseGlow_3s_ease-in-out_infinite\],
-  .animate-\[ctaFloat_4s_ease-in-out_infinite\],
-  .animate-\[onlinePulse_2s_ease-out_infinite\] {
-    animation: none !important;
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
   }
+}
+
+@layer utilities {
+  .text-balance { text-wrap: balance; }
+  .text-pretty { text-wrap: pretty; }
+  .pb-safe { padding-bottom: max(0.5rem, env(safe-area-inset-bottom)); }
 }

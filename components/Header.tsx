@@ -1,318 +1,206 @@
 'use client';
 
 import Link from 'next/link';
-import { usePathname } from 'next/navigation';
 import { useEffect, useRef, useState } from 'react';
-import { Phone, Menu, X, MessageCircle, ChevronDown, ArrowRight } from 'lucide-react';
+import { Menu, X, ChevronDown, ArrowRight, Phone, PhoneCall, Languages } from 'lucide-react';
 import { siteConfig } from '@/lib/site-config';
-import { telHref, waHref, hasVerifiedWhatsapp } from '@/lib/clinic';
+import { telHref, hasVerifiedPhone } from '@/lib/clinic';
+import { useLocale } from '@/lib/i18n/client';
+import { switchPath } from '@/lib/i18n/config';
+import { buttonVariants } from '@/components/ds/Button';
 import { cn } from '@/lib/utils';
 
-const navLinks = [
-  { label: 'Home', href: '/' },
-  {
-    label: 'Diseases',
-    href: '/diseases',
-    children: [
-      { label: 'Hair Fall', href: '/hair-fall-homeopathy-treatment-allahabad' },
-      { label: 'Piles', href: '/piles-treatment-homeopathy-allahabad' },
-      { label: 'Skin Disease', href: '/skin-disease-eczema-psoriasis-homeopathy-treatment' },
-      { label: 'Acne', href: '/acne-homeopathy-treatment' },
-      { label: 'Migraine', href: '/migraine-headache-homeopathy-treatment' },
-      { label: 'All Health Topics', href: '/diseases' },
-    ],
-  },
-  { label: 'Guides', href: '/guides' },
-  { label: 'Videos', href: '/videos' },
-  { label: 'Blog', href: '/blog' },
-  { label: 'About', href: '/about' },
-  { label: 'Contact', href: '/contact' },
+const healthLinks = [
+  { en: 'Hair fall', hi: 'बाल झड़ना', href: '/hair-fall-homeopathy-treatment-allahabad' },
+  { en: 'Piles', hi: 'बवासीर', href: '/piles-treatment-homeopathy-allahabad' },
+  { en: 'Skin problems', hi: 'त्वचा रोग', href: '/skin-disease-eczema-psoriasis-homeopathy-treatment' },
+  { en: 'Acne', hi: 'मुँहासे', href: '/acne-homeopathy-treatment' },
+  { en: 'Migraine', hi: 'माइग्रेन', href: '/migraine-headache-homeopathy-treatment' },
 ];
 
+function openCallback() {
+  window.dispatchEvent(new CustomEvent('open-enquiry-slider'));
+}
+
+/**
+ * Site header. The "Health topics" menu uses the disclosure pattern (button + list of links),
+ * which works with keyboard, touch and screen readers. Esc closes menus and returns focus.
+ */
 export default function Header() {
-  const pathname = usePathname();
-  const dropdownRef = useRef<HTMLDivElement>(null);
+  const { t, locale, pathname } = useLocale();
   const [mobileOpen, setMobileOpen] = useState(false);
-  const [dropdownOpen, setDropdownOpen] = useState(false);
-  const [mobileDiseasesOpen, setMobileDiseasesOpen] = useState(false);
+  const [topicsOpen, setTopicsOpen] = useState(false);
+  const topicsRef = useRef<HTMLDivElement>(null);
+  const topicsBtnRef = useRef<HTMLButtonElement>(null);
+  const menuBtnRef = useRef<HTMLButtonElement>(null);
+  const homeHref = locale === 'hi' ? '/hi' : '/';
+  const otherLocale = locale === 'hi' ? 'en' : 'hi';
+
+  const nav = [
+    { label: t.nav.about, href: '/about' },
+    { label: t.nav.consult, href: '/consultation' },
+    { label: t.nav.videos, href: '/videos' },
+    { label: t.nav.blog, href: '/blog' },
+    { label: t.nav.contact, href: '/contact' },
+  ];
 
   useEffect(() => {
     setMobileOpen(false);
-    setDropdownOpen(false);
-    setMobileDiseasesOpen(false);
+    setTopicsOpen(false);
   }, [pathname]);
 
   useEffect(() => {
-    function handleKeyDown(event: KeyboardEvent) {
-      if (event.key === 'Escape') {
-        setDropdownOpen(false);
+    function onKey(e: KeyboardEvent) {
+      if (e.key !== 'Escape') return;
+      if (topicsOpen) {
+        setTopicsOpen(false);
+        topicsBtnRef.current?.focus();
+      } else if (mobileOpen) {
         setMobileOpen(false);
-        setMobileDiseasesOpen(false);
+        menuBtnRef.current?.focus();
       }
     }
+    function onClick(e: MouseEvent) {
+      if (topicsOpen && topicsRef.current && !topicsRef.current.contains(e.target as Node)) setTopicsOpen(false);
+    }
+    window.addEventListener('keydown', onKey);
+    document.addEventListener('mousedown', onClick);
+    return () => {
+      window.removeEventListener('keydown', onKey);
+      document.removeEventListener('mousedown', onClick);
+    };
+  }, [topicsOpen, mobileOpen]);
 
-    window.addEventListener('keydown', handleKeyDown);
-    return () => window.removeEventListener('keydown', handleKeyDown);
-  }, []);
-
-  function isActive(href: string) {
-    return href === '/' ? pathname === '/' : pathname.startsWith(href);
-  }
-
-  function focusFirstDropdownLink() {
-    requestAnimationFrame(() => {
-      dropdownRef.current?.querySelector<HTMLAnchorElement>('a')?.focus();
-    });
-  }
-
-  const whatsappUrl = waHref(siteConfig.whatsappMessage);
+  const isActive = (href: string) => (href === '/' ? pathname === '/' : pathname.startsWith(href));
+  const linkClass = (active: boolean) =>
+    cn(
+      'inline-flex min-h-[44px] items-center rounded-lg px-3 text-[0.95rem] font-medium transition-colors',
+      active ? 'text-green-800 underline decoration-2 underline-offset-[10px]' : 'text-navy-700 hover:bg-navy-50 hover:text-navy-950',
+    );
 
   return (
-    <header className="sticky top-0 z-50 border-b border-gray-200 bg-white/95 shadow-sm backdrop-blur">
-      <div className="hidden bg-green-700 px-4 py-1.5 text-xs text-white sm:block">
-        <div className="mx-auto flex max-w-7xl items-center justify-between gap-4">
-          <span className="hidden sm:inline">German Homoeopathic Clinic · Prayagraj (Allahabad)</span>
-          <div className="ml-auto flex items-center gap-4">
-            <a
-              href={whatsappUrl}
-              className="flex items-center gap-1 transition-colors hover:text-green-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-green-700"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              <MessageCircle className="h-3 w-3" aria-hidden="true" />
-              {hasVerifiedWhatsapp() ? 'WhatsApp Now' : 'Send Enquiry'}
-            </a>
-            <a
-              href={telHref()}
-              className="flex items-center gap-1 transition-colors hover:text-green-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-green-700"
-            >
-              <Phone className="h-3 w-3" aria-hidden="true" />
-              {siteConfig.phone}
-            </a>
-          </div>
-        </div>
-      </div>
-
-      <div className="mx-auto flex h-14 max-w-7xl items-center justify-between gap-3 px-4 sm:h-16 sm:px-6">
-        <Link
-          href="/"
-          className="flex flex-col leading-tight rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-green-600 focus-visible:ring-offset-2"
-        >
-          <span className="text-base font-bold text-gray-900 sm:text-lg">Dr Adnan Ahmad</span>
-          <span className="text-xs font-medium text-green-700">{siteConfig.doctorDegree ? `${siteConfig.doctorDegree} · ` : ''}{siteConfig.clinicName}</span>
+    <header className="sticky top-0 z-40 border-b border-navy-100 bg-white/95 backdrop-blur supports-[backdrop-filter]:bg-white/85">
+      <div className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-3 px-4 sm:px-6 lg:h-[4.5rem]">
+        <Link href={homeHref} className="flex min-w-0 items-center gap-3 rounded-lg" aria-label={`${siteConfig.name}, ${siteConfig.clinicName}: ${t.nav.home}`}>
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src="/images/dr-adnan-ahmad-avatar-96.webp" alt="" width={40} height={40} className="h-10 w-10 shrink-0 rounded-full object-cover ring-2 ring-green-100" />
+          <span className="flex min-w-0 flex-col leading-tight">
+            <span className="truncate font-display text-[1.05rem] font-bold text-navy-950">Dr Adnan Ahmad</span>
+            <span className="truncate text-xs font-medium text-green-800 sm:text-[0.8rem]">{siteConfig.clinicName}</span>
+          </span>
         </Link>
 
-        <nav aria-label="Primary navigation" className="hidden items-center gap-1 lg:flex">
-          {navLinks.map((link) => {
-            const active = isActive(link.href);
-
-            if (link.children) {
-              return (
-                <div
-                  key={link.label}
-                  ref={dropdownRef}
-                  className="relative"
-                  onMouseEnter={() => setDropdownOpen(true)}
-                  onMouseLeave={() => setDropdownOpen(false)}
-                >
-                  <button
-                    type="button"
-                    aria-controls="diseases-menu"
-                    aria-expanded={dropdownOpen}
-                    aria-haspopup="menu"
-                    className={cn(
-                      'flex items-center gap-1 rounded-md px-3 py-2 text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-green-600 focus-visible:ring-offset-2',
-                      active || dropdownOpen ? 'bg-green-50 text-green-700' : 'text-gray-700 hover:bg-green-50 hover:text-green-700',
-                    )}
-                    onClick={() => setDropdownOpen((value) => !value)}
-                    onFocus={() => setDropdownOpen(true)}
-                    onKeyDown={(event) => {
-                      if (event.key === 'ArrowDown') {
-                        event.preventDefault();
-                        setDropdownOpen(true);
-                        focusFirstDropdownLink();
-                      }
-                    }}
-                  >
-                    {link.label}
-                    <ChevronDown className={cn('h-3.5 w-3.5 transition-transform', dropdownOpen && 'rotate-180')} aria-hidden="true" />
-                  </button>
-                  <div
-                    id="diseases-menu"
-                    role="menu"
-                    aria-label="Disease pages"
-                    aria-hidden={!dropdownOpen}
-                    className={cn(
-                      'absolute left-0 top-full w-60 rounded-xl border border-gray-200 bg-white p-2 shadow-xl shadow-gray-900/10 transition-all duration-200',
-                      dropdownOpen ? 'visible translate-y-0 opacity-100' : 'invisible pointer-events-none -translate-y-2 opacity-0',
-                    )}
-                  >
-                    <div className="mb-1 border-b border-gray-100 px-3 py-2">
-                      <p className="text-[10px] font-bold uppercase tracking-[0.16em] text-green-700">Explore conditions</p>
-                      <p className="mt-1 text-xs text-gray-500">Personalized homeopathic care</p>
-                    </div>
-                    {link.children.map((child) => (
-                      <Link
-                        key={child.href}
-                        href={child.href}
-                        role="menuitem"
-                        tabIndex={dropdownOpen ? 0 : -1}
-                        className="flex items-center justify-between rounded-lg px-3 py-2 text-sm text-gray-700 transition-colors hover:bg-green-50 hover:text-green-700 focus-visible:bg-green-50 focus-visible:text-green-700 focus-visible:outline-none"
-                        onClick={() => setDropdownOpen(false)}
-                      >
-                        {child.label}
-                        {child.href === '/diseases' && <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />}
-                      </Link>
-                    ))}
-                  </div>
-                </div>
-              );
-            }
-
-            return (
-              <Link
-                key={link.href}
-                href={link.href}
-                aria-current={active ? 'page' : undefined}
-                className={cn(
-                  'rounded-md px-3 py-2 text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-green-600 focus-visible:ring-offset-2',
-                  active ? 'bg-green-50 text-green-700' : 'text-gray-700 hover:bg-green-50 hover:text-green-700',
-                )}
-              >
-                {link.label}
-              </Link>
-            );
-          })}
+        <nav aria-label={t.nav.primary} className="hidden items-center gap-0.5 xl:flex">
+          <div ref={topicsRef} className="relative">
+            <button
+              ref={topicsBtnRef}
+              type="button"
+              aria-expanded={topicsOpen}
+              aria-controls="topics-menu"
+              onClick={() => setTopicsOpen((v) => !v)}
+              className={cn(linkClass(isActive('/diseases')), 'gap-1')}
+            >
+              {t.nav.health}
+              <ChevronDown aria-hidden="true" className={cn('h-4 w-4 transition-transform', topicsOpen && 'rotate-180')} />
+            </button>
+            <div id="topics-menu" hidden={!topicsOpen} className="absolute left-0 top-full mt-2 w-72 rounded-2xl border border-navy-100 bg-white p-2 shadow-raised">
+              <p className="px-3 pb-1 pt-2 text-xs font-semibold uppercase tracking-[0.12em] text-navy-600">{t.nav.healthMenuTitle}</p>
+              <ul>
+                {healthLinks.map((l) => (
+                  <li key={l.href}>
+                    <Link href={l.href} className="flex min-h-[44px] items-center rounded-lg px-3 text-[0.95rem] text-navy-800 hover:bg-green-50 hover:text-green-800">
+                      {locale === 'hi' ? l.hi : l.en}
+                    </Link>
+                  </li>
+                ))}
+                <li className="mt-1 border-t border-navy-100 pt-1">
+                  <Link href="/diseases" className="flex min-h-[44px] items-center justify-between rounded-lg px-3 text-[0.95rem] font-semibold text-green-800 hover:bg-green-50">
+                    {t.nav.allTopics} <ArrowRight aria-hidden="true" className="h-4 w-4" />
+                  </Link>
+                </li>
+              </ul>
+            </div>
+          </div>
+          {nav.map((l) => (
+            <Link key={l.href} href={l.href} aria-current={isActive(l.href) ? 'page' : undefined} className={linkClass(isActive(l.href))}>
+              {l.label}
+            </Link>
+          ))}
         </nav>
 
-        <div className="hidden items-center gap-2 lg:flex">
-          <a
-            href={whatsappUrl}
-            className="flex items-center gap-2 rounded-lg bg-green-600 px-4 py-2 text-sm font-medium text-white transition-colors hover:bg-green-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-green-600 focus-visible:ring-offset-2"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <MessageCircle className="h-4 w-4" aria-hidden="true" />
-            WhatsApp
-          </a>
+        <div className="flex items-center gap-2">
           <Link
-            href="/consultation"
-            className="flex items-center gap-2 rounded-lg bg-gray-900 px-4 py-2 text-sm font-medium text-white transition-colors hover:bg-gray-800 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gray-900 focus-visible:ring-offset-2"
+            href={switchPath(pathname, otherLocale)}
+            hrefLang={otherLocale}
+            lang={otherLocale}
+            aria-label={t.meta.switchToLabel}
+            className="inline-flex min-h-[44px] items-center gap-1.5 rounded-lg px-2.5 text-sm font-semibold text-navy-700 hover:bg-navy-50 hover:text-navy-950"
           >
-            Book Consultation
+            <Languages aria-hidden="true" className="h-4 w-4" />
+            <span>{t.meta.switchTo}</span>
           </Link>
-        </div>
-
-        <div className="flex items-center gap-1.5 lg:hidden">
-        <a
-          href={telHref()}
-          aria-label="Call the clinic"
-          className="grid h-11 w-11 place-items-center rounded-xl bg-green-50 text-green-700 transition-colors hover:bg-green-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-green-600 focus-visible:ring-offset-2"
-        >
-          <Phone className="h-5 w-5" aria-hidden="true" />
-        </a>
-        <button
-          type="button"
-          className="grid h-11 w-11 place-items-center rounded-xl text-gray-800 transition-colors hover:bg-green-50 hover:text-green-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-green-600 focus-visible:ring-offset-2 lg:hidden"
-          onClick={() => setMobileOpen((value) => !value)}
-          aria-label={mobileOpen ? 'Close navigation menu' : 'Open navigation menu'}
-          aria-expanded={mobileOpen}
-          aria-controls="mobile-navigation"
-        >
-          {mobileOpen ? <X className="h-6 w-6" aria-hidden="true" /> : <Menu className="h-6 w-6" aria-hidden="true" />}
-        </button>
+          <div className="hidden items-center gap-2 md:flex">
+            {hasVerifiedPhone() && (
+              <a href={telHref()} className={buttonVariants({ variant: 'ghost', size: 'sm' })}>
+                <Phone aria-hidden="true" /> {siteConfig.phone}
+              </a>
+            )}
+            <button type="button" onClick={openCallback} className={cn(buttonVariants({ variant: 'outline', size: 'sm' }), 'hidden lg:inline-flex')}>
+              <PhoneCall aria-hidden="true" /> {t.cta.callbackShort}
+            </button>
+            <Link href="/consultation" className={buttonVariants({ variant: 'primary', size: 'sm' })}>
+              {t.cta.book}
+            </Link>
+          </div>
+          <button
+            ref={menuBtnRef}
+            type="button"
+            className={cn(buttonVariants({ variant: 'ghost', size: 'icon' }), 'text-navy-900 xl:hidden')}
+            onClick={() => setMobileOpen((v) => !v)}
+            aria-label={mobileOpen ? t.nav.closeMenu : t.nav.openMenu}
+            aria-expanded={mobileOpen}
+            aria-controls="mobile-navigation"
+          >
+            {mobileOpen ? <X aria-hidden="true" className="!h-6 !w-6" /> : <Menu aria-hidden="true" className="!h-6 !w-6" />}
+          </button>
         </div>
       </div>
 
-      {mobileOpen && (
-        <div id="mobile-navigation" className="border-t border-gray-200 bg-white shadow-lg lg:hidden">
-          <nav aria-label="Mobile navigation" className="mx-auto max-w-7xl px-4 py-4 sm:px-6">
-            <div className="flex flex-col gap-1">
-              {navLinks.map((link) => {
-                const active = isActive(link.href);
-
-                if (link.children) {
-                  return (
-                    <div key={link.label} className="rounded-xl border border-gray-100 bg-gray-50/70 p-1">
-                      <div className="flex items-center gap-1">
-                        <Link
-                          href={link.href}
-                          aria-current={active ? 'page' : undefined}
-                          className={cn(
-                            'flex-1 rounded-lg px-3 py-2.5 text-sm font-semibold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-green-600',
-                            active ? 'text-green-700' : 'text-gray-800',
-                          )}
-                          onClick={() => setMobileOpen(false)}
-                        >
-                          {link.label}
-                        </Link>
-                        <button
-                          type="button"
-                          aria-label={`${mobileDiseasesOpen ? 'Collapse' : 'Expand'} disease menu`}
-                          aria-expanded={mobileDiseasesOpen}
-                          aria-controls="mobile-diseases-menu"
-                          className="rounded-lg p-2 text-gray-600 transition-colors hover:bg-white hover:text-green-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-green-600"
-                          onClick={() => setMobileDiseasesOpen((value) => !value)}
-                        >
-                          <ChevronDown className={cn('h-4 w-4 transition-transform', mobileDiseasesOpen && 'rotate-180')} aria-hidden="true" />
-                        </button>
-                      </div>
-                      {mobileDiseasesOpen && (
-                        <div id="mobile-diseases-menu" className="border-t border-gray-200 px-2 pb-2 pt-1">
-                          {link.children.map((child) => (
-                            <Link
-                              key={child.href}
-                              href={child.href}
-                              className="flex items-center justify-between rounded-lg px-3 py-2 text-sm text-gray-600 transition-colors hover:bg-white hover:text-green-700 focus-visible:bg-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-green-600"
-                              onClick={() => setMobileOpen(false)}
-                            >
-                              {child.label}
-                              {child.href === '/diseases' && <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />}
-                            </Link>
-                          ))}
-                        </div>
-                      )}
-                    </div>
-                  );
-                }
-
-                return (
-                  <Link
-                    key={link.href}
-                    href={link.href}
-                    aria-current={active ? 'page' : undefined}
-                    className={cn(
-                      'rounded-xl px-3 py-2.5 text-sm font-medium transition-colors hover:bg-green-50 hover:text-green-700 focus-visible:bg-green-50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-green-600',
-                      active ? 'bg-green-50 text-green-700' : 'text-gray-700',
-                    )}
-                    onClick={() => setMobileOpen(false)}
-                  >
-                    {link.label}
-                  </Link>
-                );
-              })}
-            </div>
-            <div className="mt-4 grid gap-2 border-t border-gray-100 pt-4 sm:grid-cols-2">
-              <a
-                href={whatsappUrl}
-                className="flex items-center justify-center gap-2 rounded-xl bg-green-600 px-4 py-3 text-sm font-semibold text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-green-600 focus-visible:ring-offset-2"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                <MessageCircle className="h-4 w-4" aria-hidden="true" />
-                WhatsApp Consultation
-              </a>
-              <Link
-                href="/consultation"
-                className="flex items-center justify-center gap-2 rounded-xl bg-gray-900 px-4 py-3 text-sm font-semibold text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gray-900 focus-visible:ring-offset-2"
-                onClick={() => setMobileOpen(false)}
-              >
-                Book Consultation
+      <div id="mobile-navigation" hidden={!mobileOpen} className="max-h-[calc(100dvh-4rem)] overflow-y-auto border-t border-navy-100 bg-white xl:hidden">
+        <nav aria-label={t.nav.primary} className="mx-auto max-w-7xl px-4 pb-6 pt-3 sm:px-6">
+          <p className="px-3 pb-1 pt-2 text-xs font-semibold uppercase tracking-[0.12em] text-navy-600">{t.nav.health}</p>
+          <ul className="grid grid-cols-2 gap-1">
+            {healthLinks.map((l) => (
+              <li key={l.href}>
+                <Link href={l.href} className="flex min-h-[44px] items-center rounded-lg px-3 text-[0.95rem] text-navy-800 hover:bg-green-50">
+                  {locale === 'hi' ? l.hi : l.en}
+                </Link>
+              </li>
+            ))}
+            <li>
+              <Link href="/diseases" className="flex min-h-[44px] items-center gap-1 rounded-lg px-3 text-[0.95rem] font-semibold text-green-800 hover:bg-green-50">
+                {t.nav.allTopics} <ArrowRight aria-hidden="true" className="h-4 w-4" />
               </Link>
-            </div>
-          </nav>
-        </div>
-      )}
+            </li>
+          </ul>
+          <ul className="mt-3 border-t border-navy-100 pt-3">
+            <li><Link href={homeHref} aria-current={pathname === homeHref ? 'page' : undefined} className="flex min-h-[48px] items-center rounded-lg px-3 text-base font-medium text-navy-900 hover:bg-navy-50">{t.nav.home}</Link></li>
+            {nav.map((l) => (
+              <li key={l.href}>
+                <Link href={l.href} aria-current={isActive(l.href) ? 'page' : undefined} className={cn('flex min-h-[48px] items-center rounded-lg px-3 text-base font-medium hover:bg-navy-50', isActive(l.href) ? 'text-green-800' : 'text-navy-900')}>
+                  {l.label}
+                </Link>
+              </li>
+            ))}
+          </ul>
+          <div className="mt-4 grid gap-2 border-t border-navy-100 pt-4 sm:grid-cols-2">
+            <Link href="/consultation" className={buttonVariants({ variant: 'primary', size: 'md', block: true })}>{t.cta.book}</Link>
+            <button type="button" onClick={() => { setMobileOpen(false); openCallback(); }} className={buttonVariants({ variant: 'outline', size: 'md', block: true })}>
+              <PhoneCall aria-hidden="true" /> {t.cta.callback}
+            </button>
+          </div>
+        </nav>
+      </div>
     </header>
   );
 }

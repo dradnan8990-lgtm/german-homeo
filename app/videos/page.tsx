@@ -64,7 +64,7 @@ export default function VideosPage() {
                           // eslint-disable-next-line @next/next/no-img-element
                           <img src={t} alt={`Thumbnail: ${v.title}`} className="w-full h-full object-cover opacity-90" loading="lazy" />
                         ) : (
-                          <span className="text-gray-400 text-sm">Instagram reel</span>
+                          <span className="text-gray-500 text-sm">Instagram reel</span>
                         )}
                         <PlayCircle className="absolute h-12 w-12 text-white drop-shadow" />
                         {v.durationSec && (

@@ -1,4 +1,5 @@
 import type { Config } from 'tailwindcss';
+import { tokens } from './lib/design/tokens';
 
 const config: Config = {
   darkMode: ['class'],
@@ -8,7 +9,15 @@ const config: Config = {
     './app/**/*.{js,ts,jsx,tsx,mdx}',
   ],
   theme: {
+    container: { center: true, padding: { DEFAULT: '1rem', sm: '1.5rem' }, screens: { '2xl': '80rem' } },
     extend: {
+      fontFamily: {
+        sans: ['var(--font-sans)', 'system-ui', 'Segoe UI', 'Roboto', 'Arial', 'sans-serif'],
+        display: ['var(--font-display)', 'var(--font-sans)', 'system-ui', 'sans-serif'],
+        hindi: ['var(--font-hindi)', 'var(--font-sans)', 'system-ui', 'sans-serif'],
+      },
+      boxShadow: tokens.shadow,
+      maxWidth: { prose: '68ch' },
       backgroundImage: {
         'gradient-radial': 'radial-gradient(var(--tw-gradient-stops))',
         'gradient-conic':
@@ -20,6 +29,11 @@ const config: Config = {
         sm: 'calc(var(--radius) - 4px)',
       },
       colors: {
+        // Brand palettes (lib/design/tokens.ts). gray = navy-tinted slate, green = brand green.
+        gray: tokens.color.navy,
+        navy: tokens.color.navy,
+        green: tokens.color.green,
+        teal: tokens.color.teal,
         background: 'hsl(var(--background))',
         foreground: 'hsl(var(--foreground))',
         card: {

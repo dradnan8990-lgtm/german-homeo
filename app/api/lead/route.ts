@@ -1,5 +1,5 @@
 import { NextResponse } from 'next/server';
-import { supabase } from '@/lib/supabase';
+import { supabase, isSupabaseConfigured } from '@/lib/supabase';
 import { attributionFields, isMissingColumnError } from '@/lib/lead-fields';
 
 export async function POST(req: Request) {
@@ -18,6 +18,11 @@ export async function POST(req: Request) {
     }
     if (body.consent !== true) {
       return NextResponse.json({ error: 'Please tick the consent box so the clinic can contact you.' }, { status: 400 });
+    }
+
+    // Honest state for the form: nothing can be saved until the database keys are added.
+    if (!isSupabaseConfigured()) {
+      return NextResponse.json({ code: 'not_configured', error: 'Online requests are not switched on yet.' }, { status: 503 });
     }
 
     const legacy = { name, phone, problem, source, page_url: pageUrl, lead_type: leadType };

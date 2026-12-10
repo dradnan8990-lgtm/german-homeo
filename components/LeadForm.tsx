@@ -1,135 +1,167 @@
 'use client';
 
-import { useState } from 'react';
+import { useRef, useState } from 'react';
 import { usePathname } from 'next/navigation';
-import { Send, CircleCheck as CheckCircle, Loader as Loader2 } from 'lucide-react';
+import { PhoneCall } from 'lucide-react';
 import ConsentCheckbox from '@/components/ConsentCheckbox';
 import { getAttribution } from '@/lib/attribution';
 import { track } from '@/lib/track';
-
+import { useLocale } from '@/lib/i18n/client';
+import { DEFAULT_COUNTRY, validatePhone, toE164, type Country } from '@/lib/intl';
+import { TextField, TextAreaField } from '@/components/ds/Field';
+import { PhoneField } from '@/components/ds/PhoneField';
+import { Button } from '@/components/ds/Button';
+import { FormStatusMessage, Spinner, useLeadSubmit } from '@/components/ds/FormStatus';
+import { cn } from '@/lib/utils';
 
 interface LeadFormProps {
   title?: string;
   subtitle?: string;
+  /** Inside the slide-in panel: no card chrome, no heading. */
   compact?: boolean;
   defaultProblem?: string;
+  idPrefix?: string;
+  placement?: string;
+  className?: string;
 }
 
-export default function LeadForm({ title = 'Request a Callback', subtitle = 'Leave your name and number. The clinic will call you back during clinic hours to arrange your consultation.', compact = false, defaultProblem = '' }: LeadFormProps) {
+type Errors = Partial<Record<'name' | 'phone' | 'consent', string>>;
+
+/** Callback request form (name + phone + short note). Used on the homepage, contact page and slide-in panel. */
+export default function LeadForm({ title, subtitle, compact = false, defaultProblem = '', idPrefix = 'lf', placement = 'body', className }: LeadFormProps) {
   const pathname = usePathname();
-  const [form, setForm] = useState({ name: '', phone: '', problem: defaultProblem });
+  const { t, locale } = useLocale();
+  const f = t.form;
+  const [name, setName] = useState('');
+  const [country, setCountry] = useState<Country>(DEFAULT_COUNTRY);
+  const [phone, setPhone] = useState('');
+  const [problem, setProblem] = useState(defaultProblem);
   const [consent, setConsent] = useState(false);
-  const [loading, setLoading] = useState(false);
-  const [success, setSuccess] = useState(false);
-  const [error, setError] = useState('');
+  const [errors, setErrors] = useState<Errors>({});
+  const { state, submit, reset } = useLeadSubmit('/api/lead');
+  const statusRef = useRef<HTMLDivElement>(null);
+  const formRef = useRef<HTMLFormElement>(null);
 
-  async function handleSubmit(e: React.FormEvent) {
-    e.preventDefault();
-    setLoading(true);
-    setError('');
-
-    try {
-      const res = await fetch('/api/lead', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
-          ...form,
-          ...getAttribution(),
-          consent,
-          source: document.referrer || 'direct',
-          page_url: pathname,
-          lead_type: 'form',
-        }),
-      });
-
-      if (res.ok) {
-        track('lead_form_submit', { form: 'lead_form' });
-        setSuccess(true);
-      } else {
-        setError('Sorry, that did not send. Please call or WhatsApp the clinic instead.');
-      }
-    } catch {
-      setError('Network error. Please try again.');
-    } finally {
-      setLoading(false);
-    }
+  function validate(): Errors {
+    const e: Errors = {};
+    if (!name.trim()) e.name = f.errors.nameRequired;
+    const p = validatePhone(country, phone);
+    if (p === 'required') e.phone = f.errors.phoneRequired;
+    else if (p === 'length') e.phone = f.errors.phoneLength;
+    if (!consent) e.consent = f.errors.consent;
+    return e;
   }
 
-  if (success) {
+  async function handleSubmit(ev: React.FormEvent) {
+    ev.preventDefault();
+    const e = validate();
+    setErrors(e);
+    if (Object.keys(e).length) {
+      // Move focus to the first field with a problem (WCAG 3.3.1).
+      const first = Object.keys(e)[0];
+      formRef.current?.querySelector<HTMLElement>(`#${idPrefix}-${first}`)?.focus();
+      return;
+    }
+    const result = await submit({
+      name: name.trim(),
+      phone: toE164(country, phone),
+      problem: [problem.trim(), country.code !== 'IN' ? `[Country: ${country.name}]` : ''].filter(Boolean).join(' '),
+      ...getAttribution(),
+      consent,
+      source: document.referrer || 'direct',
+      page_url: pathname,
+      lead_type: 'form',
+    });
+    if (result === 'success') track('lead_form_submit', { form: placement });
+    requestAnimationFrame(() => statusRef.current?.focus());
+  }
+
+  const titleId = `${idPrefix}-title`;
+
+  if (state === 'success') {
     return (
-      <div className={`${compact ? 'p-4' : 'p-6 sm:p-8'} bg-green-50 border border-green-200 rounded-xl text-center`}>
-        <CheckCircle className="h-12 w-12 text-green-600 mx-auto mb-3" />
-        <h3 className="font-bold text-gray-900 text-lg mb-2">Your Request Was Sent</h3>
-        <p className="text-gray-600 text-sm">
-          Dr Adnan Ahmad or the clinic team will contact you soon. For urgent help, please call the clinic.
-        </p>
+      <div className={cn(!compact && 'rounded-2xl border border-navy-100 bg-white p-6 shadow-card sm:p-8', className)}>
+        <FormStatusMessage
+          ref={statusRef}
+          state="success"
+          title={f.status.successTitle}
+          body={f.status.successBody}
+          action={
+            <Button variant="outline" size="sm" onClick={() => { setName(''); setPhone(''); setProblem(''); setConsent(false); reset(); }}>
+              {f.status.sendAnother}
+            </Button>
+          }
+        />
       </div>
     );
   }
 
   return (
-    <div className={`${compact ? 'p-4' : 'p-6 sm:p-8'} bg-white border border-gray-200 rounded-xl shadow-sm`}>
-      {!compact && (
-        <>
-          <h3 className="font-bold text-gray-900 text-xl mb-1">{title}</h3>
-          <p className="text-gray-500 text-sm mb-5">{subtitle}</p>
-        </>
+    <div className={cn(!compact && 'rounded-2xl border border-navy-100 bg-white p-6 shadow-card sm:p-8', className)}>
+      {!compact && (title || subtitle) && (
+        <div className="mb-5">
+          {title && <h3 id={titleId} className="text-xl font-bold text-navy-950">{title}</h3>}
+          {subtitle && <p className="mt-1 text-sm leading-relaxed text-navy-600">{subtitle}</p>}
+        </div>
       )}
-      <form onSubmit={handleSubmit} className="space-y-3">
+      <form ref={formRef} onSubmit={handleSubmit} noValidate aria-labelledby={!compact && title ? titleId : undefined} className="space-y-4">
+        {Object.keys(errors).length > 1 && (
+          <p role="alert" className="rounded-lg bg-red-50 px-3 py-2 text-sm font-medium text-red-800">{f.errors.summary}</p>
+        )}
+        <TextField
+          id={`${idPrefix}-name`}
+          label={f.name}
+          required
+          requiredText={f.required}
+          autoComplete="name"
+          placeholder={f.namePlaceholder}
+          value={name}
+          onChange={(e) => setName(e.target.value)}
+          error={errors.name}
+          maxLength={120}
+        />
+        <PhoneField
+          id={`${idPrefix}-phone`}
+          label={f.phone}
+          countryLabel={f.countryCode}
+          country={country}
+          onCountryChange={setCountry}
+          value={phone}
+          onChange={setPhone}
+          required
+          requiredText={f.required}
+          error={errors.phone}
+          hint={f.phoneHint}
+          locale={locale}
+        />
+        <TextAreaField
+          id={`${idPrefix}-problem`}
+          label={f.concern}
+          hint={f.concernHint}
+          rows={compact ? 3 : 3}
+          value={problem}
+          onChange={(e) => setProblem(e.target.value)}
+          maxLength={500}
+        />
         <div>
-          <label className="block text-xs font-medium text-gray-700 mb-1">Your Name *</label>
-          <input
-            type="text"
-            required
-            placeholder="Enter your full name"
-            value={form.name}
-            onChange={(e) => setForm({ ...form, name: e.target.value })}
-            className="w-full px-3 py-2.5 border border-gray-300 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-green-500 focus:border-transparent"
-          />
+          <ConsentCheckbox id={`${idPrefix}-consent`} checked={consent} onChange={setConsent} invalid={!!errors.consent} describedBy={errors.consent ? `${idPrefix}-consent-error` : undefined} />
+          {errors.consent && <p id={`${idPrefix}-consent-error`} className="mt-1.5 text-sm font-medium text-red-700"><span className="sr-only">Error: </span>{errors.consent}</p>}
         </div>
-        <div>
-          <label className="block text-xs font-medium text-gray-700 mb-1">Phone Number *</label>
-          <input
-            type="tel"
-            required
-            placeholder="+91 XXXXXXXXXX"
-            value={form.phone}
-            onChange={(e) => setForm({ ...form, phone: e.target.value })}
-            className="w-full px-3 py-2.5 border border-gray-300 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-green-500 focus:border-transparent"
+
+        {(state === 'error' || state === 'unavailable') && (
+          <FormStatusMessage
+            ref={statusRef}
+            state={state}
+            title={state === 'error' ? f.status.errorTitle : f.status.unavailableTitle}
+            body={state === 'error' ? f.status.errorBody : f.status.unavailableBody}
           />
-        </div>
-        <div>
-          <label className="block text-xs font-medium text-gray-700 mb-1">What health concern can we help with?</label>
-          <textarea
-            rows={compact ? 2 : 3}
-            placeholder="Optional: a few words about your concern"
-            value={form.problem}
-            onChange={(e) => setForm({ ...form, problem: e.target.value })}
-            className="w-full px-3 py-2.5 border border-gray-300 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-green-500 focus:border-transparent resize-none"
-          />
-        </div>
-        <ConsentCheckbox id={`consent-${compact ? 'c' : 'f'}`} checked={consent} onChange={setConsent} />
-        {error && <p className="text-red-600 text-xs" role="alert">{error}</p>}
-        <button
-          type="submit"
-          disabled={loading}
-          className="w-full flex items-center justify-center gap-2 bg-green-600 text-white py-3 px-4 rounded-lg font-semibold text-sm hover:bg-green-700 transition-colors disabled:opacity-60 disabled:cursor-not-allowed"
-        >
-          {loading ? (
-            <>
-              <Loader2 className="h-4 w-4 animate-spin" />
-              Sending...
-            </>
-          ) : (
-            <>
-              <Send className="h-4 w-4" />
-              Request My Callback
-            </>
-          )}
-        </button>
-        <p className="text-xs text-gray-400 text-center">
-          We keep your details private.
-        </p>
+        )}
+
+        <Button type="submit" block size="lg" disabled={state === 'loading'} aria-disabled={state === 'loading'}>
+          {state === 'loading' ? (<><Spinner /> {f.sending}</>) : (<><PhoneCall aria-hidden="true" /> {state === 'error' ? f.status.tryAgain : f.submitCallback}</>)}
+        </Button>
+        <p className="text-center text-sm text-navy-600">{f.privacy}</p>
+        <span className="sr-only" aria-live="polite">{state === 'loading' ? f.sending : ''}</span>
       </form>
     </div>
   );

@@ -17,7 +17,7 @@ const BLOG_NOINDEX = new Set(['piles-ka-permanent-solution', 'pcos-natural-treat
 const LEGACY_REVIEWED = '2026-12-10';
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const core = ['', '/about', '/contact', '/consultation', '/diseases', '/blog', '/privacy-policy', '/terms', '/consultation-checklist'].map((path) => ({
+  const core = ['', '/hi', '/about', '/contact', '/consultation', '/diseases', '/blog', '/privacy-policy', '/terms', '/consultation-checklist'].map((path) => ({
     url: `${SITE_URL}${path}`,
     lastModified: LEGACY_REVIEWED,
   }));

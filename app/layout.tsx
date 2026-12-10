@@ -1,16 +1,21 @@
 import './globals.css';
 import type { Metadata } from 'next';
-import { Inter } from 'next/font/google';
+import { Inter, Plus_Jakarta_Sans, Noto_Sans_Devanagari } from 'next/font/google';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
-import FloatingCTA from '@/components/FloatingCTA';
+import WebVitals from '@/components/WebVitals';
+import { diseases } from '@/lib/diseases';
 import EnquirySlider from '@/components/EnquirySlider';
 import ConversionTracker from '@/components/ConversionTracker';
 import { OrganizationSchema } from '@/components/StructuredData';
 import { siteConfig } from '@/lib/site-config';
 import { ogImage } from '@/lib/og';
 
-const inter = Inter({ subsets: ['latin'] });
+// Fonts are self-hosted by next/font (no Google request at runtime), swap so text shows at once.
+const inter = Inter({ subsets: ['latin'], display: 'swap', variable: '--font-sans' });
+const jakarta = Plus_Jakarta_Sans({ subsets: ['latin'], weight: ['600', '700', '800'], display: 'swap', variable: '--font-display' });
+// Hindi font: not preloaded; the browser only downloads it on pages that show Devanagari text.
+const devanagari = Noto_Sans_Devanagari({ subsets: ['devanagari'], weight: ['400', '600', '700'], display: 'swap', preload: false, variable: '--font-hindi' });
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
@@ -50,7 +55,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <head>
         <OrganizationSchema />
       </head>
-      <body className={inter.className}>
+      <body className={`${inter.variable} ${jakarta.variable} ${devanagari.variable} font-sans`}>
         <a
           href="#main-content"
           className="sr-only z-[100] rounded-md bg-gray-900 px-4 py-2 text-sm font-semibold text-white focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:outline-none focus:ring-2 focus:ring-green-400"
@@ -58,9 +63,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           Skip to main content
         </a>
         <Header />
-        <main id="main-content" className="pb-20 lg:pb-0">{children}</main>
-        <Footer />
-        <FloatingCTA />
+        <main id="main-content" tabIndex={-1} className="outline-none">{children}</main>
+        <Footer topics={diseases.slice(0, 8).map(({ slug, name }) => ({ slug, name }))} />
+        <WebVitals />
         <EnquirySlider />
         <ConversionTracker />
       </body>

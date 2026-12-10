@@ -155,7 +155,7 @@ export default function ContentPageView({ page }: { page: ContentPage }) {
         </div>
       )}
 
-      <article lang={lang} className="max-w-4xl mx-auto px-4 py-10">
+      <article lang={lang} className={`max-w-4xl mx-auto px-4 py-10 ${lang === "hi" ? "font-hindi-page" : ""}`}>
         <h1 className="text-3xl sm:text-4xl font-bold text-gray-900 leading-tight mb-4">{page.h1}</h1>
 
         <div className="text-xs text-gray-500 mb-6 flex flex-wrap gap-x-4 gap-y-1">
