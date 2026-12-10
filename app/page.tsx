@@ -9,6 +9,7 @@ import Orbit3D from '@/components/Orbit3D';
 import { EnquirySliderButton } from '@/components/EnquirySliderButton';
 import type { Metadata } from 'next';
 import Changed from '@/components/Changed';
+import HomeVideoStrip from '@/components/HomeVideoStrip';
 
 export const metadata: Metadata = {
   alternates: { canonical: siteConfig.url },
@@ -37,6 +38,9 @@ export default function HomePage() {
 
   return (
     <>
+      <Changed label="New: YouTube + Instagram video strip under header">
+        <HomeVideoStrip />
+      </Changed>
       <Changed label="Hero: honest H1 and copy, fake rating removed">
       {/* Hero Section */}
       <section className="bg-gradient-to-br from-gray-900 via-gray-800 to-green-900 text-white py-16 sm:py-24 px-4 overflow-hidden">
