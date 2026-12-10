@@ -24,7 +24,7 @@ export async function generateMetadata({ params }: { params: { slug: string } })
   if (!post) return { title: 'Not Found' };
 
   return {
-    title: post.draft ? { absolute: post.metaTitle } : post.metaTitle,
+    title: post.query ? { absolute: post.metaTitle } : post.metaTitle,
     description: post.metaDescription,
     robots: post.draft || NOINDEX_UNTIL_REVIEWED.has(post.slug) ? { index: false, follow: true } : { index: true, follow: true },
     openGraph: {
@@ -122,9 +122,27 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
               </div>
               <div>
                 <div className="font-semibold text-gray-900 text-sm">{siteConfig.clinicName} editorial team</div>
-                <div className="text-xs text-gray-500">Medical review pending · general information, not medical advice</div>
+                <div className="text-xs text-gray-500">General health information, not a diagnosis or prescription</div>
               </div>
             </div>
+            <script
+              type="application/ld+json"
+              dangerouslySetInnerHTML={{
+                __html: JSON.stringify({
+                  '@context': 'https://schema.org',
+                  '@type': 'BlogPosting',
+                  headline: post.title,
+                  description: post.metaDescription,
+                  datePublished: post.publishedAt,
+                  inLanguage: post.lang === 'hi' ? 'hi-IN' : 'en-IN',
+                  mainEntityOfPage: `${siteConfig.url}/blog/${post.slug}`,
+                  image: `${siteConfig.url}/images/og-dr-adnan-ahmad.jpg`,
+                  author: { '@type': 'Organization', name: siteConfig.clinicName, url: siteConfig.url },
+                  publisher: { '@type': 'Organization', name: siteConfig.clinicName, url: siteConfig.url },
+                  ...(clips.length ? { video: clips.map((c) => ({ '@type': 'VideoObject', name: c.label, embedUrl: `https://www.youtube.com/embed/${c.id}`, thumbnailUrl: `https://i.ytimg.com/vi/${c.id}/hqdefault.jpg`, uploadDate: post.publishedAt })) } : {}),
+                }),
+              }}
+            />
             {clips.length > 0 && <BlogClips clips={clips} lang={post.lang} />}
             <div className="prose max-w-none">
               {renderMarkdown(post.content)}

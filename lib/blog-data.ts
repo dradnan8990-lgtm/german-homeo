@@ -320,10 +320,8 @@ Results individual vary karte hain – koi guarantee nahi di jaati.
   },
 ];
 
-/** Drafts render only in development or a private preview deploy (CONTENT_PREVIEW=1). */
-const PREVIEW = process.env.NODE_ENV !== 'production' || process.env.CONTENT_PREVIEW === '1';
-
-const draftQuestionPosts: BlogPost[] = questionPosts.map((p) => ({
+/** Question and video-topic posts, approved for publishing by the clinic on 2026-12-10. */
+const questionBlogPosts: BlogPost[] = questionPosts.map((p) => ({
   slug: p.slug,
   title: p.title,
   excerpt: p.excerpt,
@@ -334,7 +332,7 @@ const draftQuestionPosts: BlogPost[] = questionPosts.map((p) => ({
   relatedDiseases: p.related,
   metaTitle: POST_SEO[p.slug]?.[0] ?? p.title,
   metaDescription: POST_SEO[p.slug]?.[1] ?? (p.excerpt.length > 158 ? `${p.excerpt.slice(0, 155).trimEnd()}...` : p.excerpt),
-  draft: true,
+  draft: false,
   query: p.query,
   lang: p.lang ?? 'en',
   legal: p.legal,
@@ -342,7 +340,7 @@ const draftQuestionPosts: BlogPost[] = questionPosts.map((p) => ({
   clips: POST_CLIPS[p.slug],
 }));
 
-export const blogPosts: BlogPost[] = [...legacyPosts, ...(PREVIEW ? draftQuestionPosts : [])];
+export const blogPosts: BlogPost[] = [...legacyPosts, ...questionBlogPosts];
 
 export function getBlogPostBySlug(slug: string): BlogPost | undefined {
   return blogPosts.find((p) => p.slug === slug);
