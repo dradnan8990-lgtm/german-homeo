@@ -1,4 +1,4 @@
-import { questionPosts, questionPostContent } from './blog-questions';
+import { questionPosts, questionPostContent, POST_SEO } from './blog-questions';
 
 export interface BlogPost {
   slug: string;
@@ -329,8 +329,8 @@ const draftQuestionPosts: BlogPost[] = questionPosts.map((p) => ({
   tags: [p.query],
   publishedAt: '2026-12-10',
   relatedDiseases: p.related,
-  metaTitle: p.title,
-  metaDescription: p.excerpt.length > 158 ? `${p.excerpt.slice(0, 155).trimEnd()}...` : p.excerpt,
+  metaTitle: POST_SEO[p.slug]?.[0] ?? p.title,
+  metaDescription: POST_SEO[p.slug]?.[1] ?? (p.excerpt.length > 158 ? `${p.excerpt.slice(0, 155).trimEnd()}...` : p.excerpt),
   draft: true,
   query: p.query,
   lang: p.lang ?? 'en',

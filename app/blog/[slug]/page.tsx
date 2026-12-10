@@ -20,7 +20,7 @@ export async function generateMetadata({ params }: { params: { slug: string } })
   if (!post) return { title: 'Not Found' };
 
   return {
-    title: post.metaTitle,
+    title: post.draft ? { absolute: post.metaTitle } : post.metaTitle,
     description: post.metaDescription,
     robots: post.draft || NOINDEX_UNTIL_REVIEWED.has(post.slug) ? { index: false, follow: true } : { index: true, follow: true },
     openGraph: {

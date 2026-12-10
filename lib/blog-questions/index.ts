@@ -5,6 +5,9 @@ import { safetyPosts } from './safety';
 import { familyPosts } from './family';
 import { conditionPosts } from './conditions';
 import { hindiPosts } from './hindi';
+import { POST_SEO, LOCAL_SECTION } from './seo';
+
+export { POST_SEO } from './seo';
 
 export type { QuestionPost } from './types';
 
@@ -34,5 +37,6 @@ const FOOTER_HI = `
 यह लेख सामान्य जानकारी है, यह जांच या दवा की पर्ची नहीं है।`;
 
 export function questionPostContent(p: QuestionPost): string {
-  return `${p.body}\n${p.lang === 'hi' ? FOOTER_HI : FOOTER_EN}`;
+  const local = LOCAL_SECTION[p.category];
+  return `${p.body}\n${local ? `\n${local}\n` : ''}${p.lang === 'hi' ? FOOTER_HI : FOOTER_EN}`;
 }
