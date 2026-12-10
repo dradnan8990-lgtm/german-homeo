@@ -10,14 +10,17 @@ export default function ConsentCheckbox({
   id,
   invalid,
   describedBy,
+  lang,
 }: {
   checked: boolean;
   onChange: (v: boolean) => void;
   id: string;
   invalid?: boolean;
   describedBy?: string;
+  lang?: 'en' | 'hi';
 }) {
-  const { locale } = useLocale();
+  const fromPath = useLocale();
+  const locale = lang ?? fromPath.locale;
   return (
     <div className="flex items-start gap-3">
       <input

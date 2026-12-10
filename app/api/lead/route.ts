@@ -6,6 +6,11 @@ export async function POST(req: Request) {
   try {
     const body = await req.json();
 
+    // Spam trap: real people never see the hidden "website" field. Pretend success so bots learn nothing.
+    if (typeof body.website === 'string' && body.website.trim() !== '') {
+      return NextResponse.json({ ok: true });
+    }
+
     const name = typeof body.name === 'string' ? body.name.trim().slice(0, 200) : '';
     const phone = typeof body.phone === 'string' ? body.phone.trim().slice(0, 20) : '';
     const problem = typeof body.problem === 'string' ? body.problem.trim().slice(0, 2000) : '';

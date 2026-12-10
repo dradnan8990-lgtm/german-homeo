@@ -2,9 +2,9 @@
 
 import Link from 'next/link';
 import { useEffect, useRef, useState } from 'react';
-import { Menu, X, ChevronDown, ArrowRight, Phone, PhoneCall, Languages } from 'lucide-react';
+import { Menu, X, ChevronDown, ArrowRight, Phone, PhoneCall, Languages, MessageCircle } from 'lucide-react';
 import { siteConfig } from '@/lib/site-config';
-import { telHref, hasVerifiedPhone } from '@/lib/clinic';
+import { telHref, waHref, hasVerifiedPhone, hasVerifiedWhatsapp } from '@/lib/clinic';
 import { useLocale } from '@/lib/i18n/client';
 import { switchPath } from '@/lib/i18n/config';
 import { buttonVariants } from '@/components/ds/Button';
@@ -86,7 +86,8 @@ export default function Header() {
           <img src="/images/dr-adnan-ahmad-avatar-96.webp" alt="" width={40} height={40} className="h-10 w-10 shrink-0 rounded-full object-cover ring-2 ring-green-100" />
           <span className="flex min-w-0 flex-col leading-tight">
             <span className="truncate font-display text-[1.05rem] font-bold text-navy-950">Dr Adnan Ahmad</span>
-            <span className="truncate text-xs font-medium text-green-800 sm:text-[0.8rem]">{siteConfig.clinicName}</span>
+            <span className="hidden truncate text-[0.8rem] font-medium text-green-800 sm:block">{siteConfig.clinicName}</span>
+            <span className="truncate text-xs font-medium text-green-800 sm:hidden">{locale === 'hi' ? 'होम्योपैथिक डॉक्टर' : 'Homeopathic doctor'}</span>
           </span>
         </Link>
 
@@ -134,11 +135,17 @@ export default function Header() {
             hrefLang={otherLocale}
             lang={otherLocale}
             aria-label={t.meta.switchToLabel}
-            className="inline-flex min-h-[44px] items-center gap-1.5 rounded-lg px-2.5 text-sm font-semibold text-navy-700 hover:bg-navy-50 hover:text-navy-950"
+            className="hidden min-h-[44px] items-center gap-1.5 rounded-lg px-2.5 md:inline-flex text-sm font-semibold text-navy-700 hover:bg-navy-50 hover:text-navy-950"
           >
             <Languages aria-hidden="true" className="h-4 w-4" />
             <span>{t.meta.switchTo}</span>
           </Link>
+          {/* Phones: one clear Call button next to the menu (header kept to logo + call + menu). */}
+          {hasVerifiedPhone() && (
+            <a href={telHref()} aria-label={`${locale === 'hi' ? 'कॉल करें' : 'Call'} ${siteConfig.phone}`} className="inline-flex h-11 items-center gap-1.5 rounded-full bg-green-700 px-4 text-sm font-bold text-white shadow-sm hover:bg-green-800 md:hidden">
+              <Phone aria-hidden="true" className="h-4 w-4" /> {locale === 'hi' ? 'कॉल' : 'Call'}
+            </a>
+          )}
           <div className="hidden items-center gap-2 md:flex">
             {hasVerifiedPhone() && (
               <a href={telHref()} className={buttonVariants({ variant: 'ghost', size: 'sm' })}>
@@ -195,9 +202,17 @@ export default function Header() {
           </ul>
           <div className="mt-4 grid gap-2 border-t border-navy-100 pt-4 sm:grid-cols-2">
             <Link href="/consultation" className={buttonVariants({ variant: 'primary', size: 'md', block: true })}>{t.cta.book}</Link>
+            {hasVerifiedWhatsapp() && (
+              <a href={waHref(siteConfig.whatsappMessage)} target="_blank" rel="noopener noreferrer" className={buttonVariants({ variant: 'whatsapp', size: 'md', block: true })}>
+                <MessageCircle aria-hidden="true" /> {t.cta.whatsapp}
+              </a>
+            )}
             <button type="button" onClick={() => { setMobileOpen(false); openCallback(); }} className={buttonVariants({ variant: 'outline', size: 'md', block: true })}>
               <PhoneCall aria-hidden="true" /> {t.cta.callback}
             </button>
+            <Link href={switchPath(pathname, otherLocale)} hrefLang={otherLocale} lang={otherLocale} className={buttonVariants({ variant: 'ghost', size: 'md', block: true })}>
+              <Languages aria-hidden="true" /> {t.meta.switchToLabel}
+            </Link>
           </div>
         </nav>
       </div>

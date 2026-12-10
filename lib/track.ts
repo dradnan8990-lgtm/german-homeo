@@ -10,6 +10,7 @@ export type TrackEvent =
   | 'phone_click'
   | 'whatsapp_click'
   | 'directions_click'
+  | 'lead_form_start'
   | 'lead_form_submit'
   | 'appointment_request_submit'
   | 'consultation_page_view'

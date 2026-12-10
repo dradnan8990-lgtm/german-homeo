@@ -39,6 +39,8 @@ export interface Branch {
   phone: Fact<string>;
   hours: Fact<string>;
   mapUrl: Fact<string>;
+  /** Exact map coordinates from the Google Maps listing (only when the listing is verified) */
+  geo?: { lat: number; lng: number };
   /** Branch is open and staffed — must be 'verified' before a branch page is indexed */
   active: Fact<boolean>;
 }
@@ -58,14 +60,14 @@ export const clinic = {
   state: 'Uttar Pradesh',
   country: 'IN',
   phone: {
-    value: '+91-8808900768',
-    status: 'reported',
-    source: 'Owner brief 2026-12-09 ("Reported phone: 8808900768"). Awaiting owner confirmation.',
+    value: '+91 88089 00768',
+    status: 'verified',
+    source: 'Confirmed by the owner 2026-12-10 (master brief, Part 1: "Use this exact phone number everywhere"). Same number on the Google Maps listing (088089 00768).',
   } as Fact<string>,
   whatsapp: {
-    value: '+91-8808900768',
-    status: 'pending',
-    source: 'Not supplied separately. Confirm whether the reported phone also receives WhatsApp.',
+    value: '+91 88089 00768',
+    status: 'verified',
+    source: 'Confirmed by the owner 2026-12-10 (master brief, Part 1: "WhatsApp: +918808900768").',
   } as Fact<string>,
   email: { value: '', status: 'pending', source: 'Not supplied.' } as Fact<string>,
   hours: { value: '', status: 'pending', source: 'Not supplied. Old site config said Mon–Sat 10–7 with no evidence.' } as Fact<string>,
@@ -87,39 +89,56 @@ export const clinic = {
     { value: 'https://www.justdial.com/Allahabad/German-Homeopathic-Clinic-Second-Branch-Ponghat-Pul-Mundera-Singh-Market/0532PX532-X532-180529181745-H2Q6_BZDET', status: 'reported', source: 'Owner brief' },
     { value: 'https://prayagraj.idbf.in/4137124/german-homoeopathic-clinic', status: 'reported', source: 'Owner brief' },
   ] as Fact<string>[],
+  /**
+   * Clinic locations. The owner named two (master brief 2026-12-10): Mundera and Kareli.
+   * Dhoomanganj (GR World, Kandhaipur Mod) from the first brief is not listed any more, so it is inactive.
+   */
   branches: [
+    {
+      id: 'mundera',
+      label: 'Mundera clinic',
+      locality: 'Mundera',
+      landmark: 'Ponghat Pul, Grand Trunk Road',
+      address: {
+        value: '34/2, Grand Trunk Road, Ponghat Pul, Mundera, Prayagraj, Uttar Pradesh 211011, India',
+        status: 'verified',
+        source: 'Confirmed by the owner 2026-12-10 (master brief, Part 1). Google Maps listing "German Homoeopathic Clinic" shows 34/2, Grand Trunk Rd, Ponghat Pul, Shamim Market Colony, Mundera, Prayagraj 211011 (checked 2026-12-11).',
+      },
+      phone: { value: '+91 88089 00768', status: 'verified', source: 'Owner: one phone for both locations' },
+      hours: { value: '', status: 'pending', source: 'Not supplied' },
+      mapUrl: {
+        value: 'https://maps.app.goo.gl/1UBaWgT8Dj4Bz1eU8',
+        status: 'verified',
+        source: 'Owner supplied this link as "Kareli", but it opens the Mundera listing (place 0x399accc4003f69d3:0x2d687b3946f8ed79, plus code CQX2+CG). Checked 2026-12-11.',
+      },
+      geo: { lat: 25.4485964, lng: 81.7512533 },
+      active: { value: true, status: 'verified', source: 'Owner brief 2026-12-10 and Google Maps listing' },
+    },
+    {
+      id: 'kareli',
+      label: 'Kareli clinic',
+      locality: 'Kareli',
+      landmark: '',
+      address: {
+        value: '',
+        status: 'pending',
+        source: 'Owner says there is a Kareli clinic. The Maps link given for it opens the Mundera listing, so the Kareli address is not known yet. Never guess it.',
+      },
+      phone: { value: '+91 88089 00768', status: 'verified', source: 'Owner: one phone for both locations' },
+      hours: { value: '', status: 'pending', source: 'Not supplied' },
+      mapUrl: { value: '', status: 'pending', source: 'Need the Google Maps link for the Kareli listing itself' },
+      active: { value: true, status: 'verified', source: 'Owner brief 2026-12-10 names Kareli as Location 2' },
+    },
     {
       id: 'dhoomanganj',
       label: 'Dhoomanganj (GR World, Kandhaipur Mod)',
       locality: 'Dhoomanganj',
       landmark: 'Kandhaipur Mod, GR World',
-      address: { value: 'GR World, Kandhaipur Mod, Dhoomanganj, Prayagraj', status: 'reported', source: 'Owner brief' },
+      address: { value: 'GR World, Kandhaipur Mod, Dhoomanganj, Prayagraj', status: 'reported', source: 'First owner brief 2026-12-09' },
       phone: { value: '', status: 'pending', source: 'Not supplied per branch' },
       hours: { value: '', status: 'pending', source: 'Not supplied' },
       mapUrl: { value: '', status: 'pending', source: 'Need Google Maps place link' },
-      active: { value: true, status: 'reported', source: 'Owner brief lists as potential location' },
-    },
-    {
-      id: 'mundera',
-      label: 'Mundera (Ponghat Pul, Singh Market)',
-      locality: 'Mundera',
-      landmark: 'Ponghat Pul, Singh Market',
-      address: { value: 'Ponghat Pul, Mundera, Singh Market, Prayagraj', status: 'reported', source: 'Owner brief; Justdial "Second Branch" listing' },
-      phone: { value: '', status: 'pending', source: 'Not supplied per branch' },
-      hours: { value: '', status: 'pending', source: 'Not supplied' },
-      mapUrl: { value: '', status: 'pending', source: 'Need Google Maps place link' },
-      active: { value: true, status: 'reported', source: 'Owner brief lists as potential location' },
-    },
-    {
-      id: 'kareli',
-      label: 'Kareli (16 Market)',
-      locality: 'Kareli',
-      landmark: '16 Market',
-      address: { value: 'Kareli, 16 Market, Prayagraj', status: 'reported', source: 'Owner brief' },
-      phone: { value: '', status: 'pending', source: 'Not supplied per branch' },
-      hours: { value: '', status: 'pending', source: 'Not supplied' },
-      mapUrl: { value: '', status: 'pending', source: 'Need Google Maps place link' },
-      active: { value: true, status: 'reported', source: 'Owner brief lists as potential location' },
+      active: { value: false, status: 'reported', source: 'Not in the master brief of 2026-12-10, which names only Mundera and Kareli' },
     },
   ] as Branch[],
 };
@@ -167,6 +186,24 @@ export function hasVerifiedPhone(): boolean {
 
 export function hasVerifiedWhatsapp(): boolean {
   return isPublic(clinic.whatsapp);
+}
+
+/** Locations the owner says are open (address may still be pending). Order: Mundera, Kareli. */
+export function clinicLocations(): Branch[] {
+  return clinic.branches.filter((b) => isPublic(b.active) && b.active.value);
+}
+
+/** Google Maps embed for one location, only when its address is verified. Uses the listing's own place query, never a city-centred map. */
+export function mapEmbedSrc(b: Branch): string | null {
+  if (!isPublic(b.address) || !b.geo) return null;
+  const q = encodeURIComponent(`${clinic.name.value}, ${b.address.value}`);
+  return `https://maps.google.com/maps?q=${q}&ll=${b.geo.lat},${b.geo.lng}&z=16&output=embed`;
+}
+
+export function directionsHref(b: Branch): string | null {
+  if (!isPublic(b.address)) return null;
+  if (b.geo) return `https://www.google.com/maps/dir/?api=1&destination=${b.geo.lat},${b.geo.lng}`;
+  return `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(b.address.value)}`;
 }
 
 export function verifiedBranches(): Branch[] {

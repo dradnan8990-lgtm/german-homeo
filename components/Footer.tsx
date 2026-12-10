@@ -3,7 +3,7 @@
 import Link from 'next/link';
 import { Phone, MessageCircle, MapPin, Clock, Instagram, Youtube, CalendarCheck, PhoneCall } from 'lucide-react';
 import { siteConfig, DISCLAIMER } from '@/lib/site-config';
-import { telHref, waHref, hasVerifiedPhone, hasVerifiedWhatsapp } from '@/lib/clinic';
+import { telHref, waHref, hasVerifiedPhone, hasVerifiedWhatsapp, clinicLocations, isPublic } from '@/lib/clinic';
 import { useLocale } from '@/lib/i18n/client';
 import { buttonVariants } from '@/components/ds/Button';
 
@@ -21,7 +21,15 @@ export default function Footer({ topics }: { topics: Array<{ slug: string; name:
           <p className="font-display text-lg font-bold text-white">Dr Adnan Ahmad</p>
           <p className="mt-1 text-sm">{siteConfig.clinicName}</p>
           <ul className="mt-5 space-y-3 text-sm">
-            <li className="flex items-start gap-2.5"><MapPin aria-hidden="true" className="mt-0.5 h-4 w-4 shrink-0 text-green-300" />{hi ? t.home.contact.city : siteConfig.address}</li>
+            {clinicLocations().map((b) => (
+              <li key={b.id} className="flex items-start gap-2.5">
+                <MapPin aria-hidden="true" className="mt-0.5 h-4 w-4 shrink-0 text-green-300" />
+                <span>
+                  <span className="block font-semibold text-white">{hi ? (b.id === 'mundera' ? 'मुंडेरा क्लिनिक' : 'करेली क्लिनिक') : b.label}</span>
+                  {isPublic(b.address) ? <address className="not-italic">{b.address.value}</address> : <span>{hi ? 'करेली, प्रयागराज (पूरा पता जल्द)' : 'Kareli, Prayagraj (full address coming soon)'}</span>}
+                </span>
+              </li>
+            ))}
             <li className="flex items-start gap-2.5"><Clock aria-hidden="true" className="mt-0.5 h-4 w-4 shrink-0 text-green-300" />{siteConfig.openingHours || t.home.clinic.hoursPending}</li>
             {hasVerifiedPhone() && (
               <li className="flex items-start gap-2.5"><Phone aria-hidden="true" className="mt-0.5 h-4 w-4 shrink-0 text-green-300" /><a href={telHref()} className="hover:text-white">{siteConfig.phone}</a></li>

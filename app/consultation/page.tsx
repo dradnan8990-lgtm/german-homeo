@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { PhoneCall, ClipboardList, ShieldCheck, Siren, ArrowRight } from 'lucide-react';
 import { siteConfig } from '@/lib/site-config';
-import ConsultationForm from './ConsultationForm';
+import LeadForm from '@/components/LeadForm';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import { Card, IconBadge, Notice } from '@/components/ds/Section';
 import { EnquirySliderButton } from '@/components/EnquirySliderButton';
@@ -15,13 +15,14 @@ export const metadata: Metadata = {
 };
 
 const steps = {
-  en: ['Send this form. It takes about 2 minutes.', 'The clinic calls you to fix a day and time.', 'Bring your reports and medicine list to your visit.'],
-  hi: ['यह फ़ॉर्म भेजें। इसमें लगभग 2 मिनट लगते हैं।', 'क्लिनिक आपको कॉल करके दिन और समय तय करेगा।', 'मुलाक़ात पर अपनी रिपोर्ट और दवाओं की लिस्ट लाएँ।'],
+  en: ['Send this short form. It takes less than a minute.', 'The clinic calls you to fix a day and time.', 'Bring your reports and medicine list to your visit.'],
+  hi: ['यह छोटा फ़ॉर्म भेजें। इसमें एक मिनट से कम लगता है।', 'क्लिनिक आपको कॉल करके दिन और समय तय करेगा।', 'मुलाक़ात पर अपनी रिपोर्ट और दवाओं की लिस्ट लाएँ।'],
 };
 
-export default function ConsultationPage({ searchParams }: { searchParams: { lang?: string; type?: string } }) {
+export default function ConsultationPage({ searchParams }: { searchParams: { lang?: string; type?: string; clinic?: string } }) {
   const lang = searchParams.lang === 'hi' ? 'hi' : 'en';
   const hi = lang === 'hi';
+  const location = searchParams.clinic === 'mundera' || searchParams.clinic === 'kareli' ? searchParams.clinic : '';
   const initialType = searchParams.type === 'online' ? 'online' : 'offline';
 
   return (
@@ -32,7 +33,7 @@ export default function ConsultationPage({ searchParams }: { searchParams: { lan
           <p className="text-sm font-semibold uppercase tracking-[0.14em] text-green-300">{siteConfig.clinicName}</p>
           <h1 className="mt-2 max-w-3xl text-[clamp(1.9rem,1.4rem+2vw,2.75rem)] font-extrabold leading-tight">{hi ? 'परामर्श बुक करें' : 'Book a consultation'}</h1>
           <p className="mt-3 max-w-2xl text-lg text-navy-200">
-            {hi ? 'अपने बारे में थोड़ा बताएँ। क्लिनिक आपको कॉल करके समय पक्का करेगा।' : 'Tell us a little about yourself. The clinic will call you to confirm a time.'}
+            {hi ? 'मुंडेरा या करेली क्लिनिक में डॉ. अदनान अहमद से मिलने के लिए छोटा सा संदेश भेजें।' : 'Send a short message to see Dr Adnan Ahmad at our Mundera or Kareli clinic.'}
           </p>
           <p className="mt-4 text-sm">
             <Link href={hi ? '/consultation' : '/consultation?lang=hi'} hrefLang={hi ? 'en' : 'hi'} className="font-semibold text-green-300 underline underline-offset-4 hover:text-green-200">
@@ -44,7 +45,21 @@ export default function ConsultationPage({ searchParams }: { searchParams: { lan
 
       <div className="mx-auto mt-8 grid max-w-7xl gap-8 px-4 sm:px-6 lg:grid-cols-[1fr_22rem]">
         <div>
-          <ConsultationForm lang={lang} initialType={initialType} />
+          <LeadForm
+            lang={lang}
+            idPrefix="cf"
+            titleAs="h2"
+            placement="consultation_page"
+            location={location}
+            defaultProblem={initialType === 'online' ? 'Online visit enquiry' : ''}
+            title={hi ? 'अपनी विज़िट के लिए संदेश भेजें' : 'Send us a short message to book'}
+            subtitle={hi ? 'बस नाम और नंबर। क्लिनिक आपको कॉल या WhatsApp करके दिन और समय पक्का करेगा।' : 'Just your name and number. The clinic will call or WhatsApp you to fix a day and time.'}
+          />
+          {initialType === 'online' && (
+            <Notice tone="info" title={hi ? 'ऑनलाइन विज़िट' : 'Online visits'} className="mt-5">
+              {hi ? 'ऑनलाइन विज़िट अभी पक्की की जा रही है। संदेश भेजें, क्लिनिक बताएगा कि यह आपके लिए उपलब्ध है या नहीं।' : 'Online visits are still being confirmed. Send a message and the clinic will tell you if one is possible for you.'}
+            </Notice>
+          )}
         </div>
         <aside className="space-y-5 lg:sticky lg:top-24 lg:self-start" aria-label={hi ? 'मदद' : 'Help'}>
           <Card>

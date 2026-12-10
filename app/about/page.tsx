@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import { CalendarCheck, Stethoscope, BadgeCheck, FileText, Clock, Building2, Languages, Ear, Handshake, ShieldAlert, RefreshCcw, CircleDashed, ArrowRight } from 'lucide-react';
+import { CalendarCheck, Stethoscope, BadgeCheck, FileText, Clock, Building2, Languages, Ear, Handshake, ShieldAlert, RefreshCcw, CircleDashed, ArrowRight, ClipboardList, Siren, Quote } from 'lucide-react';
 import { siteConfig } from '@/lib/site-config';
 import { doctor, publicValue } from '@/lib/clinic';
 import CTASection from '@/components/CTASection';
@@ -10,6 +10,21 @@ import { Section, SectionHeader, Card, IconBadge, Badge } from '@/components/ds/
 import { buttonVariants } from '@/components/ds/Button';
 import { EnquirySliderButton } from '@/components/EnquirySliderButton';
 import { liveHref } from '@/lib/content';
+import { videos as allVideos, isVideoVisible, formatDuration } from '@/lib/content/videos';
+import HeroVideoShowcase, { type ShowcaseVideo } from '@/components/HeroVideoShowcase';
+import ShortsRail from '@/components/ShortsRail';
+import { getDictionary } from '@/lib/i18n';
+import { cn } from '@/lib/utils';
+
+const SUIT_ORDER: Record<string, number> = { educational: 0, 'needs-edit': 1, 'not-for-website': 9 };
+
+/** Doctor videos moved here from the homepage (master brief: "keep doctor video content on the About page"). */
+function showcaseVideos(): ShowcaseVideo[] {
+  return allVideos
+    .filter((v) => v.platform === 'youtube' && isVideoVisible(v))
+    .sort((a, b) => SUIT_ORDER[a.suitability] - SUIT_ORDER[b.suitability])
+    .map((v) => ({ slug: v.slug, platformId: v.platformId, title: v.title.replace(/ \(Hindi Video\)$/, ''), titleHi: v.titleHi, duration: formatDuration(v.durationSec) }));
+}
 
 export const metadata: Metadata = {
   title: 'About Dr Adnan Ahmad – Homeopathic Doctor Allahabad (Prayagraj)',
@@ -26,6 +41,9 @@ const approach = [
 ];
 
 export default function AboutPage() {
+  const h = getDictionary('en').home;
+  const videos = showcaseVideos();
+  const warningHref = liveHref('guides', 'when-to-seek-urgent-medical-care');
   const regHref = liveHref('guides', 'how-to-check-a-doctors-registration');
   const facts = [
     { Icon: Stethoscope, label: 'Name', value: doctor.name.value },
@@ -100,6 +118,75 @@ export default function AboutPage() {
             </li>
           ))}
         </ul>
+      </Section>
+
+      {/* Doctor-led video library (moved from the homepage) */}
+      <Section tone="navy" aria-labelledby="videos-title">
+        <SectionHeader
+          id="videos-title"
+          dark
+          eyebrow={h.videos.eyebrow}
+          title={h.videos.title}
+          intro={h.videos.intro}
+          action={<Link href="/videos" className={buttonVariants({ variant: 'inverseOutline', size: 'sm' })}>{h.videos.all} <ArrowRight aria-hidden="true" /></Link>}
+        />
+        {videos.length > 0 && (
+          <div className="mx-auto max-w-4xl">
+            <HeroVideoShowcase videos={videos} />
+          </div>
+        )}
+        <div className={cn(videos.length > 0 && 'mt-12 border-t border-white/10 pt-8')}>
+          <ShortsRail />
+        </div>
+        <p className="mt-4 text-sm text-navy-300">{h.videos.captions}</p>
+      </Section>
+
+      {/* Visit steps (moved from the homepage) */}
+      <Section tone="white" aria-labelledby="steps-title">
+        <SectionHeader id="steps-title" eyebrow={h.steps.eyebrow} title={h.steps.title} />
+        <ol className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+          {h.steps.items.map((s, i) => (
+            <li key={s.title} className="relative rounded-2xl border border-navy-100 bg-navy-50/60 p-6">
+              <span aria-hidden="true" className="grid h-10 w-10 place-items-center rounded-full bg-green-700 font-display text-base font-bold text-white">{i + 1}</span>
+              <h3 className="mt-4 text-lg font-bold text-navy-950"><span className="sr-only">{`Step ${i + 1}: `}</span>{s.title}</h3>
+              <p className="mt-2 text-navy-600">{s.body}</p>
+            </li>
+          ))}
+        </ol>
+      </Section>
+
+      {/* Before your visit (moved from the homepage) */}
+      <Section tone="mint" aria-labelledby="patients-title">
+        <SectionHeader id="patients-title" eyebrow={h.patients.eyebrow} title={h.patients.title} />
+        <div className="grid gap-5 lg:grid-cols-3">
+          <Card>
+            <IconBadge><ClipboardList /></IconBadge>
+            <h3 className="mt-4 text-lg font-bold text-navy-950">{h.patients.bring.title}</h3>
+            <ul className="mt-3 space-y-2 text-navy-700">
+              {h.patients.bring.items.map((i) => (
+                <li key={i} className="flex gap-2"><span aria-hidden="true" className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-green-600" />{i}</li>
+              ))}
+            </ul>
+            <Link href="/consultation-checklist" className="mt-4 inline-flex min-h-[44px] items-center gap-1.5 font-semibold text-green-800 underline-offset-4 hover:underline">
+              {h.patients.checklist} <ArrowRight aria-hidden="true" className="h-4 w-4" />
+            </Link>
+          </Card>
+          <Card className="border-red-100">
+            <IconBadge className="bg-red-50 text-red-700 ring-red-100"><Siren /></IconBadge>
+            <h3 className="mt-4 text-lg font-bold text-navy-950">{h.patients.safety.title}</h3>
+            <p className="mt-3 text-navy-700">{h.patients.safety.body}</p>
+            {warningHref && (
+              <Link href={warningHref} className="mt-4 inline-flex min-h-[44px] items-center gap-1.5 font-semibold text-green-800 underline-offset-4 hover:underline">
+                Warning signs <ArrowRight aria-hidden="true" className="h-4 w-4" />
+              </Link>
+            )}
+          </Card>
+          <Card>
+            <IconBadge tone="navy"><Quote /></IconBadge>
+            <h3 className="mt-4 text-lg font-bold text-navy-950">{h.patients.stories.title}</h3>
+            <p className="mt-3 text-navy-700">{h.patients.stories.body}</p>
+          </Card>
+        </div>
       </Section>
 
       <CTASection variant="banner" />
