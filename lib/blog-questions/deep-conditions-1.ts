@@ -1,270 +1,270 @@
 import type { DeepContent } from './deep-types';
 
-/** Depth for skin, hair and respiratory condition posts. No remedy names, no cure claims. */
+/** Extra sections and FAQs for skin, hair and breathing posts. Simple English. No medicine names, no cure claims. */
 export const deepConditions1: Record<string, DeepContent> = {
   'does-homeopathy-work-for-hair-regrowth': {
     sections: `## How much hair fall is normal?
-Losing around 50 to 100 hairs a day is normal, because every hair has a growth phase and a resting phase. Hair fall becomes a concern when you see a widening parting, a thinner ponytail, a receding hairline, round bald patches, or clumps of hair after washing.
+Losing about 50 to 100 hairs a day is normal. Every hair grows for a while, rests, then falls out. Worry if your parting gets wider, your ponytail gets thinner, your hairline moves back, you see round bald patches, or clumps of hair come out after washing.
 
-## Signs that point to a particular cause
-- Sudden heavy shedding all over the scalp, two to three months after a fever (dengue, typhoid, COVID), surgery, childbirth or crash dieting: usually telogen effluvium, which normally recovers in six to nine months.
-- Slow thinning at the crown or temples in men, or a widening centre parting in women: usually pattern hair loss.
-- Round, smooth patches: alopecia areata.
-- Itchy, flaky or scaly scalp with broken hairs: dandruff or a fungal infection.
-- Thinning with tiredness, weight gain, feeling cold or irregular periods: check thyroid, iron and PCOS.
+## Signs that point to a cause
+- Sudden heavy hair fall all over, 2 to 3 months after a fever (like dengue, typhoid or COVID), an operation, having a baby or a crash diet. This usually gets better in 6 to 9 months.
+- Slow thinning on top or at the sides in men, or a wider parting in women. This is usually pattern hair loss.
+- Round, smooth bald patches. This is alopecia areata.
+- An itchy, flaky scalp with broken hairs. This is dandruff or fungus.
+- Thinning with tiredness, weight gain, feeling cold or irregular periods. Get your thyroid, iron and PCOS checked.
 
-## What a good hair-fall visit covers
-A careful doctor, homeopathic or otherwise, should ask when the hair fall started, about recent illness, diet, stress, periods and pregnancy, medicines, family history and hair care habits, and should look at your scalp. They should suggest blood tests when your history points to a deficiency or hormone problem, rather than starting medicine blindly.
+## What a good hair fall visit includes
+A good doctor will ask when the hair fall started. They will ask about recent illness, food, stress, periods, pregnancy, medicines, family history and hair care. They will look at your scalp. They should ask for blood tests if your story points to low vitamins or a hormone problem. They should not just start medicine without checking.
 
 ## Daily habits that protect your hair
-- Eat enough protein (dal, eggs, paneer, fish, chicken) and iron-rich foods (green leafy vegetables, jaggery with care, meat if you eat it).
-- Avoid crash diets.
-- Wash with a mild shampoo; oiling is fine but does not regrow hair.
-- Avoid tight ponytails, hot styling and harsh chemical treatments.
-- Manage stress and sleep, because both affect shedding.
+- Eat enough protein (dal, eggs, paneer, fish, chicken) and iron-rich foods (green leafy vegetables, and meat if you eat it).
+- Do not go on crash diets.
+- Wash with a mild shampoo. Oiling is fine, but it does not grow hair back.
+- Avoid tight ponytails, hot styling tools and harsh chemicals.
+- Sleep well and manage stress. Both affect hair fall.
 
 ## Myths and facts
-- Myth: onion juice or a special oil regrows hair for everyone. Fact: there is no strong proof for this; it can irritate the scalp.
-- Myth: often washing causes hair fall. Fact: hair that has already shed comes out when you wash; washing does not cause it.
-- Myth: any treatment that stops shedding has "cured" it. Fact: telogen effluvium often settles on its own, so timing can mislead.`,
+- Myth: onion juice or a special oil grows hair back for everyone. Fact: there is no strong proof. It can also hurt the scalp.
+- Myth: washing often causes hair fall. Fact: washing only removes hair that has already fallen out.
+- Myth: if hair fall stops after a treatment, the treatment worked. Fact: this kind of hair fall often stops on its own.`,
     faqs: [
-      { question: 'Can homeopathy regrow hair?', answer: 'There is no trusted proof from science that homeopathic medicines regrow hair. Finding and treating the cause, such as low iron, thyroid problems or a recent illness, matters most. Be wary of any clinic that guarantees regrowth.' },
-      { question: 'Which blood tests are useful for hair fall?', answer: 'Depending on your history, a doctor may suggest a complete blood count, ferritin (iron stores), thyroid tests (TSH), vitamin B12 and vitamin D, and hormone tests for women with irregular periods.' },
-      { question: 'How long does hair take to grow back after shedding stops?', answer: 'Hair grows about 1 cm a month, so visible change for the better after telogen effluvium usually takes three to six months, and full recovery can take longer.' },
-      { question: 'Where can I get a hair fall visit in Prayagraj?', answer: 'Dr Adnan Ahmad sees patients at German Homoeopathic Clinic in Prayagraj (Allahabad). Bring any recent blood reports and a list of your medicines, and you will get an honest opinion, like when to see a dermatologist.' },
+      { question: 'Can homeopathy grow hair back?', answer: 'There is no strong proof that homeopathic medicines grow hair back. Finding and treating the cause matters most, like low iron, thyroid problems or a recent illness. Be careful of any clinic that promises your hair will grow back.' },
+      { question: 'Which blood tests help with hair fall?', answer: 'Based on your story, a doctor may check your blood count, iron, thyroid (TSH), vitamin B12 and vitamin D. Women with irregular periods may need hormone tests.' },
+      { question: 'How long does hair take to grow back?', answer: 'Hair grows about 1 cm a month. So you will usually see a change in 3 to 6 months. Full recovery can take longer.' },
+      { question: 'Where can I get a hair fall check-up in Prayagraj?', answer: 'Dr Adnan Ahmad sees patients at German Homoeopathic Clinic in Prayagraj (Allahabad). Bring your blood reports and a list of your medicines. You will get an honest opinion, including when to see a skin doctor.' },
     ],
   },
   'homeopathy-for-alopecia-areata-how-long': {
     sections: `## Who gets alopecia areata?
-It can start at any age, like childhood. It is more common in people with a personal or family history of autoimmune conditions such as thyroid disease or vitiligo, and in people with eczema or asthma. It is not contagious and is not caused by poor hygiene.
+It can start at any age, even in childhood. It is more common if you or your family have problems like thyroid disease, white patches on the skin (vitiligo), eczema or asthma. You cannot catch it from someone. It is not caused by being dirty.
 
-## Patterns of alopecia areata
-- Patchy: one or a few round patches. The most common and often the most likely to regrow.
-- Ophiasis: a band of hair loss around the sides and back of the head. Tends to be more stubborn.
-- Totalis and universalis: loss of all scalp hair, or all body hair. Less common and needs expert doctor care.
-- Nail changes, such as small pits, can occur.
+## Types of alopecia areata
+- Patches: one or a few round patches. This is the most common type, and hair often grows back.
+- A band of hair loss around the sides and back of the head. This is harder to treat.
+- Loss of all head hair, or all body hair. This is rare and needs a skin expert.
+- Small dents in the nails can also happen.
 
-## What helps you track progress honestly
-- Take photos of each patch in the same light every two to four weeks.
+## How to track your progress honestly
+- Take photos of each patch in the same light every 2 to 4 weeks.
 - Measure patches with a ruler.
-- Note new patches, and regrowth of fine white or soft hairs, which often comes before normal hair.
+- Look for new patches. Also look for soft, thin or white hairs. These often come before normal hair grows back.
 
 ## Living with it
-Hair loss can affect confidence, mainly in children and young adults. Talking about it, support from family, and options like scarves, caps or wigs are fully valid. Counselling can help if it is affecting your mood.
+Hair loss can hurt your confidence, mainly in children and young people. Talking about it and getting support from family helps. Scarves, caps or wigs are fine choices. Counselling can help if it is making you feel low.
 
-## When homeopathy is seen as
-Some patients choose homeopathy alongside or instead of dermatology treatment for a small number of patches. Because patchy alopecia areata often regrows by itself, an honest doctor will not claim credit for regrowth, will agree a review date, and will refer you to a dermatologist if patches spread.`,
+## Where homeopathy fits
+Some patients choose homeopathy for a few small patches, with or without a skin doctor. Hair often grows back on its own in this problem. So an honest doctor will not take credit for the regrowth. They will set a check date, and send you to a skin doctor if patches spread.`,
     faqs: [
-      { question: 'Will my hair grow back with alopecia areata?', answer: 'Often yes. Many people with a few small patches regrow hair within a year, even without treatment. It can return later, and extensive hair loss is less likely to recover on its own.' },
-      { question: 'Is alopecia areata caused by stress?', answer: 'It is an autoimmune condition. Stress may trigger flares in some people, but it is not the real cause.' },
-      { question: 'Should children with alopecia areata see a doctor?', answer: 'Yes. A doctor can confirm what is wrong, check for related conditions such as thyroid problems, and discuss gentle options and emotional support.' },
-      { question: 'How long should I try homeopathy for alopecia areata?', answer: 'No one can promise a timeline. If you choose it, agree a review point, for example three months, with photos to compare, and see a dermatologist if patches are spreading or eyebrows and eyelashes are affected.' },
+      { question: 'Will my hair grow back with alopecia areata?', answer: 'Often, yes. Many people with a few small patches grow hair back within a year, even without treatment. It can come back later. Big hair loss is less likely to get better on its own.' },
+      { question: 'Is alopecia areata caused by stress?', answer: 'It happens when the body\'s defence system attacks the hair roots by mistake. Stress may make it flare in some people, but it is not the real cause.' },
+      { question: 'Should a child with alopecia areata see a doctor?', answer: 'Yes. A doctor can confirm it, check for linked problems like thyroid disease, and talk about gentle treatments and support.' },
+      { question: 'How long should I try homeopathy for alopecia areata?', answer: 'No one can promise a time. If you choose it, set a check date, like 3 months, with photos to compare. See a skin doctor if patches are spreading, or if your eyebrows or eyelashes start to fall.' },
     ],
   },
   'does-homeopathy-work-for-acne': {
-    sections: `## Types of acne spots
+    sections: `## Types of pimples
 - Blackheads and whiteheads: blocked pores without much redness.
-- Papules and pustules: red bumps and pus-filled spots.
-- Nodules and cysts: deep, painful lumps that are more likely to scar.
-- Acne marks: dark spots that fade over months, different from true scars (pits or raised scars).
+- Red bumps and spots with pus.
+- Deep, painful lumps. These are more likely to leave scars.
+- Pimple marks: dark spots that fade over months. They are not the same as real scars (dents or raised scars).
 
-## Common triggers to check
+## Common causes to check
 - Heavy creams, oils and some make-up that block pores.
-- Picking and squeezing spots.
+- Picking and squeezing pimples.
 - Some medicines, like steroids.
-- Hormonal changes around periods, and PCOS.
-- For some people, high-sugar diets and large amounts of dairy may play a part. Proof is moderate, and diet is rarely the only cause.
-- Sweat and friction from helmets, masks or tight collars.
+- Body changes around periods, and PCOS.
+- For some people, a lot of sugar or milk products may play a part. The proof is medium, and food is rarely the only cause.
+- Sweat and rubbing from helmets, masks or tight collars.
 
-## What a good acne visit covers
-Your doctor should ask how long you have had acne, what products and medicines you use, about periods and excess hair growth in women, and should look at the type of spots and any scarring. Moderate or very bad acne should be treated early to prevent permanent scars.
+## What a good pimple check-up includes
+Your doctor should ask how long you have had pimples, what products and medicines you use, and, for women, about periods and extra hair. They should look at the type of pimples and any scars. Bad pimples should be treated early so they do not leave scars.
 
-## A simple routine that suits Indian weather
-- Morning: gentle face wash, light oil-free moisturiser, sunscreen of SPF 30 or more.
-- Night: gentle face wash and any treatment your doctor prescribed.
-- Change pillowcases often and keep phone screens clean.
-- Give any new routine six to eight weeks before judging it.
+## A simple routine for Indian weather
+- Morning: mild face wash, light oil-free cream, and sunscreen (SPF 30 or more).
+- Night: mild face wash and any treatment your doctor gave you.
+- Change pillow covers often. Keep your phone screen clean.
+- Give any new routine 6 to 8 weeks before you judge it.
 
 ## Myths and facts
-- Myth: acne is caused by dirty skin. Fact: over-washing and scrubbing can make it worse.
-- Myth: toothpaste dries out pimples. Fact: it can irritate and burn the skin.
-- Myth: acne always goes away by itself after the teens. Fact: adult acne is common, especially in women.`,
+- Myth: pimples come from dirty skin. Fact: washing and scrubbing too much can make them worse.
+- Myth: toothpaste dries out pimples. Fact: it can burn and hurt the skin.
+- Myth: pimples always go away after the teenage years. Fact: adults get pimples too, mainly women.`,
     faqs: [
-      { question: 'Can homeopathy cure acne permanently?', answer: 'There is no strong proof that homeopathy cures acne. Acne can be well controlled with proven treatments and a good routine. If you choose homeopathy, set a review date and do not delay treatment for painful or scarring acne.' },
-      { question: 'When should I see a dermatologist for acne?', answer: 'See a dermatologist for painful lumps or cysts, any scarring, acne with irregular periods or excess facial hair, or acne that is affecting your confidence or mood.' },
-      { question: 'Do acne marks go away?', answer: 'Dark marks after acne usually fade over several months, faster with daily sunscreen. True pitted scars do not fade on their own but can be treated by a dermatologist.' },
-      { question: 'Is there an acne visit in Prayagraj?', answer: 'Dr Adnan Ahmad at German Homoeopathic Clinic, Prayagraj (Allahabad) sees patients with skin concerns and will tell you clearly when a dermatologist is the better option.' },
+      { question: 'Can homeopathy cure pimples for good?', answer: 'There is no strong proof that homeopathy cures pimples. Pimples can be kept in control with proven treatments and a good routine. If you choose homeopathy, set a check date. Do not delay treatment for painful pimples or pimples that leave scars.' },
+      { question: 'When should I see a skin doctor for pimples?', answer: 'See a skin doctor for painful lumps, any scars, pimples with irregular periods or extra facial hair, or pimples that make you feel low.' },
+      { question: 'Do pimple marks go away?', answer: 'Dark marks usually fade over a few months. Daily sunscreen helps them fade faster. Real dented scars do not fade on their own, but a skin doctor can treat them.' },
+      { question: 'Can I get a pimple check-up in Prayagraj?', answer: 'Dr Adnan Ahmad at German Homoeopathic Clinic, Prayagraj (Allahabad) sees patients with skin problems. He will tell you clearly when a skin doctor is a better choice.' },
     ],
   },
   'can-homeopathy-cure-sinus': {
-    sections: `## Symptoms of sinusitis
-- Blocked or stuffy nose.
+    sections: `## Signs of a sinus problem
+- A blocked or stuffy nose.
 - Thick yellow or green mucus from the nose or down the throat.
-- Pain or pressure around the cheeks, eyes or forehead, often worse when bending forward.
-- Reduced sense of smell.
+- Pain or pressure around the cheeks, eyes or forehead. It is often worse when you bend forward.
+- Less sense of smell.
 - Headache, tiredness, bad breath or cough.
 
-## Is it viral or bacterial?
-Most sinus infections follow a cold and are viral. A bacterial infection is more likely if symptoms last more than 10 days without improving, are very bad with high fever, or get better and then worse again. Only bacterial infections need antibiotics, and a doctor should decide.
+## Virus or germs?
+Most sinus problems come after a cold and are caused by a virus. It is more likely to be germs (bacteria) if it lasts more than 10 days without getting better, is very bad with high fever, or gets better and then worse again. Only germ infections need antibiotics. A doctor should decide.
 
-## Why chronic sinusitis keeps coming back
-Long-standing sinus problems are often linked with allergic rhinitis, nasal polyps, a deviated nasal septum, smoking, dust and pollution, or dental infection. Treating these is key. An ENT doctor may suggest a nasal endoscopy or CT scan.
+## Why long-lasting sinus problems keep coming back
+They are often linked to nose allergy, small growths in the nose (polyps), a bent nose wall, smoking, dust and dirty air, or a tooth infection. Treating these is the key. An ENT doctor may look inside your nose with a camera, or do a CT scan.
 
-## How to do a saline rinse
-- Use a clean rinse bottle and boiled-then-cooled water or sterile water with a ready-made saline sachet.
-- Lean over a basin and let the water run through one nostril and out of the other.
+## How to wash your nose with salt water
+- Use a clean bottle. Use water that was boiled and cooled, with a ready-made salt packet.
+- Lean over a sink. Let the water go in one side of your nose and out the other.
 - Clean and dry the bottle after each use.
-- Never use plain tap water without boiling it first.
+- Never use tap water without boiling it first.
 
 ## Myths and facts
-- Myth: green mucus always means you need antibiotics. Fact: colour alone does not show a bacterial infection.
-- Myth: sinusitis can be "cured permanently" with one course of any medicine. Fact: chronic sinusitis needs the underlying cause managed.`,
+- Myth: green mucus always means you need antibiotics. Fact: the colour alone does not tell you it is germs.
+- Myth: one course of medicine can cure sinus forever. Fact: long-lasting sinus problems need the real cause treated.`,
     faqs: [
-      { question: 'Can homeopathy cure chronic sinusitis?', answer: 'There is no strong proof that homeopathy cures sinusitis. Saline rinses, treating allergy, and ENT check-up for polyps or a deviated septum are the proven steps.' },
-      { question: 'How long does a sinus infection last?', answer: 'Acute sinusitis usually improves within two to three weeks. Symptoms lasting 12 weeks or more are called chronic sinusitis and need a proper check-up.' },
-      { question: 'Is steam good for sinus?', answer: 'Steam can ease a blocked nose for a while. Do it carefully to avoid burns, and keep children away from hot water.' },
-      { question: 'When is sinusitis an emergency?', answer: 'Go to a hospital for swelling or redness around the eye, double vision, a very bad headache, a stiff neck, confusion or a high fever.' },
+      { question: 'Can homeopathy cure long-lasting sinus problems?', answer: 'There is no strong proof that homeopathy cures sinus problems. Salt-water nose washes, treating allergy, and an ENT check for polyps or a bent nose wall are the proven steps.' },
+      { question: 'How long does a sinus infection last?', answer: 'A short sinus infection usually gets better in 2 to 3 weeks. If it lasts 12 weeks or more, it is long-lasting and needs a proper check-up.' },
+      { question: 'Is steam good for sinus?', answer: 'Steam can help a blocked nose for a while. Be careful not to burn yourself. Keep children away from hot water.' },
+      { question: 'When is a sinus problem an emergency?', answer: 'Go to a hospital if you have swelling or redness around the eye, double vision, a very bad headache, a stiff neck, confusion or a high fever.' },
     ],
   },
   'homeopathy-for-allergic-rhinitis': {
-    sections: `## Seasonal or year-round?
-- Seasonal allergic rhinitis is usually triggered by pollen and is worse at certain times of year.
-- Perennial (year-round) allergic rhinitis is usually triggered by house dust mites, mould, cockroaches or pet dander.
-- Many people in Indian cities also react to smoke, incense and pollution, which irritate the nose even without true allergy.
+    sections: `## Some seasons or all year?
+- Season allergy is usually caused by pollen. It is worse at certain times of year.
+- All-year allergy is usually caused by house dust, mould, cockroaches or pet hair.
+- Many people in Indian cities also react to smoke, agarbatti and dirty air. These bother the nose even without a real allergy.
 
-## Is it allergy or a cold?
-- Allergy: itchy nose and eyes, clear watery discharge, lots of sneezing, lasts weeks, no fever.
+## Allergy or a cold?
+- Allergy: itchy nose and eyes, clear runny nose, lots of sneezing, lasts for weeks, no fever.
 - Cold: sore throat, thicker mucus, mild fever, gets better in about a week.
 
-## Allergic rhinitis and asthma
-Allergic rhinitis and asthma often occur together. Controlling nasal allergy can help asthma control. If you have wheeze, chest tightness or night-time cough, ask for an asthma check.
+## Nose allergy and asthma
+Nose allergy and asthma often come together. Controlling nose allergy can help asthma. If you wheeze, feel tight in the chest or cough at night, ask for an asthma check.
 
-## Reducing dust mites at home
-- Wash bedsheets and pillow covers weekly in hot water and dry them in the sun.
-- Use dust-mite-proof covers for pillows and mattresses if possible.
-- Keep soft toys and carpets to a minimum in bedrooms.
-- Damp-mop rather than dry-sweep.
+## Less dust at home
+- Wash bed sheets and pillow covers every week in hot water. Dry them in the sun.
+- Use dust-proof covers for pillows and mattresses, if you can.
+- Keep soft toys and carpets out of bedrooms.
+- Wipe floors with a wet mop. Do not sweep dry.
 
-## What a good visit covers
-Your doctor should ask when symptoms happen, at home or work, after exposure to dust, pets or smoke, and about asthma or eczema. Allergy tests can identify triggers. Steroid nasal sprays, when prescribed, are safe for long-term use at the correct dose.`,
+## What a good check-up includes
+Your doctor should ask when your problem happens, whether at home or work, and after dust, pets or smoke. They should ask about asthma or eczema. Allergy tests can find what causes it. Steroid nose sprays from a doctor are safe for long use at the right dose.`,
     faqs: [
-      { question: 'Can allergic rhinitis be cured permanently?', answer: 'No treatment can honestly promise a permanent cure. Allergy can be controlled well, and allergen immunotherapy can reduce sensitivity in selected people. Allergies also change on its own over the years.' },
-      { question: 'Does homeopathy help dust allergy?', answer: 'Proof for homeopathy in allergic rhinitis is limited and mixed. If you try it, continue reducing exposure and use the treatments your doctor suggests.' },
-      { question: 'Are steroid nasal sprays safe?', answer: 'At the prescribed dose, modern steroid nasal sprays act mainly in the nose and are seen as safe for long-term use by most adults and children. Ask your doctor how to use them the right way.' },
-      { question: 'Can I get an allergy visit in Prayagraj?', answer: 'Dr Adnan Ahmad at German Homoeopathic Clinic, Prayagraj (Allahabad) can review your symptoms and triggers, and will refer you for allergy tests or to an ENT or allergy expert doctor when needed.' },
+      { question: 'Can nose allergy be cured forever?', answer: 'No treatment can honestly promise that. Allergy can be kept well under control. Allergy shots can help some people. Allergies also change on their own over the years.' },
+      { question: 'Does homeopathy help dust allergy?', answer: 'The proof is small and mixed. If you try it, keep reducing dust and use the treatments your doctor gives you.' },
+      { question: 'Are steroid nose sprays safe?', answer: 'At the right dose, steroid nose sprays work mainly in the nose. Most adults and children can use them safely for a long time. Ask your doctor how to use them the right way.' },
+      { question: 'Can I get an allergy check-up in Prayagraj?', answer: 'Dr Adnan Ahmad at German Homoeopathic Clinic, Prayagraj (Allahabad) can look at your problem and what causes it. He will send you for allergy tests, or to an ENT or allergy doctor, when needed.' },
     ],
   },
   'homeopathy-for-cold-and-cough': {
     sections: `## Cold, flu or something else?
-- Common cold: runny nose, sneezing, sore throat, mild tiredness.
-- Influenza (flu): sudden high fever, body aches, very bad tiredness. Higher risk for older people, pregnant women and people with long-term illness.
-- COVID-19 and other viruses: can look like a cold or flu; follow current testing advice.
-- Dengue, malaria and typhoid: fever with body aches is common in India; get tested if fever is high or lasts more than two to three days.
+- Cold: runny nose, sneezing, sore throat, a bit tired.
+- Flu: sudden high fever, body aches, very tired. It is more risky for older people, pregnant women and people with long-term illness.
+- COVID and other viruses: can look like a cold or flu. Follow the latest testing advice.
+- Dengue, malaria and typhoid: fever with body aches is common in India. Get tested if the fever is high or lasts more than 2 to 3 days.
 
 ## Why antibiotics do not help colds
-Colds are caused by viruses. Antibiotics only work on bacteria, and taking them unnecessarily can cause side effects and antibiotic resistance.
+Colds are caused by viruses. Antibiotics only kill germs called bacteria. Taking them when you do not need them can cause side effects, and can make them stop working in the future.
 
-## Comfort measures that work
-- Warm fluids: water, soups, ginger or tulsi tea, haldi milk if you like it.
-- Honey for cough in adults and children over one year.
-- Saltwater gargles for a sore throat.
-- Rest, and stay home if you have a fever to avoid spreading infection.
-- Cover coughs and wash hands often.
+## What helps you feel better
+- Warm drinks: water, soup, ginger or tulsi tea, or haldi milk if you like it.
+- Honey for cough, for adults and children over 1 year.
+- Salt-water gargles for a sore throat.
+- Rest. Stay home if you have a fever, so others do not get sick.
+- Cover your mouth when you cough. Wash your hands often.
 
 ## Who should see a doctor early
-Older adults, pregnant women, babies and young children, and anyone with asthma, COPD, heart disease, kidney disease, diabetes or weak body defence.
+Older people, pregnant women, babies and young children, and anyone with asthma, lung disease, heart disease, kidney disease, diabetes or a weak defence system.
 
 ## Myths and facts
-- Myth: going out with wet hair causes colds. Fact: colds are caused by viruses spread by people.
-- Myth: thick yellow mucus always means a bacterial infection. Fact: it is common in viral colds too.`,
+- Myth: going out with wet hair gives you a cold. Fact: colds come from viruses passed between people.
+- Myth: thick yellow mucus always means germs. Fact: it is common in colds caused by viruses too.`,
     faqs: [
-      { question: 'Does homeopathic medicine cure a cold faster?', answer: 'There is no strong proof that homeopathic medicines shorten colds. Colds usually get better in 7 to 10 days with rest and fluids.' },
-      { question: 'How long does a cough last after a cold?', answer: 'A cough can linger for up to three weeks after a cold. A cough lasting longer than three weeks needs a doctor, and tuberculosis should be ruled out.' },
-      { question: 'When is a cough serious?', answer: 'See a doctor for short breath, chest pain, coughing blood, high or prolonged fever, weight loss or night sweats, or a cough lasting more than three weeks.' },
-      { question: 'Can I see a doctor for cough in Prayagraj?', answer: 'Dr Adnan Ahmad at German Homoeopathic Clinic, Prayagraj (Allahabad) sees patients with cough and cold symptoms and will advise tests such as a chest X-ray when needed.' },
+      { question: 'Does homeopathic medicine cure a cold faster?', answer: 'There is no strong proof that homeopathic medicines make colds shorter. Colds usually get better in 7 to 10 days with rest and drinks.' },
+      { question: 'How long does a cough last after a cold?', answer: 'A cough can stay for up to 3 weeks after a cold. If it lasts longer, see a doctor. You may need a TB test.' },
+      { question: 'When is a cough serious?', answer: 'See a doctor for short breath, chest pain, coughing blood, a high or long fever, weight loss, night sweats, or a cough lasting more than 3 weeks.' },
+      { question: 'Can I see a doctor for cough in Prayagraj?', answer: 'Dr Adnan Ahmad at German Homoeopathic Clinic, Prayagraj (Allahabad) sees patients with cough and cold. He will suggest tests like a chest X-ray when needed.' },
     ],
   },
   'homeopathy-for-dry-cough': {
     sections: `## Clues to the cause
-- Worse at night, with exercise or cold air, with wheeze: possible asthma.
-- Worse after meals or lying down, with heartburn or a sour taste: possible acid reflux.
-- With a runny or blocked nose and constant throat clearing: postnasal drip.
-- Started after a new blood pressure tablet: ask your doctor about ACE inhibitors.
-- With fever, weight loss, night sweats or loss of hunger: tuberculosis must be ruled out.
-- In smokers: chronic bronchitis, and lung cancer needs to be seen as in older smokers.
+- Worse at night, with exercise or cold air, or with wheezing: it may be asthma.
+- Worse after meals or lying down, with chest burning or a sour taste: it may be acidity.
+- With a runny or blocked nose and clearing your throat a lot: mucus dripping down the throat.
+- Started after a new blood pressure tablet: ask your doctor about your medicine.
+- With fever, weight loss, night sweats or no hunger: you must be checked for TB.
+- In smokers: long-term lung damage. Older smokers need a check for lung cancer too.
 
 ## Tests your doctor may suggest
-A chest X-ray, sputum test for TB (if you cough up phlegm), spirometry for asthma, and blood tests depending on your symptoms.
+A chest X-ray, a test of your mucus for TB (if you cough it up), a breathing test for asthma, and blood tests based on your problem.
 
-## Soothing a dry cough
-- Warm water with honey (not for babies under one year).
-- Steam or a humidifier in dry weather.
-- Avoid smoke, incense and strong perfumes.
-- Raise your head at night if reflux is a trigger.
-- Sip water often to keep your throat moist.
+## Calming a dry cough
+- Warm water with honey (not for babies under 1 year).
+- Steam, or a machine that makes the air damp, in dry weather.
+- Stay away from smoke, agarbatti and strong perfumes.
+- Raise your head at night if acidity causes it.
+- Sip water often to keep your throat wet.
 
-## Tuberculosis in India
-India has the highest number of TB cases in the world. TB testing and treatment are free at government centres under the national TB programme. TB is curable with a full course of treatment.`,
+## TB in India
+India has more TB cases than any other country. TB tests and treatment are free at government centres. TB can be cured with a full course of treatment.`,
     faqs: [
-      { question: 'Why does my dry cough not go away?', answer: 'Common reasons include a lingering post-viral cough, asthma, acid reflux, postnasal drip, blood pressure medicines and smoking. A cough lasting more than three weeks should be checked by a doctor.' },
-      { question: 'Can homeopathy help a dry cough?', answer: 'Proof is limited. It should only be seen as after serious causes such as asthma and tuberculosis have been ruled out.' },
-      { question: 'Is a dry cough a sign of TB?', answer: 'TB often causes a cough with phlegm, but it can start as a dry cough. A cough lasting more than two to three weeks with fever, weight loss or night sweats needs a TB test.' },
-      { question: 'Where can I get my cough checked in Prayagraj?', answer: 'Dr Adnan Ahmad at German Homoeopathic Clinic, Prayagraj (Allahabad) can check your cough and arrange or suggest tests such as a chest X-ray.' },
+      { question: 'Why does my dry cough not go away?', answer: 'Common reasons are a cough that stays after a cold, asthma, acidity, mucus dripping down the throat, some blood pressure medicines and smoking. A doctor should check a cough that lasts more than 3 weeks.' },
+      { question: 'Can homeopathy help a dry cough?', answer: 'The proof is small. Think about it only after a doctor has checked for serious causes like asthma and TB.' },
+      { question: 'Is a dry cough a sign of TB?', answer: 'TB often causes a cough with mucus, but it can start as a dry cough. A cough for more than 2 to 3 weeks with fever, weight loss or night sweats needs a TB test.' },
+      { question: 'Where can I get my cough checked in Prayagraj?', answer: 'Dr Adnan Ahmad at German Homoeopathic Clinic, Prayagraj (Allahabad) can check your cough and suggest tests like a chest X-ray.' },
     ],
   },
   'homeopathy-for-acidity-and-acid-reflux': {
-    sections: `## Symptoms of acidity and reflux
-- Burning behind the breastbone (heartburn), often after meals or when lying down.
-- Sour or bitter taste, burping, or food coming back up.
-- Upper tummy pain, bloating or nausea.
-- Hoarse voice, dry cough or throat clearing in some people.
+    sections: `## Signs of acidity
+- Burning in the middle of the chest, often after meals or when lying down.
+- A sour or bitter taste, burping, or food coming back up.
+- Pain in the upper stomach, feeling full or feeling sick.
+- Some people get a croaky voice, a dry cough or keep clearing their throat.
 
 ## Common causes in daily life
-Late, heavy dinners; skipping meals then overeating; lots of tea and coffee; spicy and fried food; smoking and alcohol; being overweight; stress; tight clothing; and painkillers such as ibuprofen or aspirin. An infection called H. pylori can also cause stomach swelling and ulcers.
+Late, heavy dinners. Skipping meals, then eating too much. Lots of tea and coffee. Spicy and fried food. Smoking and alcohol. Extra weight. Stress. Tight clothes. Painkillers like ibuprofen or aspirin. A germ called H. pylori can also cause stomach swelling and sores.
 
-## A seven-day reset to try
-- Dinner by 8 pm and at least two to three hours before bed.
-- Smaller portions; do not lie down after meals.
-- Limit tea and coffee to one or two cups a day.
-- Note your symptoms and foods in a diary to find personal triggers.
+## A 7-day plan to try
+- Eat dinner by 8 pm, and at least 2 to 3 hours before bed.
+- Eat smaller plates. Do not lie down after meals.
+- Have only 1 or 2 cups of tea or coffee a day.
+- Write down what you eat and how you feel, to find what upsets you.
 - Walk for 10 to 15 minutes after meals.
 
-## What a good visit covers
-Your doctor should ask about your eating pattern, medicines (mainly painkillers), smoking and alcohol, weight change, swallowing problems and blood in vomit or stool. Over age 50, or with any warning sign, an endoscopy may be needed.
+## What a good check-up includes
+Your doctor should ask about your meals, medicines (mainly painkillers), smoking and alcohol, weight change, trouble swallowing, and blood in vomit or stool. If you are over 50 or have any warning sign, you may need a camera test of the stomach (endoscopy).
 
 ## Myths and facts
-- Myth: cold milk cures acidity. Fact: it may soothe briefly, but milk can increase acid later.
-- Myth: acidity is always harmless. Fact: chest pain can be heart pain, and persistent symptoms need checking.`,
+- Myth: cold milk cures acidity. Fact: it may help for a short time, but milk can make more acid later.
+- Myth: acidity is always harmless. Fact: chest pain can be heart pain. Problems that do not go away need a check-up.`,
     faqs: [
-      { question: 'Can homeopathy cure acidity permanently?', answer: 'There is no strong proof that homeopathy cures acidity. Lifestyle changes help most people, and doctors can prescribe effective medicines. Long-lasting symptoms need checking.' },
-      { question: 'Is it acidity or a heart problem?', answer: 'Chest pain with sweating, short breath, or pain spreading to the arm, neck or jaw may be a heart attack. Call 112 right away. Do not assume it is gas or acidity.' },
-      { question: 'When do I need an endoscopy?', answer: 'A doctor may advise an endoscopy for trouble swallowing, vomiting blood, black stools, weight loss, anaemia, new symptoms after age 50, or symptoms that do not improve with treatment.' },
-      { question: 'Can I consult for acidity in Prayagraj?', answer: 'Dr Adnan Ahmad at German Homoeopathic Clinic, Prayagraj (Allahabad) sees patients with digestive problems and will refer you for tests when warning signs are present.' },
+      { question: 'Can homeopathy cure acidity for good?', answer: 'There is no strong proof that homeopathy cures acidity. Healthy habits help most people, and doctors can give medicines that work. Acidity that does not go away needs a check-up.' },
+      { question: 'Is it acidity or a heart problem?', answer: 'Chest pain with sweating, short breath, or pain spreading to the arm, neck or jaw may be a heart attack. Call 112 right away. Do not think it is just gas or acidity.' },
+      { question: 'When do I need an endoscopy?', answer: 'A doctor may suggest it if you have trouble swallowing, vomit blood, have black stools, lose weight, are low on blood, have new problems after age 50, or do not get better with treatment.' },
+      { question: 'Can I see a doctor for acidity in Prayagraj?', answer: 'Dr Adnan Ahmad at German Homoeopathic Clinic, Prayagraj (Allahabad) sees patients with stomach problems. He will send you for tests if there are warning signs.' },
     ],
   },
   'homeopathy-for-constipation-adults': {
     sections: `## What counts as constipation?
-Passing stool fewer than three times a week, hard or lumpy stools, straining, or a feeling of incomplete emptying. Some people go less often but comfortably, which is normal for them.
+Passing stool fewer than 3 times a week, hard or lumpy stools, pushing hard, or feeling you have not fully emptied. Some people go less often but feel fine. That is normal for them.
 
 ## How much fibre and water?
-Most adults need about 25 to 30 grams of fibre a day. Good sources include dal and chana, whole wheat roti, oats, fruits such as papaya, guava, pear and banana, and vegetables. Increase fibre slowly and drink more water as you do, or you may feel bloated.
+Most adults need a lot of fibre every day. Good foods are dal and chana, whole wheat roti, oats, fruits like papaya, guava, pear and banana, and vegetables. Add fibre slowly, and drink more water as you do. If you add it too fast, you may feel bloated.
 
 ## Toilet habits that help
-- Go when you feel the urge; do not hold it in.
-- Try a regular time after breakfast, when the bowel is on its own more active.
-- Sit with your feet on a small stool so your knees are higher than your hips.
-- Do not strain or sit for long periods with your phone.
+- Go when you feel the urge. Do not hold it in.
+- Try to go at the same time each day after breakfast. The gut is more active then.
+- Rest your feet on a small stool, so your knees are higher than your hips.
+- Do not push hard, and do not sit for a long time with your phone.
 
-## Medicines that can cause constipation
-Iron and calcium tablets, some antacids, strong painkillers, some antidepressants and blood pressure medicines. Do not stop them; ask your doctor about other choices.
+## Medicines that can cause hard stools
+Iron and calcium tablets, some acid medicines, strong painkillers, and some medicines for mood and blood pressure. Do not stop them. Ask your doctor if there is another choice.
 
-## Constipation, piles and fissures
-Straining and hard stools can lead to piles and anal fissures. Treating constipation is the most important step in preventing them.`,
+## Hard stools, piles and fissures
+Pushing hard and passing hard stools can cause piles and fissures. Treating hard stools is the best way to prevent them.`,
     faqs: [
-      { question: 'Can homeopathy treat chronic constipation?', answer: 'Proof is limited. Fibre, fluids, activity and good toilet habits help most people. A doctor should look for causes such as thyroid problems, medicines or bowel disease.' },
-      { question: 'Is it safe to take laxatives every day?', answer: 'Some laxatives, such as fibre supplements and osmotic laxatives, can be used long term on medical advice. Stimulant laxatives should not be used daily without a doctor\'s guidance.' },
-      { question: 'When is constipation a warning sign?', answer: 'See a doctor for blood in the stool, black stools, unexplained weight loss, anaemia, very bad tummy pain, or a new change in bowel habit lasting more than three weeks, mainly over age 50.' },
-      { question: 'Where can I get help for constipation in Prayagraj?', answer: 'Dr Adnan Ahmad at German Homoeopathic Clinic, Prayagraj (Allahabad) can review your symptoms, diet and medicines, and will advise tests or an expert doctor when needed.' },
+      { question: 'Can homeopathy treat long-lasting constipation?', answer: 'The proof is small. Fibre, water, moving more and good toilet habits help most people. A doctor should look for causes like thyroid problems, medicines or gut disease.' },
+      { question: 'Is it safe to take a laxative every day?', answer: 'Some, like fibre powders, can be used for a long time if your doctor says so. Strong laxatives should not be taken every day without a doctor\'s advice.' },
+      { question: 'When is constipation a warning sign?', answer: 'See a doctor for blood in the stool, black stools, weight loss without trying, being low on blood, very bad stomach pain, or a change in toilet habits for more than 3 weeks, mainly if you are over 50.' },
+      { question: 'Where can I get help for constipation in Prayagraj?', answer: 'Dr Adnan Ahmad at German Homoeopathic Clinic, Prayagraj (Allahabad) can look at your problem, food and medicines. He will suggest tests or another doctor when needed.' },
     ],
   },
 };

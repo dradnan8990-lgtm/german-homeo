@@ -6,7 +6,7 @@ export const safetyPosts: QuestionPost[] = [
     slug: 'coffee-and-homeopathic-medicine',
     title: 'Can I Drink Coffee While Taking Homeopathic Medicine?',
     query: 'can i drink coffee with homeopathic medicine',
-    category: 'Diet & Precautions',
+    category: 'Food & Safety Tips',
     related: [],
     excerpt: 'Many homeopaths tell patients not to drink coffee. Is there proof? Here is where the rule came from and what to do.',
     body: `## Where the rule comes from
@@ -27,7 +27,7 @@ If you drink a lot, stopping all at once can give you headaches and tiredness fo
     slug: 'onion-garlic-and-homeopathic-medicine',
     title: 'Onion, Garlic and Homeopathy: Do You Need to Avoid Them?',
     query: 'onion with homeopathic medicine',
-    category: 'Diet & Precautions',
+    category: 'Food & Safety Tips',
     related: [],
     excerpt: 'People are often told not to eat raw onion and garlic during homeopathy. Here is why, what the proof says and what to do.',
     body: `## The old advice
@@ -48,7 +48,7 @@ There is no proof from science that onion or garlic weaken homeopathic medicines
     slug: 'eggs-and-homeopathic-medicine',
     title: 'Can We Eat Eggs, Meat or Fish During Homeopathic Medicine?',
     query: 'can we eat eggs during homeopathic medicine',
-    category: 'Diet & Precautions',
+    category: 'Food & Safety Tips',
     related: [],
     excerpt: 'There is no rule against eggs, meat or fish during homeopathy. Here is when food changes do matter.',
     body: `## The short answer
@@ -68,7 +68,7 @@ If your doctor gives you food advice, ask why and for how long. The advice shoul
     slug: 'homeopathy-diet-chart',
     title: 'Is There a Special Homeopathy Diet Chart? What to Eat and Avoid',
     query: 'homeopathy diet chart',
-    category: 'Diet & Precautions',
+    category: 'Food & Safety Tips',
     related: [],
     excerpt: 'There is no proven "homeopathy diet". Here is a simple, healthy eating guide and the few rules homeopaths often ask you to follow.',
     body: `## No special homeopathy diet
@@ -92,7 +92,7 @@ If you have diabetes, kidney disease, heart disease or are pregnant, get a diet 
     slug: 'precautions-while-taking-homeopathic-medicine',
     title: 'Safety Tips While Taking Homeopathic Medicine: 10 Simple Rules',
     query: 'precautions while having homeopathic medicine',
-    category: 'Diet & Precautions',
+    category: 'Food & Safety Tips',
     related: [],
     excerpt: 'Ten simple rules to keep you safe during homeopathic treatment, from your medicine list to danger signs.',
     body: `## The 10 rules
@@ -114,7 +114,7 @@ Chest pain, trouble breathing, fainting, confusion, very bad pain, blood in vomi
     slug: 'mint-toothpaste-and-homeopathy',
     title: 'Mint Toothpaste and Homeopathy: Do You Need a Special Toothpaste?',
     query: 'homeopathic safe toothpaste',
-    category: 'Diet & Precautions',
+    category: 'Food & Safety Tips',
     related: [],
     excerpt: 'Some homeopaths say not to use strong mint toothpaste. Here is why, what the proof says and how to keep your teeth safe.',
     body: `## The old advice

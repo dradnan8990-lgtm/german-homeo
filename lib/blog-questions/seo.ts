@@ -143,6 +143,6 @@ Bring your pregnancy card and scan reports to every visit. Dr Adnan Ahmad will w
 अगर आप जर्मन होम्योपैथिक क्लिनिक, प्रयागराज (इलाहाबाद) में डॉ अदनान अहमद से मिलना चाहते हैं, तो अपनी रिपोर्ट, सारी दवाओं की लिस्ट और एक हफ्ते की लक्षण डायरी साथ लाएं। ज़रूरत होने पर आपको साफ बताया जाएगा कि जांच, विशेषज्ञ या अस्पताल की ज़रूरत है।`,
   'How to Take Homeopathic Medicine': `## Questions about your own medicine?
 If your bottle or prescription is not clear, ask the doctor who gave it. Patients of German Homoeopathic Clinic, Prayagraj can send a WhatsApp message with a photo of the label.`,
-  'Diet & Precautions': `## Questions about your own medicine?
+  'Food & Safety Tips': `## Questions about your own medicine?
 Food advice should fit you and your health problem. Patients of German Homoeopathic Clinic, Prayagraj can ask Dr Adnan Ahmad on WhatsApp what applies to their medicine.`,
 };
