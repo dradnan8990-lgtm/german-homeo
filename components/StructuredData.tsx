@@ -20,6 +20,7 @@ export function MedicalBusinessSchema() {
     '@id': `${SITE_URL}/#organization`,
     name: siteConfig.clinicName,
     url: SITE_URL,
+    image: `${SITE_URL}/images/og-dr-adnan-ahmad.jpg`,
     medicalSpecialty: 'Homeopathic',
     areaServed: { '@type': 'City', name: 'Prayagraj', alternateName: 'Allahabad' },
     address: {
@@ -56,6 +57,7 @@ export function PersonSchema() {
     jobTitle: 'Homeopathic Doctor',
     worksFor: { '@id': `${SITE_URL}/#organization` },
     url: `${SITE_URL}/about`,
+    image: `${SITE_URL}/images/dr-adnan-ahmad.jpg`,
   };
   const qual = publicValue(doctor.qualification);
   if (qual) schema.hasCredential = { '@type': 'EducationalOccupationalCredential', credentialCategory: 'degree', name: qual };

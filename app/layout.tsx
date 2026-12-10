@@ -30,11 +30,13 @@ export const metadata: Metadata = {
     siteName: siteConfig.clinicName,
     title: siteConfig.title,
     description: siteConfig.description,
+    images: [{ url: '/images/og-dr-adnan-ahmad.jpg', width: 1200, height: 630, alt: 'Dr Adnan Ahmad, homeopathic doctor at German Homoeopathic Clinic, Prayagraj' }],
   },
   twitter: {
-    card: 'summary',
+    card: 'summary_large_image',
     title: siteConfig.title,
     description: siteConfig.description,
+    images: ['/images/og-dr-adnan-ahmad.jpg'],
   },
   // Canonicals are set per page. A global canonical here would point every page without
   // its own canonical at the homepage.

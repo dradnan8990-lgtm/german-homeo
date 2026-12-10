@@ -34,7 +34,7 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
     description: v.summary.slice(0, 155),
     alternates: { canonical: url },
     robots: isVideoLive(v) ? { index: true, follow: true } : { index: false, follow: true },
-    openGraph: { title: v.title, description: v.summary.slice(0, 155), url, type: 'video.other' },
+    openGraph: { title: v.title, description: v.summary.slice(0, 155), url, type: 'video.other', images: [{ url: v.platform === 'youtube' ? `https://i.ytimg.com/vi/${v.platformId}/hqdefault.jpg` : '/images/og-dr-adnan-ahmad.jpg' }] },
   };
 }
 

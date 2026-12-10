@@ -28,6 +28,7 @@ export async function generateMetadata({ params }: { params: { slug: string } })
       description: post.metaDescription,
       url: `${siteConfig.url}/blog/${post.slug}`,
       type: 'article',
+      images: [{ url: '/images/og-dr-adnan-ahmad.jpg', width: 1200, height: 630, alt: 'Dr Adnan Ahmad, German Homoeopathic Clinic, Prayagraj' }],
     },
     alternates: {
       canonical: `${siteConfig.url}/blog/${post.slug}`,

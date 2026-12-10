@@ -32,11 +32,13 @@ export async function generateMetadata({ params }: { params: { slug: string } })
       description: review.metaDescription || disease.metaDescription,
       url: `${siteConfig.url}/${disease.slug}`,
       type: 'article',
+      images: [{ url: '/images/og-dr-adnan-ahmad.jpg', width: 1200, height: 630, alt: 'Dr Adnan Ahmad, German Homoeopathic Clinic, Prayagraj' }],
     },
     twitter: {
       card: 'summary_large_image',
       title: disease.metaTitle,
       description: review.metaDescription || disease.metaDescription,
+      images: ['/images/og-dr-adnan-ahmad.jpg'],
     },
     alternates: {
       canonical: `${siteConfig.url}/${disease.slug}`,

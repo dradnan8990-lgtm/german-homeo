@@ -54,11 +54,12 @@ export default function AboutPage() {
         <div className="grid lg:grid-cols-2 gap-12 items-start">
           <div>
             <img
-              src="https://images.pexels.com/photos/4989166/pexels-photo-4989166.jpeg?auto=compress&cs=tinysrgb&w=800"
-              alt="Illustrative stock photo of a consultation room"
-              className="rounded-2xl w-full object-cover aspect-[4/3]"
+              src="/images/dr-adnan-ahmad-portrait.webp"
+              alt="Dr Adnan Ahmad, homeopathic doctor, at German Homoeopathic Clinic, Prayagraj"
+              width={960}
+              height={1200}
+              className="rounded-2xl w-full max-w-md object-cover aspect-[4/5] shadow-xl ring-1 ring-gray-200"
             />
-            <p className="text-xs text-gray-500 mt-2">Illustrative stock photo. A real clinic photo will replace it.</p>
           </div>
 
           <div>

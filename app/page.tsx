@@ -134,9 +134,12 @@ export default function HomePage() {
         <div className="max-w-7xl mx-auto grid lg:grid-cols-2 gap-12 items-center">
           <div>
             <img
-              src="https://images.pexels.com/photos/4989166/pexels-photo-4989166.jpeg?auto=compress&cs=tinysrgb&w=800"
-              alt="Illustrative stock photo of a doctor consultation (not a photo of Dr Adnan Ahmad)"
-              className="rounded-2xl w-full object-cover aspect-[4/3]"
+              src="/images/dr-adnan-ahmad-portrait.webp"
+              alt="Dr Adnan Ahmad, homeopathic doctor, at his desk in German Homoeopathic Clinic, Prayagraj"
+              width={960}
+              height={1200}
+              loading="lazy"
+              className="rounded-2xl w-full max-w-md mx-auto object-cover aspect-[4/5] shadow-xl ring-1 ring-gray-200"
             />
           </div>
           <div>
