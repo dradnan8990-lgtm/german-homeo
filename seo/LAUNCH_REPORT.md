@@ -78,3 +78,19 @@ Not tested: form submission to the real Supabase database (would write to produc
 3. Doctor: review the 4 core guides first (CONTENT_CALENDAR_90_DAYS weeks 1–2).
 4. You: approve the Supabase migration, then deploy (separately approved).
 5. Give Search Console + GBP access so keywords move from "observed" to "measured".
+
+## Update 2026-12-10 (round 2: depth, videos, honest "best" targeting)
+
+Tested: `npx tsc --noEmit` passed; `npx next build` passed (only the existing Supabase warning). In the production build, no draft guide or video pages are generated, `/videos` is noindex, the sitemap has no draft URLs, and the dev-only pink "CHANGED" highlight produces no markup.
+
+- **Condition pages (22):** legacy cure, "no surgery" and remedy/timeline text replaced by `lib/content/condition-guides.ts`. Each page now has when to see a doctor, warning signs, diagnosis, standard care, self-care, an honest evidence note, consultation info, questions to ask, FAQs and link-checked NHS sources. Awaiting medical review.
+- **Videos:** `lib/content/videos.ts`, `/videos` hub, `/videos/[slug]`.
+  - 14 YouTube videos ("The Homeopath 07") and 3 Instagram reels are recorded.
+  - Transcripts are YouTube's auto-generated Hindi captions, stored verbatim in `content/video-transcripts/`. They are labelled as uncorrected.
+  - Two videos are excluded as not for the website: appendicitis patient testimonial, and the infant home-remedy kit.
+  - VideoObject schema is emitted only on published pages that have a transcript.
+- **Guides:** 7 existing guides expanded (`pages-extra.ts`), and 16 new drafts added (`pages-new.ts`) across the consultation, decision, evidence, symptom, Hindi and Hinglish groups.
+- **"Best doctor" intent:** the "how to choose" guide now targets "best homeopathic doctor in Prayagraj / Allahabad" honestly. It says there is no official ranking and gives 10 checks. The keyword map and URL map are updated.
+- **Facts:** the institution "Govt. Homoeopathic Medical College" is recorded as *reported* (from the Instagram bio), not verified. Fact checks for video ownership and consent have been added.
+
+Still pending: medical review of everything, the doctor's corrections to the transcripts, Instagram reel audio or notes, the business-fact verification, push to GitHub, the Supabase migration, and the production deploy (none of these are approved yet).

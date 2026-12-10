@@ -1,5 +1,6 @@
 'use client';
 
+import Changed from '@/components/Changed';
 import { useState } from 'react';
 import { usePathname } from 'next/navigation';
 import { Send, CircleCheck as CheckCircle, Loader as Loader2 } from 'lucide-react';
@@ -108,7 +109,7 @@ export default function LeadForm({ title = 'Request a Homeopathy Consultation', 
             className="w-full px-3 py-2.5 border border-gray-300 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-green-500 focus:border-transparent resize-none"
           />
         </div>
-        <ConsentCheckbox id={`consent-${compact ? 'c' : 'f'}`} checked={consent} onChange={setConsent} />
+        <Changed label="New: consent checkbox"><ConsentCheckbox id={`consent-${compact ? 'c' : 'f'}`} checked={consent} onChange={setConsent} /></Changed>
         {error && <p className="text-red-600 text-xs" role="alert">{error}</p>}
         <button
           type="submit"

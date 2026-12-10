@@ -6,9 +6,9 @@ import { siteConfig } from '@/lib/site-config';
 import CTASection from '@/components/CTASection';
 
 export const metadata: Metadata = {
-  title: 'All Diseases Treated | Homeopathy Treatment Allahabad | Dr Adnan Ahmad',
+  title: 'Health Conditions: Symptoms, Warning Signs and Consultation Guides',
   description:
-    'Dr Adnan Ahmad Allahabad mein 50+ diseases ka homeopathic treatment karte hain – hair fall, piles, skin disease, kidney stone, PCOS, thyroid aur bahut kuch. Har condition ke liye dedicated page.',
+    'Plain-language guides to common health conditions: symptoms, causes, warning signs that need a doctor, standard care and what to expect at a homeopathic consultation in Prayagraj (Allahabad).',
   alternates: { canonical: `${siteConfig.url}/diseases` },
 };
 
@@ -33,9 +33,9 @@ export default function DiseasesPage() {
     <>
       <section className="bg-gradient-to-br from-gray-900 to-green-900 text-white py-14 px-4">
         <div className="max-w-4xl mx-auto text-center">
-          <h1 className="text-3xl sm:text-4xl font-bold mb-4">All Conditions – Homeopathic Treatment</h1>
+          <h1 className="text-3xl sm:text-4xl font-bold mb-4">Health Conditions: Guides and Consultation Information</h1>
           <p className="text-gray-300 max-w-2xl mx-auto">
-            Dr Adnan Ahmad 50+ conditions ko treat karte hain. Har disease ke liye detailed page – symptoms, causes, homeopathic approach, aur FAQs.
+            Each page explains symptoms, causes, warning signs, standard medical care and what happens at a consultation. Pages are being reviewed by a doctor.
           </p>
         </div>
       </section>

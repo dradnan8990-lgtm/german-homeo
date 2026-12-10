@@ -1,3 +1,4 @@
+import Changed from '@/components/Changed';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { CheckCircle, MessageCircle } from 'lucide-react';
@@ -41,6 +42,7 @@ const expertise = [
 export default function AboutPage() {
   return (
     <>
+      <Changed label="About page rewritten: unverified credentials marked, fake stats removed">
       <section className="bg-gradient-to-br from-gray-900 to-green-900 text-white py-14 px-4">
         <div className="max-w-4xl mx-auto text-center">
           <h1 className="text-3xl sm:text-4xl font-bold mb-4">About Dr Adnan Ahmad</h1>
@@ -120,6 +122,7 @@ export default function AboutPage() {
       </section>
 
       <CTASection variant="banner" />
+      </Changed>
     </>
   );
 }

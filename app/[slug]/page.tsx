@@ -12,6 +12,8 @@ import FAQSection from '@/components/FAQSection';
 import { FAQSchema, BreadcrumbSchema } from '@/components/StructuredData';
 import { getDiseaseReview } from '@/lib/content/disease-review';
 import { STATUS_LABEL } from '@/lib/content';
+import { getConditionGuide } from '@/lib/content/condition-guides';
+import Changed from '@/components/Changed';
 
 export async function generateStaticParams() {
   return getAllSlugs().map((slug) => ({ slug }));
@@ -51,6 +53,8 @@ export default function DiseasePage({ params }: { params: { slug: string } }) {
   const review = getDiseaseReview(disease.slug);
   const reviewed = review.status === 'published' || review.status === 'approved';
   const waUrl = waHref(siteConfig.whatsappMessage);
+  const guide = getConditionGuide(disease.slug);
+  const faqs = guide ? guide.faqs : disease.faqs;
 
   const breadcrumbs = [
     { name: 'Home', url: siteConfig.url },
@@ -60,7 +64,7 @@ export default function DiseasePage({ params }: { params: { slug: string } }) {
 
   return (
     <>
-      {reviewed && <FAQSchema faqs={disease.faqs} />}
+      {reviewed && <FAQSchema faqs={faqs} />}
       <BreadcrumbSchema items={breadcrumbs} />
 
       {/* Breadcrumb */}
@@ -89,7 +93,7 @@ export default function DiseasePage({ params }: { params: { slug: string } }) {
       <section className="bg-gradient-to-br from-gray-900 to-green-900 text-white py-12 sm:py-16 px-4">
         <div className="max-w-7xl mx-auto grid lg:grid-cols-2 gap-10 items-center">
           <div>
-            <div className="text-sm text-green-300 font-medium uppercase tracking-wide mb-3">{disease.category.toUpperCase()} | HOMEOPATHIC TREATMENT</div>
+            <div className="text-sm text-green-300 font-medium uppercase tracking-wide mb-3">{disease.category.toUpperCase()} | HEALTH GUIDE</div>
             <h1 className="text-3xl sm:text-4xl font-bold leading-tight mb-3">{disease.heroTitle}</h1>
             {disease.nameHindi && (
               <p className="text-green-300 text-lg mb-3">{disease.nameHindi}</p>
@@ -120,8 +124,22 @@ export default function DiseasePage({ params }: { params: { slug: string } }) {
             {/* Introduction */}
             <section>
               <h2 className="text-2xl font-bold text-gray-900 mb-4">What Is {disease.name}? Causes and Basic Facts</h2>
-              <p className="text-gray-700 leading-relaxed text-base">{disease.introduction}</p>
+              {guide ? (
+                <Changed label="Rewritten intro (no cure claims)">
+                  <p className="text-gray-700 leading-relaxed text-base">{guide.intro}</p>
+                </Changed>
+              ) : (
+                <p className="text-gray-700 leading-relaxed text-base">{disease.introduction}</p>
+              )}
             </section>
+
+            {guide?.serious && (
+              <Changed label="Safety notice for serious condition">
+                <div className="bg-red-50 border border-red-200 rounded-xl p-5 text-red-900 text-sm leading-relaxed">
+                  <strong>This is a serious or potentially serious condition.</strong> It needs diagnosis and treatment from a qualified medical doctor or specialist. This page is for education only. Do not stop or reduce prescribed medicine. In an emergency call 112.
+                </div>
+              </Changed>
+            )}
 
             {/* Symptoms */}
             <section>
@@ -149,21 +167,84 @@ export default function DiseasePage({ params }: { params: { slug: string } }) {
               </ul>
             </section>
 
-            {/* Homeopathy Helps */}
-            <section>
-              <h2 className="text-2xl font-bold text-gray-900 mb-4">How Homeopathy May Support {disease.name} Care</h2>
-              <div className="bg-green-50 border border-green-200 rounded-xl p-6">
-                <p className="text-gray-800 leading-relaxed">{disease.homeopathyHelps}</p>
-              </div>
-            </section>
+            {guide && (
+              <Changed label="New: when to see a doctor + red flags">
+                <section className="space-y-6">
+                  <div>
+                    <h2 className="text-2xl font-bold text-gray-900 mb-4">When to See a Doctor About {disease.name}</h2>
+                    <ul className="list-disc pl-6 space-y-2 text-gray-800">
+                      {guide.whenToSeeDoctor.map((x) => <li key={x}>{x}</li>)}
+                    </ul>
+                  </div>
+                  <div className="bg-red-50 border border-red-200 rounded-xl p-5">
+                    <h3 className="text-lg font-bold text-red-800 mb-3">Warning Signs: Get Urgent Medical Help</h3>
+                    <ul className="list-disc pl-6 space-y-2 text-red-900 text-sm">
+                      {guide.redFlags.map((x) => <li key={x}>{x}</li>)}
+                    </ul>
+                    <p className="text-xs text-red-800 mt-3">Emergency in India: call 112. <Link href="/guides/when-to-seek-urgent-medical-care" className="underline">More warning signs</Link></p>
+                  </div>
+                </section>
+              </Changed>
+            )}
 
-            {/* Treatment Approach */}
-            <section>
-              <h2 className="text-2xl font-bold text-gray-900 mb-4">Dr Adnan Ahmad’s Care Approach</h2>
-              <div className="bg-gray-50 border border-gray-200 rounded-xl p-6">
-                <p className="text-gray-800 leading-relaxed">{disease.treatmentApproach}</p>
-              </div>
-            </section>
+            {guide && (
+              <Changed label="New: diagnosis, standard care, self-care">
+                <section className="space-y-6">
+                  <div>
+                    <h2 className="text-2xl font-bold text-gray-900 mb-4">How Doctors Diagnose {disease.name}</h2>
+                    <ul className="list-disc pl-6 space-y-2 text-gray-800">{guide.diagnosis.map((x) => <li key={x}>{x}</li>)}</ul>
+                  </div>
+                  <div>
+                    <h2 className="text-2xl font-bold text-gray-900 mb-4">Standard Medical Care</h2>
+                    <ul className="list-disc pl-6 space-y-2 text-gray-800">{guide.standardCare.map((x) => <li key={x}>{x}</li>)}</ul>
+                  </div>
+                  <div>
+                    <h2 className="text-2xl font-bold text-gray-900 mb-4">Self-Care That Helps</h2>
+                    <ul className="list-disc pl-6 space-y-2 text-gray-800">{guide.selfCare.map((x) => <li key={x}>{x}</li>)}</ul>
+                  </div>
+                </section>
+              </Changed>
+            )}
+
+            {guide ? (
+              <Changed label="Rewritten: honest evidence on homeopathy">
+                <section className="space-y-6">
+                  <div>
+                    <h2 className="text-2xl font-bold text-gray-900 mb-4">What the Evidence Says About Homeopathy for {disease.name}</h2>
+                    <div className="bg-green-50 border border-green-200 rounded-xl p-6">
+                      <p className="text-gray-800 leading-relaxed">{guide.homeopathyNote}</p>
+                      <p className="text-sm mt-3"><Link href="/guides/homeopathy-evidence-and-limitations" className="text-green-700 underline font-medium">Read: homeopathy evidence and limitations</Link></p>
+                    </div>
+                  </div>
+                  <div>
+                    <h2 className="text-2xl font-bold text-gray-900 mb-4">What Happens at a Consultation</h2>
+                    <div className="bg-gray-50 border border-gray-200 rounded-xl p-6">
+                      <p className="text-gray-800 leading-relaxed">{guide.consultation}</p>
+                      <p className="text-sm mt-3"><Link href="/guides/what-to-bring-to-your-appointment" className="text-green-700 underline font-medium">What to bring to your appointment</Link></p>
+                    </div>
+                  </div>
+                  <div>
+                    <h2 className="text-2xl font-bold text-gray-900 mb-4">Questions to Ask Your Doctor</h2>
+                    <ul className="list-disc pl-6 space-y-2 text-gray-800">{guide.questions.map((x) => <li key={x}>{x}</li>)}</ul>
+                  </div>
+                </section>
+              </Changed>
+            ) : (
+              <>
+                <section>
+                  <h2 className="text-2xl font-bold text-gray-900 mb-4">How Homeopathy May Support {disease.name} Care</h2>
+                  <div className="bg-green-50 border border-green-200 rounded-xl p-6">
+                    <p className="text-gray-800 leading-relaxed">{disease.homeopathyHelps}</p>
+                  </div>
+                </section>
+                <section>
+                  <h2 className="text-2xl font-bold text-gray-900 mb-4">Dr Adnan Ahmad’s Care Approach</h2>
+                  <div className="bg-gray-50 border border-gray-200 rounded-xl p-6">
+                    <p className="text-gray-800 leading-relaxed">{disease.treatmentApproach}</p>
+                  </div>
+                </section>
+              </>
+            )}
 
             {/* Video if available */}
             {disease.youtubeVideoId && (
@@ -181,7 +262,28 @@ export default function DiseasePage({ params }: { params: { slug: string } }) {
             )}
 
             {/* FAQ */}
-            <FAQSection faqs={disease.faqs} title={`${disease.name} Frequently Asked Questions`} />
+            {guide ? (
+              <Changed label="Rewritten FAQs (no cure claims)">
+                <FAQSection faqs={faqs} title={`${disease.name} Frequently Asked Questions`} />
+              </Changed>
+            ) : (
+              <FAQSection faqs={faqs} title={`${disease.name} Frequently Asked Questions`} />
+            )}
+
+            {guide && (
+              <Changed label="New: sources">
+                <section>
+                  <h2 className="text-xl font-bold text-gray-900 mb-3">Sources</h2>
+                  <ul className="list-disc pl-6 space-y-1 text-sm text-gray-700">
+                    {guide.sources.map((src) => (
+                      <li key={src.url}>
+                        <a href={src.url} target="_blank" rel="noopener noreferrer" className="text-green-700 underline">{src.title}</a> – {src.publisher} (checked {src.accessed})
+                      </li>
+                    ))}
+                  </ul>
+                </section>
+              </Changed>
+            )}
 
             {/* Disclaimer */}
             <div className="bg-amber-50 border border-amber-200 rounded-xl p-4">

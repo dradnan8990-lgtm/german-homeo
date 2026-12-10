@@ -59,9 +59,9 @@ export default function Orbit3D() {
       <div className="absolute top-1/2 left-1/2 z-10 -translate-x-1/2 -translate-y-1/2">
         <div className="flex h-36 w-36 flex-col items-center justify-center gap-2 rounded-full border border-green-400/40 bg-gradient-to-br from-green-600 to-green-800 shadow-2xl shadow-green-900/60 animate-[pulseGlow_3s_ease-in-out_infinite]">
           <Sparkles className="h-7 w-7 text-green-200" />
-          <span className="text-2xl">50+</span>
+          <span className="text-lg font-semibold">Ask the</span>
           <span className="text-[11px] font-medium text-green-100 text-center leading-tight px-3">
-            Diseases Treated
+            clinic
           </span>
         </div>
       </div>

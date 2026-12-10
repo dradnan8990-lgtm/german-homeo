@@ -131,7 +131,7 @@ export const doctor = {
     status: 'reported',
     source: 'Owner brief ("Qualification reported: BHMS"); Bajaj Finserv Health profile also says BHMS. Old site claimed "MD (Homeopathy)" — removed, no evidence.',
   } as Fact<string>,
-  institution: { value: '', status: 'pending', source: 'Not supplied' } as Fact<string>,
+  institution: { value: 'Govt. Homoeopathic Medical College', status: 'reported', source: 'Self-reported in Instagram bio of @germanhomoeo579 ("BHMS (Govt. Homoeopathic Medical College)"), seen 2026-12-10. College name/city not stated; needs degree certificate.' } as Fact<string>,
   registration: { value: '', status: 'pending', source: 'Need registration number and register (UP State Board / Central Register of Homoeopathy)' } as Fact<string>,
   experienceYears: {
     value: '',

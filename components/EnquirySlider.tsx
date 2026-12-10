@@ -1,5 +1,6 @@
 'use client';
 
+import Changed from '@/components/Changed';
 import { useState, useEffect, useRef } from 'react';
 import { usePathname } from 'next/navigation';
 import { siteConfig } from '@/lib/site-config';
@@ -283,7 +284,7 @@ export default function EnquirySlider() {
                   />
                 </div>
                 {error && <p role="alert" className="text-red-500 text-xs">{error}</p>}
-                <ConsentCheckbox id="consent-slider" checked={consent} onChange={setConsent} />
+                <Changed label="New: consent checkbox"><ConsentCheckbox id="consent-slider" checked={consent} onChange={setConsent} /></Changed>
                 <button
                   type="submit"
                   disabled={loading}

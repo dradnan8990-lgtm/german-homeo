@@ -6,7 +6,7 @@
 |---|---|---|---|---|---|
 | 1 | Doctor's full name | Dr. Adnan Ahmad | reported | ID / registration certificate | Name shared with other doctors (neurosurgeon, gastroenterologist, psychiatrist) in autocomplete |
 | 2 | Degree | BHMS | reported | Degree certificate | Old site claimed "MD (Homeopathy)" — removed. Bajaj Finserv Health says BHMS |
-| 3 | Issuing institution | — | pending | Certificate | Old schema said "Homeopathic Medical College" (generic) — removed |
+| 3 | Issuing institution | Govt. Homoeopathic Medical College (city not stated) | reported | Certificate | Instagram bio @germanhomoeo579 says "BHMS (Govt. Homoeopathic Medical College)". Old schema said "Homeopathic Medical College" (generic) — removed |
 | 4 | Registration number & register | — | pending | UP State Board of Homoeopathic Medicine / Central Register of Homoeopathy entry | — |
 | 5 | Years of experience | — | pending | Registration date / employment record | **Brief: ~12 yrs · Bajaj Finserv Health: 7 yrs · old site: 15+** |
 | 6 | Clinic name | German Homoeopathic Clinic | reported | Shop & establishment / signage photo | Justdial says "German Homeopathic Clinic" (spelling) |
@@ -26,6 +26,9 @@
 | 20 | Instagram profiles | 2 handles | reported | Owner confirms both are official | — |
 | 21 | Professional advertising compliance | — | pending | Legal review vs NCH (Professional Conduct, Etiquette and Code of Ethics for Practitioners of Homoeopathy) Regulations, 2022 | Not legal advice |
 | 22 | Permission to use doctor's name as reviewer | — | pending | Written OK from Dr Adnan Ahmad | — |
+| 24 | Video ownership: YouTube "The Homeopath 07" (@Thehomeopath07) is the doctor's channel | — | reported | Owner confirms | Channel name differs from clinic name |
+| 25 | Patient consent for patient videos (appendicitis, fatty liver case) | — | pending | Written consent per patient | Appendicitis video kept off the site regardless (emergency claim) |
+| 26 | Doctor's approval of each video page and corrected transcript | — | pending | Reviewer name + date per video | Auto captions contain errors |
 | 23 | Photos (doctor, clinic) | none (stock photo labelled as illustrative) | pending | Owned photos + consent | Old site captioned a stock photo as "Dr Adnan Ahmad" — fixed |
 
 ## How to verify quickly

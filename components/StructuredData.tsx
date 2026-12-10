@@ -125,3 +125,22 @@ export function BreadcrumbSchema({ items }: { items: Array<{ name: string; url: 
     />
   );
 }
+
+export function VideoSchema({ name, description, url, embedUrl, thumbnailUrl, uploadDate, duration, transcript }: {
+  name: string; description: string; url: string; embedUrl: string; thumbnailUrl?: string; uploadDate: string; duration?: string; transcript?: string;
+}) {
+  const data: Record<string, unknown> = {
+    '@context': 'https://schema.org',
+    '@type': 'VideoObject',
+    name,
+    description,
+    url,
+    embedUrl,
+    uploadDate,
+    inLanguage: 'hi',
+  };
+  if (thumbnailUrl) data.thumbnailUrl = thumbnailUrl;
+  if (duration) data.duration = duration;
+  if (transcript) data.transcript = transcript;
+  return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(data) }} />;
+}

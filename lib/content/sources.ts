@@ -19,4 +19,13 @@ export const SRC = {
   nhsStroke: { title: 'Stroke – symptoms (FAST)', publisher: 'NHS', url: 'https://www.nhs.uk/conditions/stroke/symptoms/', accessed: A },
   nhsHeart: { title: 'Heart attack – symptoms', publisher: 'NHS', url: 'https://www.nhs.uk/conditions/heart-attack/symptoms/', accessed: A },
   medlineCheckup: { title: 'Health Checkup', publisher: 'MedlinePlus, U.S. National Library of Medicine', url: 'https://medlineplus.gov/healthcheckup.html', accessed: A },
+  medlineEvaluate: { title: 'Evaluating Health Information', publisher: 'MedlinePlus, U.S. National Library of Medicine', url: 'https://medlineplus.gov/evaluatinghealthinformation.html', accessed: A },
+  medlineTalk: { title: 'Talking With Your Doctor', publisher: 'MedlinePlus, U.S. National Library of Medicine', url: 'https://medlineplus.gov/talkingwithyourdoctor.html', accessed: A },
+  nccihScience: { title: 'Know the Science: How to make sense of health research', publisher: 'U.S. National Center for Complementary and Integrative Health (NIH)', url: 'https://www.nccih.nih.gov/health/know-science', accessed: A },
+  cochranePlacebo: { title: 'Placebo interventions for all clinical conditions (Cochrane review)', publisher: 'Cochrane', url: 'https://www.cochrane.org/CD003974/placebo-interventions-for-all-clinical-conditions', accessed: A },
+  nhsTrials: { title: 'Clinical trials', publisher: 'NHS', url: 'https://www.nhs.uk/conditions/clinical-trials/', accessed: A },
+  teleManas: { title: 'Tele MANAS – National Tele Mental Health Programme', publisher: 'Ministry of Health and Family Welfare, Government of India', url: 'https://telemanas.mohfw.gov.in/home', accessed: A },
 } satisfies Record<string, Source>;
+
+/** NHS condition pages (HTTP 200 on the access date). */
+export const nhsPage = (path: string, title: string): Source => ({ title, publisher: 'NHS', url: `https://www.nhs.uk/${path}/`, accessed: A });

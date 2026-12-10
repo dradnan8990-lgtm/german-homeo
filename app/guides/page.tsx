@@ -1,3 +1,4 @@
+import Changed from '@/components/Changed';
 import Link from 'next/link';
 import type { Metadata } from 'next';
 import { visibleContent, contentPath, isLive, STATUS_LABEL, allContent } from '@/lib/content';
@@ -24,6 +25,7 @@ export default function GuidesHub() {
   const pages = [...visibleContent('guides'), ...visibleContent('hi')];
   return (
     <>
+      <Changed label="New page: guides hub">
       <section className="bg-gradient-to-br from-gray-900 to-green-900 text-white py-14 px-4">
         <div className="max-w-4xl mx-auto text-center">
           <h1 className="text-3xl sm:text-4xl font-bold mb-4">Patient Guides</h1>
@@ -53,6 +55,7 @@ export default function GuidesHub() {
         })}
         {pages.length === 0 && <p className="text-gray-600">Guides are being medically reviewed and will appear here soon.</p>}
       </div>
+      </Changed>
     </>
   );
 }

@@ -327,18 +327,42 @@ export const englishGuides: ContentPage[] = [
     pillar: 'clinic-doctor',
     status: 'awaiting-medical-review',
     indexable: true,
-    title: 'How to Choose a Homeopathic Doctor in Prayagraj (Allahabad)',
-    h1: 'How to Choose a Homeopathic Doctor',
-    metaDescription: 'A practical checklist for choosing a homeopathic doctor in Prayagraj: registration, qualification, honest claims, clear fees and willingness to refer.',
-    primaryKeyword: 'how to choose homeopathic doctor',
-    secondaryKeywords: ['best homeopathic doctor prayagraj', 'homeopathy doctor kaise chune', 'questions to ask homeopath'],
+    title: 'Best Homeopathic Doctor in Prayagraj (Allahabad)? 10 Checks Before You Choose',
+    h1: 'Looking for the Best Homeopathic Doctor in Prayagraj (Allahabad)? How to Choose',
+    metaDescription: 'Searching for the best homeopathy doctor in Allahabad or Prayagraj? Use these 10 checks: registration, qualification, honest claims, clear fees, reviews and willingness to refer.',
+    primaryKeyword: 'best homeopathic doctor in prayagraj',
+    secondaryKeywords: ['best homeopathy doctor in allahabad', 'top homeopathic doctor prayagraj', 'top 10 homeopathy doctor allahabad', 'how to choose homeopathic doctor', 'good homeopathic doctor near me', 'experienced homeopathic doctor allahabad', 'questions to ask homeopath'],
     clusterId: 'CL-LOC-03',
     intent: 'Doctor comparison',
     funnelStage: 'Doctor/clinic selection',
-    summary: 'Choose a doctor who is registered, shows a real qualification, explains fees clearly, avoids promises of "permanent cure", asks for your reports and medicines, and tells you when you need another doctor. Online ratings help, but check them on independent platforms.',
+    summary: 'There is no official ranking of the "best" or "top 10" homeopathic doctors in Prayagraj (Allahabad). The best doctor for you is one who is registered, shows a real qualification, explains fees clearly, avoids promises of "permanent cure", asks for your reports and medicines, and tells you when you need another doctor. Use online ratings to find names, then check these points yourself.',
     sections: [
       {
-        heading: 'Checklist',
+        heading: 'Is there an official "best homeopathy doctor in Allahabad" list?',
+        blocks: [
+          { type: 'p', text: 'No. Government bodies do not rank doctors. "Best", "top 3", "top 5" or "top 10" lists online are made by directories, advertisers or individual websites using their own rules, and some listings are paid. A doctor calling themselves "the best" is a marketing claim, not a qualification.' },
+          { type: 'p', text: 'That does not make the search useless. It means "best" should mean best for you: safe, honest, qualified and easy to reach. The checks below help you judge that.' },
+        ],
+      },
+      {
+        heading: '10 checks before you choose a homeopathic doctor in Prayagraj',
+        blocks: [
+          { type: 'ol', items: [
+            'Registration: ask for the registration number and the register (State Board / Central Register of Homoeopathy).',
+            'Qualification: BHMS (Bachelor of Homoeopathic Medicine and Surgery) or higher, from a recognised college.',
+            'Real experience: years in practice should be something the doctor can show, not just a number on a banner.',
+            'Honest claims: no "100% cure", "permanent cure", "no side effects" or "no surgery ever".',
+            'Asks about everything you take: prescriptions, supplements and reports.',
+            'Never tells you to stop insulin, thyroid, blood pressure, asthma or other prescribed medicine.',
+            'Tells you when you need tests, a specialist or a hospital.',
+            'Clear fees for consultation and medicines, explained before you start.',
+            'Easy to reach: clinic address, timings and a working phone number you can verify.',
+            'Reviews on independent platforms (for example Google Maps), read for detail rather than star count alone.',
+          ] },
+        ],
+      },
+      {
+        heading: 'Checklist table',
         blocks: [
           { type: 'table', headers: ['Check', 'Why it matters', 'How to check'], rows: [
             ['Registration', 'Only registered practitioners may practise', 'Ask for the registration number and register name'],
@@ -362,13 +386,37 @@ export const englishGuides: ContentPage[] = [
         ],
       },
       {
-        heading: 'About "best doctor" lists',
+        heading: 'About "best doctor" and "top 10" lists',
         blocks: [
           { type: 'p', text: 'Many "top 10" lists are paid directories or ranked by their own rules. Use them to find names, then check registration, read independent reviews and judge the consultation yourself.' },
         ],
       },
+      {
+        heading: 'Allahabad or Prayagraj: are they the same?',
+        blocks: [
+          { type: 'p', text: 'Yes. The city was officially renamed Prayagraj in 2018, but many people still search for "Allahabad". A doctor "in Allahabad" and "in Prayagraj" is in the same city. Check the exact clinic address and locality (for example Dhoomanganj, Mundera or Kareli) before you travel.' },
+        ],
+      },
+      {
+        heading: 'Questions to ask at your first visit',
+        blocks: [
+          { type: 'ul', items: [
+            'What is your qualification and registration number?',
+            'What can a homeopathic consultation realistically help with in my case, and what can it not do?',
+            'Do I need any tests or another doctor first?',
+            'How will we know if this is not working, and what happens then?',
+            'What are the fees for consultation, medicines and follow-ups?',
+          ] },
+        ],
+      },
     ],
-    sources: [SRC.nch, SRC.nhmrc],
+    faqs: [
+      { question: 'Who is the best homeopathic doctor in Allahabad?', answer: 'There is no official ranking. The right doctor for you is registered, qualified, honest about what homeopathy can and cannot do, asks about your medicines and reports, and refers you when needed. Use the 10 checks on this page.' },
+      { question: 'Are "top 10 homeopathy doctors in Prayagraj" lists reliable?', answer: 'They can help you find names, but they are made by directories or websites using their own rules, and some are paid. Check registration and independent reviews yourself.' },
+      { question: 'How do I check a homeopathic doctor\'s registration?', answer: 'Ask the doctor for their registration number and which register it is on (State Board or Central Register of Homoeopathy). The National Commission for Homoeopathy regulates homoeopathic practice in India.' },
+      { question: 'Is a homeopathic doctor near me better?', answer: 'Being close helps with follow-ups, but safety and honesty matter more. Choose the nearest doctor who also passes the checks above.' },
+    ],
+    sources: [SRC.nch, SRC.nhmrc, SRC.medlineEvaluate],
     related: ['guides/first-homeopathy-consultation', 'guides/homeopathy-evidence-and-limitations'],
     translations: { 'hi-Latn': 'guides/homeopathy-doctor-kaise-chune' },
     cta: 'appointment',

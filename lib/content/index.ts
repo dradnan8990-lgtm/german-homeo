@@ -3,9 +3,19 @@ import { LIVE_STATUSES } from '@/lib/content/types';
 import { englishGuides } from '@/lib/content/pages-en';
 import { hindiPages } from '@/lib/content/pages-hi';
 import { policyPages } from '@/lib/content/pages-policies';
+import { newPages } from '@/lib/content/pages-new';
+import { EXTRA_SECTIONS, EXTRA_FAQS } from '@/lib/content/pages-extra';
 import { SITE_URL } from '@/lib/clinic';
 
-export const allContent: ContentPage[] = [...englishGuides, ...hindiPages, ...policyPages];
+/** Merge extra depth (pages-extra.ts) into the original drafts by id. */
+function withExtras(p: ContentPage): ContentPage {
+  const sec = EXTRA_SECTIONS[p.id];
+  const faq = EXTRA_FAQS[p.id];
+  if (!sec && !faq) return p;
+  return { ...p, sections: [...p.sections, ...(sec ?? [])], faqs: [...(p.faqs ?? []), ...(faq ?? [])] };
+}
+
+export const allContent: ContentPage[] = [...englishGuides, ...hindiPages, ...newPages, ...policyPages].map(withExtras);
 
 /**
  * Draft preview: non-published pages render only in `next dev`, or when

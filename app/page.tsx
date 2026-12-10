@@ -8,6 +8,7 @@ import CTASection from '@/components/CTASection';
 import Orbit3D from '@/components/Orbit3D';
 import { EnquirySliderButton } from '@/components/EnquirySliderButton';
 import type { Metadata } from 'next';
+import Changed from '@/components/Changed';
 
 export const metadata: Metadata = {
   alternates: { canonical: siteConfig.url },
@@ -36,6 +37,7 @@ export default function HomePage() {
 
   return (
     <>
+      <Changed label="Hero: honest H1 and copy, fake rating removed">
       {/* Hero Section */}
       <section className="bg-gradient-to-br from-gray-900 via-gray-800 to-green-900 text-white py-16 sm:py-24 px-4 overflow-hidden">
         <div className="max-w-7xl mx-auto grid lg:grid-cols-2 gap-12 items-center">
@@ -76,7 +78,9 @@ export default function HomePage() {
           </div>
         </div>
       </section>
+      </Changed>
 
+      <Changed label="Fake stats replaced with verified-only facts">
       {/* Stats */}
       <section className="bg-green-700 text-white py-8">
         <div className="max-w-7xl mx-auto px-4 grid grid-cols-2 lg:grid-cols-4 gap-6">
@@ -89,6 +93,7 @@ export default function HomePage() {
           ))}
         </div>
       </section>
+      </Changed>
 
       {/* Conditions Treated */}
       <section className="py-16 px-4 bg-gray-50">
@@ -119,6 +124,7 @@ export default function HomePage() {
         </div>
       </section>
 
+      <Changed label="About copy rewritten (no unverified credentials)">
       {/* About */}
       <section className="py-16 px-4">
         <div className="max-w-7xl mx-auto grid lg:grid-cols-2 gap-12 items-center">
@@ -152,7 +158,9 @@ export default function HomePage() {
           </div>
         </div>
       </section>
+      </Changed>
 
+      <Changed label="Why-choose claims rewritten">
       {/* Why Choose */}
       <section className="py-16 px-4 bg-gray-50">
         <div className="max-w-7xl mx-auto">
@@ -171,7 +179,9 @@ export default function HomePage() {
           </div>
         </div>
       </section>
+      </Changed>
 
+      <Changed label="How it works rewritten">
       {/* How it works */}
       <section className="py-16 px-4 bg-gray-50">
         <div className="max-w-4xl mx-auto text-center">
@@ -192,6 +202,7 @@ export default function HomePage() {
           </div>
         </div>
       </section>
+      </Changed>
 
       {/* Blog */}
       <section className="py-16 px-4">

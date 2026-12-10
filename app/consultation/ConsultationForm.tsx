@@ -1,5 +1,6 @@
 'use client';
 
+import Changed from '@/components/Changed';
 import { useState } from 'react';
 import { Send, CircleCheck as CheckCircle, Loader as Loader2 } from 'lucide-react';
 import ConsentCheckbox from '@/components/ConsentCheckbox';
@@ -169,6 +170,7 @@ export default function ConsultationForm() {
           />
         </div>
 
+        <Changed label="New: branch + language (for lead tracking)">
         <div className="grid sm:grid-cols-2 gap-4">
           <div>
             <label htmlFor="preferred_branch" className="block text-sm font-medium text-gray-700 mb-1">Preferred clinic</label>
@@ -198,8 +200,9 @@ export default function ConsultationForm() {
             </select>
           </div>
         </div>
+        </Changed>
 
-        <ConsentCheckbox id="consent-consultation" checked={consent} onChange={setConsent} />
+        <Changed label="New: consent checkbox"><ConsentCheckbox id="consent-consultation" checked={consent} onChange={setConsent} /></Changed>
         {error && <p className="text-red-600 text-sm" role="alert">{error}</p>}
 
         <button
