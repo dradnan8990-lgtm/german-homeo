@@ -1,3 +1,5 @@
+import { diseaseSimple } from '@/lib/content/disease-simple';
+
 export interface DiseaseData {
   slug: string;
   name: string;
@@ -24,7 +26,7 @@ export interface DiseaseData {
   youtubeVideoId?: string;
 }
 
-export const diseases: DiseaseData[] = [
+const rawDiseases: DiseaseData[] = [
   {
     slug: 'hair-fall-homeopathy-treatment-allahabad',
     name: 'Hair Fall',
@@ -796,6 +798,9 @@ export const diseases: DiseaseData[] = [
     keywords: ['alopecia areata treatment homeopathy allahabad', 'bald patches treatment', 'hair regrowth homeopathy'],
   },
 ];
+
+/** Shown fields use the simple-English layer (lib/content/disease-simple.ts). */
+export const diseases: DiseaseData[] = rawDiseases.map((d) => ({ ...d, ...(diseaseSimple[d.slug] ?? {}) }));
 
 export function getDiseaseBySlug(slug: string): DiseaseData | undefined {
   return diseases.find((d) => d.slug === slug);

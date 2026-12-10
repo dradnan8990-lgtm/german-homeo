@@ -24,7 +24,7 @@ export interface DiseaseReview {
 const SERIOUS = 'Serious or potentially serious condition: no treatment claims allowed. Noindex until rewritten as education + standard-care + referral guidance and approved by the doctor.';
 
 const base = (name: string): string =>
-  `${name}: common symptoms, possible causes, warning signs that need a doctor, and what happens at a homeopathic consultation at German Homoeopathic Clinic, Prayagraj (Allahabad).`;
+  `${name}: common signs, causes, danger signs that need a doctor, and what happens when you visit German Homoeopathic Clinic, Prayagraj (Allahabad). Simple, honest facts.`;
 
 export const diseaseReview: Record<string, DiseaseReview> = {
   'hair-fall-homeopathy-treatment-allahabad': { status: 'awaiting-medical-review', indexable: true, metaDescription: base('Hair fall') },
