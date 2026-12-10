@@ -3,7 +3,7 @@ import { DMR, type QuestionPost } from './types';
 /**
  * Posts built from the topics of Dr Adnan Ahmad's own YouTube videos and Shorts (@Thehomeopath07).
  * The clip for each post is in clips.ts. `query` values are Google India autocomplete
- * suggestions collected 2026-12-10 (volumes Not verified). Drafts until doctor review.
+ * suggestions collected 2026-12-10 (volumes Not verified). Written in simple English.
  */
 export const videoPosts: QuestionPost[] = [
   {
@@ -12,37 +12,37 @@ export const videoPosts: QuestionPost[] = [
     query: 'migraine vs headache difference',
     category: 'Health Conditions',
     related: ['migraine-headache-homeopathy-treatment'],
-    excerpt: 'Not every headache is a migraine. Here is how the two differ, which symptoms point to migraine, and which headaches need urgent care.',
+    excerpt: 'Not every headache is a migraine. Here is how the two are different, which signs point to migraine, and which headaches need help fast.',
     body: `## The short answer
-A tension-type headache is usually a dull, band-like pressure on both sides of the head. A migraine is usually a throbbing pain, often on one side, that comes with nausea or sensitivity to light and sound and can last from 4 hours to 3 days.
+A normal (tension) headache feels like a dull, tight band on both sides of the head. A migraine is a throbbing pain, often on one side. You may feel sick, and light and noise may bother you. A migraine can last from 4 hours to 3 days.
 
-## Signs that point to migraine
-- Pulsing or throbbing pain, often one-sided
-- Pain that gets worse with routine activity such as climbing stairs
-- Nausea or vomiting
-- Light and sound bother you, so you want a dark, quiet room
-- In some people, an "aura" before the pain: zigzag lines, flashing lights or tingling
+## Signs of migraine
+- Throbbing pain, often on one side.
+- Pain gets worse when you move, like climbing stairs.
+- You feel sick or vomit.
+- Light and noise bother you. You want a dark, quiet room.
+- Some people see zigzag lines or flashing lights, or feel tingling, before the pain.
 
-## Signs that point to tension-type headache
-- Tight, pressing pain on both sides or across the forehead
-- Mild to moderate, does not stop you working
-- No vomiting, little or no sensitivity to light
-- Often linked to stress, poor sleep, long screen time or neck strain
+## Signs of a tension headache
+- Tight, pressing pain on both sides or across the forehead.
+- Mild to medium pain. You can still work.
+- No vomiting. Light does not bother you much.
+- Often from stress, poor sleep, long screen time or a stiff neck.
 
-## Common triggers to track
-Missed meals, poor sleep, loss of water from the body, stress, bright light, strong smells, some foods, and hormonal changes around periods. A headache diary for four to six weeks often shows a pattern.
+## Common causes to watch for
+Skipped meals, poor sleep, not drinking enough water, stress, bright light, strong smells, some foods, and body changes around periods. Keep a headache diary for 4 to 6 weeks. It often shows a pattern.
 
-## Medicine-overuse headache
-Taking painkillers on more than about 10 to 15 days a month can itself cause daily headaches. Tell your doctor how often you take them.
+## Painkiller headache
+Taking painkillers on more than 10 to 15 days a month can cause headaches every day. Tell your doctor how often you take them.
 
-## Get urgent help if
-- It is the worst headache of your life, or it starts suddenly like a thunderclap
-- Headache with fever and stiff neck, confusion, weakness, slurred speech or a fit
-- Headache after a head injury
-- A new headache pattern after age 50, or headache with vision loss
+## Get help fast if
+- It is the worst headache of your life, or it starts very suddenly.
+- You have a headache with fever and a stiff neck, confusion, weakness, slurred speech or a fit.
+- You have a headache after hitting your head.
+- You are over 50 and the headaches are new, or you lose some eyesight.
 
 ## Homeopathy
-Some people choose homeopathy for recurring headaches. Good-quality evidence that it prevents migraine is lacking, so a proper diagnosis, a diary and proven preventive options should come first.`,
+Some people choose homeopathy for headaches that keep coming back. There is no good proof that it prevents migraine. So first get a proper check-up, keep a diary, and try proven ways to prevent it.`,
   },
   {
     slug: 'acidity-and-gas-difference',
@@ -50,39 +50,39 @@ Some people choose homeopathy for recurring headaches. Good-quality evidence tha
     query: 'difference between acidity and gas',
     category: 'Health Conditions',
     related: ['digestive-issues-homeopathy-treatment'],
-    excerpt: 'Acidity burns, gas bloats. Here is how to tell them apart, what causes each, simple steps that help, and the warning signs to never ignore.',
-    body: `## Acidity (acid reflux)
-Stomach acid rises into the food pipe.
-- Burning behind the breastbone (heartburn), often after meals or when lying down
-- Sour or bitter taste in the mouth, burping of sour fluid
-- Worse with spicy, oily or heavy meals, tea or coffee on an empty stomach, smoking and alcohol
+    excerpt: 'Acidity burns. Gas makes you feel full and swollen. Here is how to tell them apart, what causes each, simple steps that help, and the warning signs.',
+    body: `## Acidity
+Stomach acid comes up into the food pipe.
+- Burning in the middle of the chest, often after meals or when you lie down.
+- A sour or bitter taste in your mouth, and sour burps.
+- Worse with spicy, oily or heavy meals, tea or coffee on an empty stomach, smoking and alcohol.
 
-## Gas and bloating
-Air or gas builds up in the stomach or intestines.
-- Feeling full, tight or swollen in the belly
-- Burping or passing wind, cramping that moves around
-- Worse with eating fast, fizzy drinks, some pulses and vegetables, and constipation
+## Gas
+Air or gas builds up in the stomach or gut.
+- Your stomach feels full, tight or swollen.
+- Burping or passing wind. Cramps that move around.
+- Worse when you eat fast, drink fizzy drinks, eat some dals and vegetables, or have hard stools.
 
 ## Can you have both?
-Yes. Overeating and late heavy dinners often cause both together.
+Yes. Eating too much and late, heavy dinners often cause both.
 
 ## Simple steps that help
-- Eat smaller meals and finish dinner 2 to 3 hours before bed
-- Raise the head end of the bed if acidity is worse at night
-- Eat slowly, cut down fizzy drinks, tea, coffee, alcohol and smoking
-- Walk for 10 to 15 minutes after meals
-- Keep a food diary to find your own triggers
+- Eat smaller meals. Finish dinner 2 to 3 hours before bed.
+- Raise the head end of your bed if acidity is worse at night.
+- Eat slowly. Have fewer fizzy drinks, less tea, coffee and alcohol, and stop smoking.
+- Walk for 10 to 15 minutes after meals.
+- Keep a food diary to find what upsets you.
 
 ## See a doctor soon if
-- Trouble or pain when swallowing, vomiting, weight loss without trying
-- Black stools, vomiting blood, anaemia
-- Symptoms starting after age 45 to 50, or not settling in 2 to 3 weeks
+- It hurts or is hard to swallow, you vomit, or you lose weight without trying.
+- You have black stools, vomit blood, or are low on blood.
+- The problem started after age 45 to 50, or does not get better in 2 to 3 weeks.
 
 ## Chest pain is not always acidity
 Chest pain with sweating, short breath, or pain spreading to the arm or jaw can be a heart attack. Call 112.
 
 ## Homeopathy
-Some patients use homeopathy for recurring acidity or gas alongside diet changes. Evidence beyond placebo is weak, and warning signs above need proper tests first.`,
+Some patients use homeopathy for acidity or gas along with food changes. The proof that it works is weak. The warning signs above need proper tests first.`,
   },
   {
     slug: 'stomach-ache-after-party-oily-food',
@@ -90,31 +90,31 @@ Some patients use homeopathy for recurring acidity or gas alongside diet changes
     query: 'stomach ache after party',
     category: 'Health Conditions',
     related: ['digestive-issues-homeopathy-treatment'],
-    excerpt: 'Heavy, oily food and late nights can upset the stomach. Here is how to settle it at home, what to eat next day, and when it needs a doctor.',
+    excerpt: 'Heavy, oily food and late nights can upset the stomach. Here is how to settle it at home, what to eat the next day, and when you need a doctor.',
     body: `## Why it happens
-Large, rich meals slow stomach emptying and relax the valve that keeps acid down. Alcohol irritates the stomach lining. Food left out too long at events can carry germs that cause food poisoning.
+Big, rich meals stay in the stomach longer. They also let acid come up more easily. Alcohol hurts the stomach lining. Food left out too long at parties can have germs that cause food poisoning.
 
-## What it usually feels like
-Fullness, bloating, burping, acidity, mild cramps or loose motions. Most cases settle within 24 to 48 hours.
+## How it usually feels
+Full, swollen, burping, acidity, mild cramps or loose motions. Most of the time it gets better in 1 to 2 days.
 
 ## What helps at home
-- Sip water, ORS or clear fluids often, mainly with loose motions or vomiting
-- Rest the stomach for a few hours, then eat light food: khichdi, curd rice, banana, toast, dal water
-- Avoid oily, spicy food, alcohol, tea and coffee until you feel better
-- Do not take painkillers like ibuprofen on an upset stomach without advice
+- Sip water, ORS or clear drinks often, mainly if you have loose motions or vomiting.
+- Rest your stomach for a few hours. Then eat light food: khichdi, curd rice, banana, toast, dal water.
+- No oily or spicy food, alcohol, tea or coffee until you feel better.
+- Do not take painkillers like ibuprofen on an upset stomach without asking a doctor.
 
 ## What to eat the next day
-Small portions of plain, home-cooked food. Add normal food back slowly over a day or two.
+Small plates of plain, home-cooked food. Go back to normal food slowly over 1 or 2 days.
 
 ## See a doctor right away if
-- Very bad or constant pain, mainly in the lower right belly
-- Blood in vomit or stool, or black stools
-- Signs of loss of water from the body: very little urine, dizziness, dry mouth
-- High fever, or vomiting that stops you keeping fluids down
-- Symptoms in a young child, an older person, a pregnant woman, or someone with diabetes or kidney disease
+- The pain is very bad or does not stop, mainly in the lower right side of the stomach.
+- You see blood in vomit or stool, or have black stools.
+- You have lost too much water: very little urine, dizziness, dry mouth.
+- You have a high fever, or you vomit so much you cannot keep water down.
+- The person is a young child, an older person, pregnant, or has diabetes or kidney disease.
 
 ## Homeopathy
-Homeopathic medicines are sometimes used for indigestion. Fluids and rest matter most, and the warning signs above need prompt medical care.`,
+Some people use homeopathic medicines for an upset stomach. Water and rest matter most. The warning signs above need a doctor quickly.`,
   },
   {
     slug: 'fatty-liver-symptoms-and-grades',
@@ -122,37 +122,37 @@ Homeopathic medicines are sometimes used for indigestion. Fluids and rest matter
     query: 'fatty liver symptoms',
     category: 'Health Conditions',
     related: ['liver-issues-homeopathy-treatment'],
-    excerpt: 'Most people with fatty liver have no symptoms. Here is what grades 1, 2 and 3 on an ultrasound mean, which tests matter, and what reverses it.',
-    body: `## Most people have no symptoms
-Fatty liver is often found by chance on an ultrasound. Some people notice tiredness or a dull ache under the right ribs.
+    excerpt: 'Most people with fatty liver feel nothing. Here is what grades 1, 2 and 3 on an ultrasound mean, which tests matter, and what helps.',
+    body: `## Most people feel nothing
+Fatty liver is often found by chance on an ultrasound. Some people feel tired, or have a dull ache under the right ribs.
 
-## What the ultrasound grades mean
-- Grade 1 (mild): a little extra fat in the liver
-- Grade 2 (moderate): more fat, the liver looks brighter
-- Grade 3 (very bad): a lot of fat, making deeper structures hard to see
-The grade shows fat, not scarring. Scarring (fibrosis) needs other tests such as a FibroScan or blood scores.
+## What the grades mean
+- Grade 1 (mild): a little extra fat in the liver.
+- Grade 2 (medium): more fat. The liver looks brighter on the scan.
+- Grade 3 (high): a lot of fat. It is hard to see deeper parts on the scan.
+The grade shows fat, not scarring. To check for scarring, you need other tests, like a FibroScan or blood tests.
 
 ## Common causes
-Excess weight, mainly around the waist, diabetes or prediabetes, high triglycerides, inactivity, and alcohol. It can also occur in slim people.
+Extra weight, mainly around the waist. Diabetes or high sugar. High blood fats. Not moving enough. Alcohol. Slim people can get it too.
 
 ## Tests your doctor may suggest
-Liver function tests, sugar (HbA1c), cholesterol, and sometimes a FibroScan to check stiffness.
+Liver blood tests, sugar test (HbA1c), cholesterol, and sometimes a FibroScan.
 
-## What actually helps
-- Losing 7 to 10 percent of body weight can reduce liver fat a lot
-- Cut sugary drinks, sweets, refined flour and fried food
-- 150 minutes of brisk activity a week
-- Avoid alcohol
-- Control sugar, blood pressure and cholesterol
+## What really helps
+- If you are overweight, losing 7 to 10 kg out of every 100 kg can cut liver fat a lot.
+- Fewer sweet drinks, sweets, maida and fried food.
+- 30 minutes of brisk walking, 5 days a week.
+- No alcohol.
+- Keep your sugar, blood pressure and cholesterol in control.
 
 ## See a doctor soon if
-Yellow eyes, dark urine, swelling of the belly or legs, vomiting blood, black stools or confusion.
+Your eyes turn yellow, your urine is dark, your stomach or legs swell, you vomit blood, you have black stools or you feel confused.
 
 ## Be careful with liver tonics
 Some herbal and "liver detox" products can harm the liver. Show your doctor everything you take.
 
 ## Homeopathy
-There is no good evidence that homeopathic medicines remove liver fat. Lifestyle change is the proven treatment.`,
+There is no good proof that homeopathic medicines remove liver fat. Healthy habits are the proven treatment.`,
   },
   {
     slug: 'haddi-tod-bukhar-dengue-chikungunya-viral-fever',
@@ -160,38 +160,38 @@ There is no good evidence that homeopathic medicines remove liver fat. Lifestyle
     query: 'haddi tod bukhar ke lakshan',
     category: 'Health Conditions',
     related: ['recurring-fever-homeopathy-treatment'],
-    excerpt: '"Bone-break fever" usually means dengue or chikungunya. Here are the symptoms, the tests, the warning signs and why you should not self-treat.',
+    excerpt: '"Haddi tod bukhar" usually means dengue or chikungunya. Here are the signs, the tests, the danger signs and why you should not treat it yourself.',
     legal: DMR,
     body: `## What "haddi tod bukhar" means
-It is the common name for fever with very bad body and joint pain, usually dengue or chikungunya. Both spread through Aedes mosquito bites, mostly after the rains.
+It is the common name for fever with very bad body and joint pain. It is usually dengue or chikungunya. Both spread through mosquito bites, mostly after the rains.
 
 ## Dengue
-- Sudden high fever, very bad headache, pain behind the eyes
-- Body and muscle pain, rash, nausea
-- Platelets can fall, usually around days 3 to 7 as the fever settles
+- Sudden high fever, a very bad headache, and pain behind the eyes.
+- Body and muscle pain, rash, and feeling sick.
+- Platelets can drop, usually around day 3 to 7, just as the fever goes down.
 
 ## Chikungunya
-- High fever with very painful, often swollen joints in hands, wrists and ankles
-- Joint pain can last weeks or months in some people
+- High fever with very painful, often swollen joints in the hands, wrists and ankles.
+- In some people, joint pain lasts weeks or months.
 
 ## Tests
-Your doctor may order a blood count (with platelets), dengue NS1 or antibody tests, or a chikungunya test, depending on the day of fever.
+Your doctor may do a blood count (with platelets), and a dengue or chikungunya test. The right test depends on which day of fever it is.
 
 ## What to do
-- See a doctor, mainly in the first days of high fever
-- Drink plenty of fluids: water, ORS, coconut water, soups
-- Use paracetamol for fever as advised. Avoid aspirin and ibuprofen, which can increase bleeding risk in dengue
-- Rest and use mosquito nets and repellents so others are not infected
+- See a doctor, mainly in the first days of high fever.
+- Drink lots of water, ORS, coconut water and soups.
+- Take paracetamol for fever, as your doctor says. Do not take aspirin or ibuprofen. They can cause bleeding in dengue.
+- Rest. Use mosquito nets and creams so others do not get sick.
 
-## Warning signs: go to hospital
-- Very bad belly pain or long-lasting vomiting
-- Bleeding from gums or nose, blood in vomit or stool, black stools
-- Cold, clammy skin, drowsiness or restlessness
-- Very little urine, or breathing trouble
-These often appear just as the fever comes down.
+## Danger signs: go to hospital
+- Very bad stomach pain, or vomiting that does not stop.
+- Bleeding from gums or nose, blood in vomit or stool, or black stools.
+- Cold, damp skin, very sleepy or restless.
+- Very little urine, or trouble breathing.
+These signs often come just as the fever goes down.
 
 ## Homeopathy
-Homeopathy is not a treatment for dengue or chikungunya. Fluids, monitoring and medical care save lives.`,
+Homeopathy is not a treatment for dengue or chikungunya. Water, regular checks and hospital care save lives.`,
   },
   {
     slug: 'rheumatoid-arthritis-early-symptoms',
@@ -199,31 +199,31 @@ Homeopathy is not a treatment for dengue or chikungunya. Fluids, monitoring and 
     query: 'rheumatoid arthritis symptoms in females',
     category: 'Health Conditions',
     related: ['joint-pain-arthritis-homeopathy-treatment'],
-    excerpt: 'Morning stiffness and swollen small joints on both sides are classic early signs. Here is how RA differs from other joint pain and why early treatment matters.',
+    excerpt: 'Stiff joints in the morning and swollen small joints on both sides are early signs. Here is how it is different from other joint pain and why early treatment matters.',
     legal: DMR,
     body: `## What rheumatoid arthritis is
-An autoimmune disease in which the immune system attacks the lining of joints. It is about two to three times more common in women and often starts between 30 and 60.
+The body's defence system attacks the lining of the joints by mistake. It is 2 to 3 times more common in women. It often starts between ages 30 and 60.
 
-## Early symptoms
-- Pain, swelling and warmth in small joints of the hands, wrists and feet
-- The same joints on both sides of the body
-- Morning stiffness lasting more than 30 to 60 minutes
-- Tiredness, low-grade fever, weight loss
+## Early signs
+- Pain, swelling and warmth in small joints of the hands, wrists and feet.
+- The same joints on both sides of the body.
+- Stiff joints in the morning for more than 30 to 60 minutes.
+- Tiredness, mild fever and weight loss.
 
-## How it differs from osteoarthritis
-Osteoarthritis is wear-related, usually affects knees, hips and the ends of fingers, and stiffness lasts less than 30 minutes. RA is inflammatory, with longer stiffness and soft swelling.
+## How it is different from wear-and-tear arthritis
+Wear-and-tear arthritis usually affects the knees, hips and finger tips. Stiffness lasts less than 30 minutes. Rheumatoid arthritis causes longer stiffness and soft swelling.
 
 ## Tests
-Blood tests (rheumatoid factor, anti-CCP, ESR, CRP) and X-rays or ultrasound. A rheumatologist confirms what is wrong.
+Blood tests (like rheumatoid factor and anti-CCP) and X-rays or ultrasound. A joint expert (rheumatologist) confirms it.
 
 ## Why early treatment matters
-Disease-modifying medicines (DMARDs) started early can prevent permanent joint damage. Delaying them for months can lead to deformity.
+Special medicines started early can stop joints from getting damaged for good. Waiting for months can bend and twist the joints.
 
-## Living well with RA
-Regular exercise, physiotherapy, not smoking, a healthy weight and keeping all follow-ups. RA also raises heart risk, so check BP, sugar and cholesterol.
+## Living well with it
+Exercise, physiotherapy, no smoking, a healthy weight and going to all check-ups. It also raises the risk of heart disease. So get your blood pressure, sugar and cholesterol checked.
 
 ## Homeopathy
-There is no good evidence that homeopathy controls rheumatoid arthritis or prevents joint damage. Never stop prescribed RA medicines.`,
+There is no good proof that homeopathy controls rheumatoid arthritis or stops joint damage. Never stop the medicines your doctor gave you.`,
   },
   {
     slug: 'types-of-cough-sounds',
@@ -233,31 +233,31 @@ There is no good evidence that homeopathy controls rheumatoid arthritis or preve
     related: ['asthma-allergy-homeopathy-treatment', 'child-diseases-homeopathy-treatment'],
     excerpt: 'The sound of a cough gives clues to its cause. Here is what dry, wet, barking, whooping and wheezy coughs often mean, and when to see a doctor.',
     body: `## Dry cough
-A tickly cough with no phlegm. Common after a cold, with allergies, acid reflux, asthma, smoke exposure or some BP medicines (ACE inhibitors).
+A tickly cough with no mucus. Common after a cold, or with allergy, acidity, asthma, smoke, or some blood pressure medicines.
 
-## Wet (productive) cough
-Brings up phlegm. Often from a cold or chest infection. Yellow or green phlegm alone does not always mean you need antibiotics.
+## Wet cough
+You cough up mucus. Often from a cold or chest infection. Yellow or green mucus alone does not always mean you need antibiotics.
 
 ## Barking cough
-A seal-like bark, often in young children at night, with a hoarse voice. Usually croup, a viral infection of the voice box.
+Sounds like a dog barking. It is common in young children at night, with a croaky voice. It is usually croup, a virus in the voice box.
 
 ## Whooping cough
-Bouts of coughing followed by a "whoop" as the child breathes in, sometimes with vomiting. It is serious in babies. Vaccination protects.
+Coughing fits, then a "whoop" sound when the child breathes in. Sometimes the child vomits. It is serious in babies. Vaccines protect against it.
 
 ## Wheezy cough
-A whistling sound when breathing out. Can be asthma or a chest infection.
+A whistling sound when breathing out. It can be asthma or a chest infection.
 
 ## Cough lasting more than 3 weeks
-Needs a check-up. In India, a cough for more than 2 weeks, mainly with fever, weight loss or night sweats, should be tested for tuberculosis.
+Get a check-up. In India, a cough for more than 2 weeks should be tested for TB, mainly with fever, weight loss or night sweats.
 
 ## See a doctor right away if
-- Breathing is fast or difficult, or lips look blue
-- Coughing up blood
-- Chest pain, high fever, or a child who is drowsy or not feeding
-- A baby under 3 months with a cough
+- Breathing is fast or hard, or the lips look blue.
+- You cough up blood.
+- There is chest pain or high fever, or a child is very sleepy or not feeding.
+- A baby under 3 months has a cough.
 
 ## Homeopathy
-Homeopathy is sometimes used for simple coughs. Evidence is limited, and warning signs need prompt medical care.`,
+Some people use homeopathy for a simple cough. The proof is small. The danger signs need a doctor quickly.`,
   },
   {
     slug: 'child-stomach-pain-when-to-worry',
@@ -265,35 +265,35 @@ Homeopathy is sometimes used for simple coughs. Evidence is limited, and warning
     query: 'child stomach pain',
     category: 'Children',
     related: ['child-diseases-homeopathy-treatment'],
-    excerpt: 'Most tummy aches in children are mild and pass. Here are the common causes, what helps at home, and the red flags that need a doctor today.',
+    excerpt: 'Most stomach aches in children are mild and go away. Here are the common causes, what helps at home, and the danger signs that need a doctor today.',
     body: `## Common causes
-- Constipation, the most common cause of repeat tummy pain
-- Gas, overeating or eating too fast
-- Stomach infections, often with vomiting or loose motions
-- Worry or stress, for example before school
-- Urine infection, mainly with burning or often urine
+- Hard stools. This is the most common cause of stomach pain that keeps coming back.
+- Gas, eating too much or eating too fast.
+- Stomach infection, often with vomiting or loose motions.
+- Worry or stress, for example before school.
+- Urine infection, mainly with burning or passing urine often.
 
 ## Pain around the belly button
-Common in children and often harmless, mainly if the child is playing normally between episodes. Appendicitis pain often starts near the belly button and moves to the lower right side.
+This is common in children and often harmless, mainly if the child plays normally in between. Appendix pain often starts near the belly button and moves to the lower right side.
 
 ## What helps at home
-- Rest, and small sips of fluids or ORS
-- Light food when hungry
-- A warm (not hot) water bottle wrapped in a towel
-- For constipation: more water, fruit, vegetables, and regular toilet time
+- Rest, and small sips of water or ORS.
+- Light food when the child is hungry.
+- A warm (not hot) water bottle wrapped in a towel.
+- For hard stools: more water, fruit, vegetables, and toilet time every day.
 
 ## See a doctor today if
-- Pain is very bad, constant, or moves to the lower right belly
-- The child cannot walk normally, jump or is bent over in pain
-- Green or bloody vomit, blood in stool, or a swollen hard belly
-- High fever, signs of loss of water from the body, or the child is unusually sleepy
-- Pain wakes the child at night, or comes with weight loss
+- The pain is very bad, does not stop, or moves to the lower right side.
+- The child cannot walk normally or jump, or is bent over in pain.
+- Green or bloody vomit, blood in stool, or a swollen, hard stomach.
+- High fever, signs of losing too much water, or the child is very sleepy.
+- The pain wakes the child at night, or the child is losing weight.
 
 ## Medicines
-Do not give painkillers or "stomach syrups" without advice, as they can hide appendicitis.
+Do not give painkillers or "stomach syrups" without asking a doctor. They can hide appendix pain.
 
 ## Homeopathy
-Some parents use homeopathy for mild colic or tummy aches. The red flags above always need a doctor first.`,
+Some parents use homeopathy for mild stomach aches. The danger signs above always need a doctor first.`,
   },
   {
     slug: 'why-do-babies-cry-at-night',
@@ -301,34 +301,34 @@ Some parents use homeopathy for mild colic or tummy aches. The red flags above a
     query: 'why do babies cry at night even after feeding',
     category: 'Children',
     related: ['child-diseases-homeopathy-treatment'],
-    excerpt: 'Night crying is common and usually normal. Here are the usual reasons, soothing steps that work, and the signs that need a doctor.',
+    excerpt: 'Crying at night is common and usually normal. Here are the usual reasons, calming steps that work, and the signs that need a doctor.',
     body: `## Common reasons
-- Hunger or growth spurts, even soon after a feed
-- Trapped wind, or needing to burp
-- Wet or dirty nappy, too hot or too cold
-- Overtiredness, or day-night confusion in newborns
-- Colic: long bouts of crying in a healthy baby, often in the evening, usually peaking around 6 weeks and settling by 3 to 4 months
-- Teething, from about 6 months
-- Separation anxiety and sleep changes in older babies
+- Hunger or a growth spurt, even soon after a feed.
+- Trapped wind, or needing to burp.
+- A wet or dirty nappy, or being too hot or too cold.
+- Being too tired. New babies also mix up day and night.
+- Colic: long crying spells in a healthy baby, often in the evening. It is worst at about 6 weeks and usually stops by 3 to 4 months.
+- New teeth, from about 6 months.
+- Older babies may miss you when you leave, or their sleep may be changing.
 
-## Soothing steps
-- Check feeding, burping, nappy and room temperature
-- Hold the baby upright after feeds
-- Swaddle young babies safely, dim lights, use gentle rocking or white noise
-- Keep a calm bedtime routine
-- Always put babies to sleep on their back, on a firm flat surface
+## Calming steps
+- Check feeding, burping, the nappy and the room temperature.
+- Hold the baby upright after feeds.
+- Wrap young babies safely in a cloth, dim the lights, and rock gently or use soft sounds.
+- Keep a calm bedtime routine.
+- Always put babies to sleep on their back, on a firm, flat bed.
 
 ## It is OK to take a break
-If you feel overwhelmed, place the baby safely in the cot and step away for a few minutes. Never shake a baby.
+If you feel too stressed, put the baby safely in the cot and step away for a few minutes. Never shake a baby.
 
 ## See a doctor right away if
-- Fever of 38°C or more in a baby under 3 months
-- High-pitched or weak cry, floppiness, or unusual sleepiness
-- Vomiting (mainly green), blood in stool, or refusing feeds
-- Fewer wet nappies, breathing trouble, or a rash that does not fade when pressed
+- A baby under 3 months has a fever of 38°C or more.
+- The cry is high-pitched or weak, or the baby is floppy or very sleepy.
+- The baby vomits (mainly green vomit), has blood in the stool, or will not feed.
+- Fewer wet nappies, trouble breathing, or a rash that does not fade when pressed.
 
 ## Homeopathy
-Some parents try homeopathy for colic or teething. Evidence is weak. Rule out illness first and ask your doctor before giving any product to a baby.`,
+Some parents try homeopathy for colic or teething. The proof is weak. Check for illness first, and ask your doctor before giving any product to a baby.`,
   },
   {
     slug: 'hair-fall-reasons-in-male-and-female',
@@ -336,37 +336,37 @@ Some parents try homeopathy for colic or teething. Evidence is weak. Rule out il
     query: 'hair fall reasons in female',
     category: 'Health Conditions',
     related: ['hair-fall-homeopathy-treatment-allahabad', 'pcos-thyroid-homeopathy-treatment'],
-    excerpt: 'Changing shampoo rarely fixes hair fall. Here are the real reasons in men and women, the tests that find them, and when to see a doctor.',
-    body: `## Hair fall is a signal
-Losing up to about 100 hairs a day is normal. More shedding, thinning or patches is a sign to look for a cause, not just change oil or shampoo.
+    excerpt: 'Changing your shampoo rarely fixes hair fall. Here are the real reasons in men and women, the tests that find them, and when to see a doctor.',
+    body: `## Hair fall is a sign
+Losing up to about 100 hairs a day is normal. If you lose more, or your hair is thinning or has patches, look for the cause. Do not just change your oil or shampoo.
 
 ## Reasons in men
-- Male pattern baldness: receding hairline and thinning crown, often inherited
-- Stress, illness or fever a few months earlier (telogen effluvium)
-- Low iron, vitamin D or B12, crash diets, low protein
-- Dandruff or fungal infection of the scalp
+- Male baldness: the hairline moves back and the top gets thin. It often runs in families.
+- Stress, illness or fever a few months before.
+- Low iron, vitamin D or B12, crash diets, or not enough protein.
+- Dandruff or fungus on the scalp.
 
 ## Reasons in women
-- Thyroid problems (both under- and overactive)
-- Iron deficiency, mainly with heavy periods
-- PCOS, often with irregular periods, acne or facial hair
-- After childbirth (usually recovers in 6 to 12 months)
-- Female pattern thinning at the parting
+- Thyroid problems.
+- Low iron, mainly with heavy periods.
+- PCOS, often with irregular periods, pimples or facial hair.
+- After having a baby. It usually gets better in 6 to 12 months.
+- Thinning along the hair parting.
 
-## The hair growth cycle
-Hair grows for years, rests, then sheds. Stress or illness can push many hairs into the shedding phase at once, so hair fall shows up 2 to 3 months after the trigger.
+## How hair grows
+Hair grows for years, then rests, then falls out. Stress or illness can make lots of hairs fall at once. So hair fall shows up 2 to 3 months after the cause.
 
 ## Tests your doctor may suggest
-Blood count, ferritin, thyroid tests, vitamin D and B12, and hormone tests if PCOS is suspected.
+Blood count, iron, thyroid, vitamin D and B12, and hormone tests if PCOS is likely.
 
 ## What helps
-Treating the cause, a protein-rich diet, gentle hair care, and for pattern hair loss, treatments prescribed by a doctor.
+Treating the cause, eating enough protein, gentle hair care, and for pattern hair loss, treatment from a doctor.
 
 ## See a doctor soon if
-Sudden patchy loss, scalp pain or scarring, or hair fall with tiredness, weight change or irregular periods.
+Hair falls out suddenly in patches. Or your scalp hurts or scars. Or you also feel tired, your weight changes, or your periods are irregular.
 
 ## Homeopathy
-There is no good evidence that homeopathic medicines regrow hair. Find and treat the cause first.`,
+There is no good proof that homeopathic medicines grow hair back. Find and treat the cause first.`,
   },
   {
     slug: 'thyroid-symptoms-in-female',
@@ -374,36 +374,36 @@ There is no good evidence that homeopathic medicines regrow hair. Find and treat
     query: 'thyroid symptoms in female',
     category: 'Health Conditions',
     related: ['pcos-thyroid-homeopathy-treatment'],
-    excerpt: 'Tiredness, weight change and hair fall can all be thyroid signs. Here is how underactive and overactive thyroid differ and which test to ask for.',
+    excerpt: 'Tiredness, weight change and hair fall can all be thyroid signs. Here is how a slow and a fast thyroid are different, and which test to ask for.',
     body: `## What the thyroid does
-This small gland in the neck makes hormones that control energy use, heart rate, weight and temperature. Thyroid problems are much more common in women.
+The thyroid is a small gland in the neck. It controls your energy, heart rate, weight and body heat. Thyroid problems are much more common in women.
 
-## Underactive thyroid (hypothyroidism)
-- Tiredness, feeling cold, weight gain
-- Dry skin, hair fall, constipation
-- Heavy or irregular periods, trouble conceiving
-- Low mood, slow thinking, puffy face
+## Slow thyroid (hypothyroidism)
+- Tiredness, feeling cold, weight gain.
+- Dry skin, hair fall, hard stools.
+- Heavy or irregular periods, trouble getting pregnant.
+- Low mood, slow thinking, puffy face.
 
-## Overactive thyroid (hyperthyroidism)
-- Weight loss despite good hunger
-- Fast heartbeat, anxiety, tremor, sweating
-- Loose motions, light periods
-- Bulging eyes in Graves' disease
+## Fast thyroid (hyperthyroidism)
+- Weight loss even though you eat well.
+- Fast heartbeat, worry, shaky hands, sweating.
+- Loose motions, light periods.
+- Eyes that stick out, in some people.
 
 ## The test
-A simple blood test: TSH, often with free T4. Ask your doctor before starting any treatment.
+A simple blood test called TSH, often with T4. Talk to your doctor before starting any treatment.
 
 ## Pregnancy
-Thyroid levels matter for the baby's development. Women planning pregnancy or newly pregnant should have thyroid checked if advised.
+Thyroid levels matter for the baby's growth. If you are planning a baby or just got pregnant, get your thyroid checked if your doctor says so.
 
 ## Treatment
-Hypothyroidism is treated with daily thyroxine tablets, taken on an empty stomach, with regular TSH checks. Hyperthyroidism has several medical options. Do not stop thyroid tablets on your own.
+A slow thyroid is treated with a thyroid tablet every day, taken on an empty stomach. Your TSH is checked regularly. A fast thyroid has a few treatment choices. Do not stop thyroid tablets on your own.
 
 ## See a doctor soon if
-A lump or swelling in the neck, trouble swallowing, or palpitations with short breath.
+You have a lump or swelling in the neck, trouble swallowing, or a racing heart with short breath.
 
 ## Homeopathy
-Homeopathy does not replace thyroid hormone. Keep taking prescribed thyroid medicine and check TSH as advised.`,
+Homeopathy cannot take the place of thyroid tablets. Keep taking your thyroid medicine and get TSH checked as your doctor says.`,
   },
   {
     slug: 'ear-discharge-causes-and-treatment',
@@ -411,35 +411,35 @@ Homeopathy does not replace thyroid hormone. Keep taking prescribed thyroid medi
     query: 'ear discharge causes',
     category: 'Health Conditions',
     related: ['child-diseases-homeopathy-treatment'],
-    excerpt: 'Ear discharge with reduced hearing often means a middle-ear infection or perforated eardrum. Here is what causes it, what not to do, and when to see an ENT doctor.',
+    excerpt: 'Fluid coming out of the ear with poor hearing often means an ear infection or a hole in the eardrum. Here are the causes, what not to do, and when to see an ENT doctor.',
     body: `## Common causes
-- Middle-ear infection with a hole in the eardrum, often after a cold, common in children
-- Long-standing (chronic) ear infection with repeated discharge
-- Outer-ear infection (swimmer's ear), with pain when the ear is touched
-- Wax softening and coming out, which is harmless
-- Injury from cotton buds or objects
+- An infection behind the eardrum that makes a hole in it. Often after a cold. Common in children.
+- A long-lasting ear infection, with fluid that keeps coming back.
+- Infection in the outer ear, with pain when the ear is touched.
+- Soft wax coming out. This is harmless.
+- Injury from cotton buds or other things.
 
 ## Hearing loss
-Discharge with muffled hearing suggests the eardrum or middle ear is involved. Repeated infections can cause lasting hearing loss, which affects a child's speech and schooling.
+Fluid with muffled hearing means the eardrum or the inner part of the ear is affected. Infections that keep coming back can harm hearing for good. In a child, this can affect speech and school.
 
 ## What not to do
-- Do not put oil, garlic, onion juice or home drops in a discharging ear
-- Do not use cotton buds inside the ear
-- Keep water out of the ear until a doctor has checked it
+- Do not put oil, garlic, onion juice or home drops in a leaking ear.
+- Do not use cotton buds inside the ear.
+- Keep water out of the ear until a doctor checks it.
 
 ## See an ENT doctor if
-- Discharge lasts more than a few days or keeps coming back
-- Any hearing loss, mainly in a child
-- Ear pain with fever
+- Fluid lasts more than a few days or keeps coming back.
+- There is any hearing loss, mainly in a child.
+- There is ear pain with fever.
 
 ## Go right away if
-Swelling or redness behind the ear, the ear sticking out, very bad headache, facial weakness, dizziness or confusion.
+There is swelling or redness behind the ear, the ear sticks out, or there is a very bad headache, a weak face, dizziness or confusion.
 
 ## Treatment
-Depends on the cause: ear cleaning by a doctor, prescribed drops or antibiotics, and sometimes surgery to repair the eardrum.
+It depends on the cause. A doctor may clean the ear and give drops or antibiotics. Sometimes an operation is needed to fix the eardrum.
 
 ## Homeopathy
-Homeopathy should not delay an ENT examination for ear discharge or hearing loss.`,
+Homeopathy should not delay an ENT check for ear fluid or hearing loss.`,
   },
   {
     slug: 'can-kidney-stone-pass-on-its-own',
@@ -447,38 +447,38 @@ Homeopathy should not delay an ENT examination for ear discharge or hearing loss
     query: 'can kidney stone pass on its own',
     category: 'Health Conditions',
     related: ['kidney-stone-homeopathy-treatment', 'urinary-problems-homeopathy-treatment'],
-    excerpt: 'Small stones often pass by themselves in days to weeks. Here is how size affects passing, the symptoms, and the warning signs that need urgent care.',
+    excerpt: 'Small stones often pass on their own in days to weeks. Here is how size matters, the signs, and the danger signs that need help fast.',
     legal: DMR,
     body: `## Size matters most
-- Stones smaller than about 4 to 5 mm usually pass on their own, often within a few weeks
-- Stones of 6 to 10 mm are less likely to pass and may need treatment
-- Larger stones usually need a procedure
-A stone does not normally pass "in one day", though small stones can move quickly.
+- Stones smaller than 4 to 5 mm usually pass on their own, often within a few weeks.
+- Stones of 6 to 10 mm are less likely to pass. They may need treatment.
+- Bigger stones usually need a procedure.
+A stone does not usually pass "in one day". But small stones can move fast.
 
 ## How stones form
-Minerals in urine crystallise when urine is concentrated. Low water intake, hot weather, high salt, a lot of animal protein, and family history raise the risk.
+When urine is too strong, minerals in it turn into tiny stones. Not drinking enough water, hot weather, too much salt, a lot of meat, and stones in the family all raise the risk.
 
-## Symptoms
-- Very bad pain in the side or back that comes in waves and spreads to the groin
-- Blood in urine, burning, often urge to pass urine
-- Nausea or vomiting
+## Signs
+- Very bad pain in the side or back that comes and goes. It can spread to the groin.
+- Blood in the urine, burning, or a strong need to pass urine often.
+- Feeling sick or vomiting.
 
 ## Tests
-Urine test, ultrasound or CT scan to see size and position, and kidney function blood tests.
+A urine test, an ultrasound or CT scan to see the size and place of the stone, and kidney blood tests.
 
 ## Helping a small stone pass
-Your doctor may advise pain relief, plenty of fluids and sometimes a medicine that relaxes the ureter. Strain urine to catch the stone for testing.
+Your doctor may give pain relief, ask you to drink lots of water, and sometimes give a medicine that relaxes the urine tube. Pass urine through a strainer to catch the stone for testing.
 
 ## Go to hospital right away if
-- Fever or chills with stone pain (infection behind a stone is an emergency)
-- Pain not controlled by medicine, or long-lasting vomiting
-- Little or no urine, or only one working kidney
+- You have fever or chills with stone pain. An infection behind a stone is an emergency.
+- Medicine does not control the pain, or you keep vomiting.
+- You pass little or no urine, or you have only one working kidney.
 
-## Preventing stones
-Drink enough to pass pale urine (often 2.5 to 3 litres a day), cut salt, and follow diet advice based on stone type.
+## Stopping stones from coming back
+Drink enough water so your urine stays pale, often 2.5 to 3 litres a day. Eat less salt. Follow food advice for your type of stone.
 
 ## Homeopathy
-There is no reliable evidence that homeopathic medicines dissolve or flush out stones. Do not delay scans or treatment.`,
+There is no strong proof that homeopathic medicines melt or flush out stones. Do not delay scans or treatment.`,
   },
   {
     slug: 'internal-and-external-piles-difference',
@@ -486,34 +486,34 @@ There is no reliable evidence that homeopathic medicines dissolve or flush out s
     query: 'internal and external piles difference',
     category: 'Health Conditions',
     related: ['piles-treatment-homeopathy-allahabad', 'fissure-fistula-homeopathy-treatment'],
-    excerpt: 'Internal piles usually bleed without pain; external piles cause painful lumps. Here is how they differ, what helps, and why bleeding needs a check-up.',
-    body: `## Internal piles
+    excerpt: 'Inside piles usually bleed without pain. Outside piles cause painful lumps. Here is how they are different, what helps, and why bleeding needs a check-up.',
+    body: `## Internal (inside) piles
 Swollen veins inside the back passage.
-- Painless bright red blood on the toilet paper or in the pan
-- Sometimes a lump that comes out during stools and goes back (prolapse)
-- Graded 1 to 4 by how far they prolapse
+- Bright red blood on the toilet paper or in the toilet, with no pain.
+- Sometimes a lump comes out when you pass stool, and goes back in.
+- Doctors grade them 1 to 4, by how far they come out.
 
-## External piles
-Swollen veins under the skin around the anus.
-- A soft lump, itching, pain when sitting
-- Sudden very bad pain and a hard bluish lump if a clot forms (thrombosed pile)
+## External (outside) piles
+Swollen veins under the skin around the back passage.
+- A soft lump, itching, and pain when sitting.
+- Sudden, very bad pain and a hard, bluish lump if a blood clot forms.
 
 ## Common causes
-Constipation and straining, sitting long on the toilet, low fibre diet, pregnancy, heavy lifting and long sitting.
+Hard stools and pushing hard, sitting on the toilet for long, not enough fibre, pregnancy, lifting heavy things and sitting for long hours.
 
 ## What helps
-- 25 to 30 g fibre a day: fruit, vegetables, whole grains, isabgol (psyllium)
-- 2 to 3 litres of water a day unless restricted
-- Do not strain or sit on the toilet with your phone
-- Warm sitz baths for 10 to 15 minutes, two or three times a day
+- Eat plenty of fibre: fruit, vegetables, whole grains, isabgol.
+- Drink 2 to 3 litres of water a day, unless your doctor says not to.
+- Do not push hard, and do not sit on the toilet with your phone.
+- Sit in warm water for 10 to 15 minutes, 2 or 3 times a day.
 
 ## Bleeding always needs a check-up
-Bleeding from the back passage can also come from a fissure, polyp or bowel cancer. See a doctor, mainly if you are over 40, have changed bowel habits, weight loss, anaemia, or dark blood mixed with stool.
+Bleeding from the back passage can also come from a cut (fissure), a small growth, or bowel cancer. See a doctor, mainly if you are over 40, your toilet habits have changed, you are losing weight, you are low on blood, or there is dark blood mixed with stool.
 
 ## Treatments
-Diet and creams for mild piles. Banding, other clinic procedures or surgery for larger or prolapsing piles.
+Food changes and creams for mild piles. Banding, other clinic procedures or an operation for bigger piles or piles that come out.
 
 ## Homeopathy
-Some patients use homeopathy for piles alongside fibre and sitz baths. Evidence is limited, and bleeding needs proper examination first.`,
+Some patients use homeopathy for piles along with fibre and warm water baths. The proof is small. Bleeding needs a proper check-up first.`,
   },
 ];
