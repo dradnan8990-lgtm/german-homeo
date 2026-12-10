@@ -1,6 +1,6 @@
 import { DMR, type QuestionPost } from './types';
 
-/** Condition questions, timelines and careers. No cure claims anywhere. */
+/** Health problems, timelines and careers. Simple English. No cure claims anywhere. */
 export const conditionPosts: QuestionPost[] = [
   {
     slug: 'does-homeopathy-work-for-hair-regrowth',
@@ -8,26 +8,26 @@ export const conditionPosts: QuestionPost[] = [
     query: 'does homeopathy work for hair regrowth',
     category: 'Health Conditions',
     related: ['hair-fall-homeopathy-treatment-allahabad', 'alopecia-areata-homeopathy-treatment'],
-    excerpt: 'Hair fall has many causes, and finding yours matters more than any medicine. Here is what causes it, which tests help and what the proof says.',
+    excerpt: 'Hair fall has many causes. Finding your cause matters more than any medicine. Here are the causes, the tests that help and what the proof says.',
     body: `## Find the cause first
-- Telogen effluvium: heavy shedding two to three months after illness, fever, childbirth, crash dieting or stress. It usually recovers.
-- Pattern hair loss: slow thinning at the crown or temples, often inherited.
-- Low iron, thyroid problems, vitamin B12 or vitamin D deficiency.
+- Heavy hair fall 2 to 3 months after an illness, fever, having a baby, crash dieting or stress. It usually gets better.
+- Pattern hair loss: slow thinning on top or at the sides. It often runs in families.
+- Low iron, thyroid problems, or low vitamin B12 or vitamin D.
 - PCOS in women.
 - Alopecia areata: round bald patches.
-- Scalp conditions such as dandruff or fungal infection.
+- Scalp problems, like dandruff or fungus.
 
-## Useful tests
-Your doctor may suggest a blood count, ferritin, thyroid tests and vitamin levels, depending on your history.
+## Helpful tests
+Your doctor may check your blood, iron, thyroid and vitamins.
 
-## Treatments with proof
-Correcting deficiencies, treating thyroid problems, and for pattern hair loss, treatments such as minoxidil, prescribed by a doctor.
+## Treatments that work
+Fixing low iron or vitamins. Treating thyroid problems. For pattern hair loss, a doctor may give a lotion like minoxidil.
 
 ## Homeopathy
-There is no good proof that homeopathic medicines regrow hair. Some patients choose homeopathy along with tests and lifestyle changes. Be wary of anyone promising guaranteed regrowth.
+There is no good proof that homeopathic medicines grow hair back. Some people use homeopathy along with tests and healthy habits. Be careful of anyone who promises your hair will grow back.
 
 ## See a doctor soon if
-Hair loss is sudden and patchy, comes with scalp pain or scarring, or with weight change, irregular periods or tiredness.`,
+Hair falls out suddenly in patches. Or your scalp hurts or scars. Or you also have weight change, irregular periods or tiredness.`,
   },
   {
     slug: 'homeopathy-for-alopecia-areata-how-long',
@@ -35,24 +35,24 @@ Hair loss is sudden and patchy, comes with scalp pain or scarring, or with weigh
     query: 'how much time homeopathy takes to cure alopecia',
     category: 'Health Conditions',
     related: ['alopecia-areata-homeopathy-treatment'],
-    excerpt: 'Alopecia areata often regrows on its own, which makes any treatment hard to judge. Here is what to expect and when to see a dermatologist.',
+    excerpt: 'Hair often grows back on its own in alopecia areata. So it is hard to know if a treatment worked. Here is what to expect and when to see a skin doctor.',
     body: `## What alopecia areata is
-An autoimmune condition in which the immune system attacks hair follicles, causing round, smooth bald patches. Follicles are usually not destroyed, so hair can regrow.
+The body's own defence system attacks the hair roots by mistake. This makes round, smooth bald patches. The roots usually stay alive, so hair can grow back.
 
-## Natural course
-Many people with a few small patches regrow hair within a year without treatment. Patches can come back later.
+## What usually happens
+Many people with a few small patches grow hair back within a year, with no treatment. Patches can come back later.
 
 ## Why "how long" is hard to answer
-Because hair often regrows on its own, it is hard to know whether any treatment caused it. No honest doctor can promise a time.
+Hair often grows back on its own. So it is hard to know if a treatment helped. No honest doctor can promise a time.
 
-## Treatments with proof
-A dermatologist may offer steroid injections or creams into the patches, or newer medicines for extensive hair loss.
+## Treatments that work
+A skin doctor may give injections or creams for the patches. There are newer medicines for big hair loss.
 
 ## Homeopathy
-There is no strong proof that homeopathy makes alopecia areata regrow faster. If you choose it, agree a review point (for example three months), and see a dermatologist if patches are spreading.
+There is no strong proof that homeopathy makes hair grow back faster. If you choose it, set a check date, like 3 months. See a skin doctor if patches are spreading.
 
-## See a dermatologist if
-Patches are spreading fast, you lose eyebrows or eyelashes, or there is scarring, redness or scaling.`,
+## See a skin doctor if
+Patches spread fast. You lose eyebrows or eyelashes. Or the skin is red, scaly or scarred.`,
   },
   {
     slug: 'does-homeopathy-work-for-acne',
@@ -60,23 +60,23 @@ Patches are spreading fast, you lose eyebrows or eyelashes, or there is scarring
     query: 'does homeopathy works for acne',
     category: 'Health Conditions',
     related: ['acne-homeopathy-treatment'],
-    excerpt: 'Acne is common and treatable. Here is what causes it, a simple skin routine and the honest view on homeopathy.',
-    body: `## What causes acne
-Oil glands, blocked pores, bacteria and swelling, often driven by hormones. Some medicines, heavy cosmetics and PCOS can also contribute.
+    excerpt: 'Pimples (acne) are common and can be treated. Here is what causes them, a simple skin routine and the honest view on homeopathy.',
+    body: `## What causes pimples
+Oily skin, blocked pores, germs and swelling. Hormones often play a part. Some medicines, heavy make-up and PCOS can also cause them.
 
 ## A simple routine
-- Wash twice a day with a gentle cleanser.
-- Use non-comedogenic (non-pore-blocking) moisturiser and sunscreen.
-- Do not squeeze or pick spots. It causes scars and dark marks.
+- Wash your face twice a day with a mild face wash.
+- Use a light cream and sunscreen that do not block pores.
+- Do not squeeze or pick pimples. This leaves scars and dark marks.
 
-## Treatments with proof
-Benzoyl peroxide, topical retinoids and, for moderate to very bad acne, prescription treatments from a doctor.
+## Treatments that work
+Creams from a chemist or doctor, like benzoyl peroxide. For bad pimples, a doctor can give stronger medicine.
 
 ## Homeopathy
-Proof that homeopathy treats acne is weak. If you try it, use a clear review date. Moderate or very bad acne should be treated early to prevent scarring.
+The proof that homeopathy helps pimples is weak. If you try it, set a check date. Bad pimples should be treated early so they do not leave scars.
 
 ## See a doctor if
-You have painful lumps or cysts, scarring, acne with irregular periods or excess facial hair, or acne that affects your mood.`,
+You have painful lumps, scars, pimples with irregular periods or extra facial hair, or pimples that make you feel low.`,
   },
   {
     slug: 'can-homeopathy-cure-sinus',
@@ -84,22 +84,22 @@ You have painful lumps or cysts, scarring, acne with irregular periods or excess
     query: 'can homeopathy cure sinus',
     category: 'Health Conditions',
     related: ['sinus-homeopathy-treatment', 'asthma-allergy-homeopathy-treatment'],
-    excerpt: 'Most sinus infections are viral and settle on their own. Here is how to tell acute from chronic sinusitis, what helps and the warning signs.',
-    body: `## Acute vs chronic sinusitis
-- Acute: after a cold, with blocked nose, facial pressure and thick mucus. Usually better in two to three weeks.
-- Chronic: symptoms for 12 weeks or more. Often linked with allergy, nasal polyps or a deviated septum.
+    excerpt: 'Most sinus problems are caused by a virus and get better on their own. Here is how to tell short and long sinus problems apart, what helps and the danger signs.',
+    body: `## Short and long sinus problems
+- Short (acute): comes after a cold. You have a blocked nose, pressure in the face and thick mucus. It usually gets better in 2 to 3 weeks.
+- Long (chronic): lasts 12 weeks or more. It is often linked to allergy, small growths in the nose (polyps) or a bent nose wall.
 
 ## What helps
-- Saline nasal rinses.
-- Steam inhalation, done carefully to avoid burns.
-- Rest and fluids.
-- For chronic symptoms, a doctor may prescribe a nasal spray and look for allergy or polyps.
+- Washing the nose with salt water.
+- Breathing in steam. Be careful not to burn yourself.
+- Rest and lots of fluids.
+- For long-lasting problems, a doctor may give a nose spray and check for allergy or polyps.
 
 ## Homeopathy
-There is no strong proof that homeopathy cures sinusitis. Some people use it for comfort. It should not delay an ENT check for long-standing symptoms.
+There is no strong proof that homeopathy cures sinus problems. Some people use it to feel more comfortable. It should not stop you from seeing an ENT doctor for a long-lasting problem.
 
-## Go to a doctor right away if
-Swelling or redness around the eye, double vision, severe headache, stiff neck, confusion or high fever.`,
+## See a doctor right away if
+You have swelling or redness around the eye, double vision, a very bad headache, a stiff neck, confusion or a high fever.`,
   },
   {
     slug: 'homeopathy-for-allergic-rhinitis',
@@ -107,50 +107,50 @@ Swelling or redness around the eye, double vision, severe headache, stiff neck, 
     query: 'can homeopathy cure allergic rhinitis permanently',
     category: 'Health Conditions',
     related: ['asthma-allergy-homeopathy-treatment', 'sinus-homeopathy-treatment'],
-    excerpt: 'Allergic rhinitis (dust or pollen allergy) can be controlled well, but no treatment can honestly promise a permanent cure. Here is what works.',
+    excerpt: 'Nose allergy (from dust or pollen) can be kept under control. But no treatment can honestly promise to cure it forever. Here is what works.',
     body: `## What it is
-An allergic reaction in the nose to dust mites, pollen, mould or pet dander. Symptoms are sneezing, itchy runny nose and itchy eyes.
+The nose reacts to dust, pollen, mould or pet hair. You sneeze, and your nose runs and itches. Your eyes may itch too.
 
-## "Permanent cure" claims
-Be cautious of any promise of a permanent cure. Allergy often improves or changes over years, which can make any treatment look like it worked.
+## "Cured forever" promises
+Be careful of anyone who promises to cure it forever. Allergy often changes over the years on its own. This can make any treatment look like it worked.
 
 ## What works
-- Reducing exposure: wash bedding weekly in hot water, reduce dust, keep windows closed on high-pollen days.
-- Saline rinses.
-- Steroid nasal sprays and antihistamines from a doctor.
-- Allergen immunotherapy for selected people, through an allergy expert doctor.
+- Less dust: wash bed sheets every week in hot water. Keep windows shut on high-pollen days.
+- Washing the nose with salt water.
+- Nose sprays and allergy tablets from a doctor.
+- Allergy shots for some people, from an allergy expert.
 
 ## Homeopathy
-Proof is limited and mixed. If you try it, keep other treatments your doctor suggests.
+The proof is small and mixed. If you try it, keep using the other treatments your doctor gives you.
 
 ## See a doctor if
-You also have wheeze or breathlessness (possible asthma), one-sided blockage or nosebleeds, or symptoms affecting sleep and work.`,
+You also wheeze or feel short of breath (this may be asthma). Or only one side of your nose is blocked, or you get nosebleeds. Or it affects your sleep and work.`,
   },
   {
     slug: 'homeopathy-for-cold-and-cough',
-    title: 'Homeopathy for Cold and Cough in Adults: What Actually Helps',
+    title: 'Homeopathy for Cold and Cough in Adults: What Really Helps',
     query: 'homeopathy medicine for cold and cough',
     category: 'Health Conditions',
     related: [],
-    excerpt: 'Colds are viral and get better on their own. Here is what eases symptoms, the honest view on homeopathy and when a cough needs a doctor.',
+    excerpt: 'Colds are caused by a virus and get better on their own. Here is what helps you feel better, the honest view on homeopathy and when a cough needs a doctor.',
     body: `## Colds get better on their own
-Most colds last 7 to 10 days. A cough can linger for up to three weeks. Antibiotics do not help colds.
+Most colds last 7 to 10 days. A cough can stay for up to 3 weeks. Antibiotics do not help a cold.
 
-## What eases symptoms
-- Rest and plenty of warm fluids.
-- Honey with warm water or tea for cough.
-- Steam inhalation and saline nose drops.
-- Paracetamol for fever or aches, if right for you.
+## What helps
+- Rest and lots of warm drinks.
+- Honey in warm water or tea for cough.
+- Steam and salt-water nose drops.
+- Paracetamol for fever or aches, if it is safe for you.
 
 ## Homeopathy
-There is no strong proof that homeopathic medicines shorten colds. Because colds improve on its own, products can seem to work.
+There is no strong proof that homeopathic medicines make colds shorter. Colds get better on their own, so any medicine can seem to work.
 
 ## See a doctor if
-- Cough lasts more than three weeks, or you cough blood.
-- You have short breath, chest pain or wheeze.
-- Fever is high or lasts more than three days.
-- You have weight loss or night sweats (tuberculosis should be ruled out).
-- You have heart, lung or kidney disease, diabetes, or are pregnant or older.`,
+- Your cough lasts more than 3 weeks, or you cough up blood.
+- You are short of breath, or have chest pain or wheezing.
+- Your fever is high or lasts more than 3 days.
+- You lose weight or sweat at night (you may need a TB test).
+- You have heart, lung or kidney disease or diabetes, are pregnant, or are older.`,
   },
   {
     slug: 'homeopathy-for-dry-cough',
@@ -158,24 +158,24 @@ There is no strong proof that homeopathic medicines shorten colds. Because colds
     query: 'homeopathic medicine for dry cough',
     category: 'Health Conditions',
     related: ['asthma-allergy-homeopathy-treatment'],
-    excerpt: 'A dry cough can follow a cold, or come from asthma, reflux, allergy or medicines. Here is how to find the cause and when to get tested.',
+    excerpt: 'A dry cough can come after a cold. It can also come from asthma, acidity, allergy or some medicines. Here is how to find the cause and when to get tested.',
     body: `## Common causes
-- After a viral infection (can last a few weeks).
-- Asthma, mainly cough at night or with exercise.
-- Acid reflux.
-- Postnasal drip from allergy or sinus problems.
-- Blood pressure medicines called ACE inhibitors.
-- Smoking and pollution.
-- Tuberculosis, which is common in India.
+- After a cold or flu. It can last a few weeks.
+- Asthma, mostly coughing at night or when you exercise.
+- Acid coming up from the stomach.
+- Mucus dripping down the throat, from allergy or sinus.
+- Some blood pressure medicines.
+- Smoking and dirty air.
+- TB, which is common in India.
 
 ## What helps
-Honey, warm fluids, avoiding smoke and treating the cause.
+Honey, warm drinks, staying away from smoke, and treating the cause.
 
 ## Homeopathy
-Proof is limited. Use it only once serious causes have been seen as, and set a short review date.
+The proof is small. Use it only after a doctor has checked for serious causes. Set a short check date.
 
 ## See a doctor if
-The cough lasts more than three weeks, or comes with fever, weight loss, night sweats, coughing blood, breathlessness or wheeze. A chest X-ray and sputum test may be needed.`,
+The cough lasts more than 3 weeks. Or you also have fever, weight loss, night sweats, blood when you cough, short breath or wheezing. You may need a chest X-ray and a test of your mucus.`,
   },
   {
     slug: 'homeopathy-for-acidity-and-acid-reflux',
@@ -183,27 +183,27 @@ The cough lasts more than three weeks, or comes with fever, weight loss, night s
     query: 'homeopathic medicine for acidity',
     category: 'Health Conditions',
     related: ['digestive-issues-homeopathy-treatment'],
-    excerpt: 'Acidity is very common and usually linked with diet and lifestyle. Here is what helps, the honest view on homeopathy and the signs that need tests.',
+    excerpt: 'Acidity is very common. It is usually linked to food and daily habits. Here is what helps, the honest view on homeopathy and the signs that need tests.',
     legal: DMR,
-    body: `## Common triggers
-Large or late meals, oily and spicy food, tea and coffee, alcohol, smoking, stress, being overweight and painkillers such as ibuprofen.
+    body: `## Common causes
+Big or late meals, oily and spicy food, tea and coffee, alcohol, smoking, stress, extra weight and painkillers like ibuprofen.
 
 ## What helps
-- Smaller meals, and dinner at least two to three hours before bed.
-- Raise the head end of the bed.
-- Cut down on your personal trigger foods.
-- Stop smoking and limit alcohol.
-- A doctor can prescribe medicines that reduce acid.
+- Eat smaller meals. Eat dinner 2 to 3 hours before bed.
+- Raise the head end of your bed.
+- Eat less of the foods that cause your acidity.
+- Stop smoking and drink less alcohol.
+- A doctor can give medicines that lower acid.
 
 ## Homeopathy
-Proof is limited. If you choose it, keep lifestyle changes and have a review date.
+The proof is small. If you choose it, keep up the healthy habits and set a check date.
 
-## See a doctor promptly if
-- Trouble or pain when swallowing.
-- Vomiting blood or black, tarry stools.
-- Unexplained weight loss.
-- New symptoms after age 50, or symptoms despite treatment.
-- Chest pain: this could be the heart. Call 112 if severe.`,
+## See a doctor soon if
+- It hurts or is hard to swallow.
+- You vomit blood or pass black, sticky stools.
+- You lose weight without trying.
+- The problem is new and you are over 50, or it does not get better with treatment.
+- You have chest pain. This could be your heart. Call 112 if it is bad.`,
   },
   {
     slug: 'homeopathy-for-constipation-adults',
@@ -211,25 +211,25 @@ Proof is limited. If you choose it, keep lifestyle changes and have a review dat
     query: 'homeopathy medicine for constipation',
     category: 'Health Conditions',
     related: ['digestive-issues-homeopathy-treatment', 'piles-treatment-homeopathy-allahabad'],
-    excerpt: 'Constipation usually improves with fibre, fluids and routine. Here is a practical plan, the honest view on homeopathy and the warning signs.',
+    excerpt: 'Hard stools (constipation) usually get better with fibre, water and a daily routine. Here is a simple plan, the honest view on homeopathy and the warning signs.',
     legal: DMR,
     body: `## Common causes
-Low fibre, not enough water, less activity, ignoring the urge, some medicines (iron, painkillers, some antacids), thyroid problems and pregnancy.
+Not enough fibre or water. Not moving enough. Holding it in. Some medicines (like iron tablets and painkillers). Thyroid problems and pregnancy.
 
-## A practical plan
-- Fibre: fruit, vegetables, dal, whole grains, isabgol (psyllium) as advised.
-- Water through the day.
-- Daily walking.
-- A regular toilet time, with feet on a small stool.
+## A simple plan
+- Eat fibre: fruit, vegetables, dal, whole grains, and isabgol if your doctor says so.
+- Drink water through the day.
+- Walk every day.
+- Go to the toilet at the same time each day. Rest your feet on a small stool.
 
 ## Homeopathy
-Proof is limited. Do not use any product for months without finding the cause.
+The proof is small. Do not take any product for months without finding the cause.
 
 ## See a doctor if
-- Blood in stool, black stools or anaemia.
-- Unexplained weight loss.
-- A new change in bowel habit lasting more than three weeks, mainly over age 50.
-- Severe tummy pain, vomiting, or not passing gas.`,
+- You see blood in your stool, have black stools, or are low on blood (anaemia).
+- You lose weight without trying.
+- Your toilet habits change for more than 3 weeks, mainly if you are over 50.
+- You have bad stomach pain, vomiting, or cannot pass gas.`,
   },
   {
     slug: 'homeopathy-for-headache-and-migraine',
@@ -240,20 +240,20 @@ Proof is limited. Do not use any product for months without finding the cause.
     excerpt: 'Most headaches are tension headaches or migraine. Here is how to tell them apart, what helps, the view on homeopathy and the danger signs.',
     legal: DMR,
     body: `## Common types
-- Tension headache: a band-like pressure, often with stress or poor posture.
-- Migraine: throbbing, often one-sided, with nausea and sensitivity to light or sound. Some people get an aura.
-- Medicine-overuse headache: from taking painkillers on many days a month.
+- Tension headache: feels like a tight band around the head. Often from stress or bad posture.
+- Migraine: a throbbing pain, often on one side. You may feel sick, and light or noise may bother you. Some people see flashing lights first.
+- Painkiller headache: from taking painkillers on many days each month.
 
 ## What helps
-- A headache diary to find triggers such as missed meals, poor sleep, loss of water from the body or screens.
-- Regular sleep, meals and water.
-- Doctors can prescribe treatments for migraine attacks and prevention.
+- Keep a headache diary. It helps you find causes like skipped meals, poor sleep, not drinking water or too much screen time.
+- Sleep, eat and drink water at regular times.
+- A doctor can give medicine to stop a migraine, or to prevent them.
 
 ## Homeopathy
-Proof for homeopathy in migraine is weak. If you try it, keep your headache diary so you can judge any change honestly.
+The proof for homeopathy in migraine is weak. If you try it, keep your diary. Then you can see honestly if anything changes.
 
-## Go to hospital right away for
-A sudden, severe "worst ever" headache, headache with fever and stiff neck, weakness, confusion, trouble speaking, or headache after a head injury.`,
+## Go to hospital right away if
+You get a sudden, very bad headache, the worst ever. Or a headache with fever and a stiff neck, weakness, confusion or trouble speaking. Or a headache after hitting your head.`,
   },
   {
     slug: 'homeopathy-for-anxiety-how-long',
@@ -261,25 +261,25 @@ A sudden, severe "worst ever" headache, headache with fever and stiff neck, weak
     query: 'how long homeopathy takes to cure anxiety',
     category: 'Health Conditions',
     related: ['depression-anxiety-homeopathy-treatment'],
-    excerpt: 'Anxiety is very treatable. Here is what proven treatments look like, the honest view on homeopathy and where to get help in a crisis.',
+    excerpt: 'Anxiety (too much worry or fear) can be treated. Here is what works, the honest view on homeopathy and where to get help fast.',
     legal: DMR,
-    body: `## Anxiety is treatable
-Common forms include generalised anxiety, panic attacks and social anxiety. Talking therapies and, when needed, medicines prescribed by a doctor work for many people.
+    body: `## Anxiety can be treated
+Anxiety means worry or fear that is too strong or lasts too long. It can cause panic attacks or fear of people. Talking therapy helps many people. Some people also need medicine from a doctor.
 
 ## What helps
-- Cognitive behavioural therapy (CBT).
-- Regular exercise, sleep and limiting caffeine and alcohol.
-- Breathing and relaxation techniques.
+- Talking therapy, like CBT. A trained person helps you change worried thoughts.
+- Exercise, good sleep, and less tea, coffee and alcohol.
+- Slow breathing and ways to relax.
 - Talking to people you trust.
 
 ## Homeopathy
-There is no strong proof that homeopathy treats anxiety disorders, and no honest timeline can be given. If you choose it, also see a counsellor or doctor, and do not stop any prescribed medicine suddenly.
+There is no strong proof that homeopathy treats anxiety. No one can honestly say how long it will take. If you choose it, also see a counsellor or doctor. Do not suddenly stop any medicine a doctor gave you.
 
 ## Get help now if
-You have thoughts of harming yourself, or feel unable to cope. Call 112, or the free Tele-MANAS mental health helpline on 14416 (also 1-800-891-4416).
+You think about hurting yourself, or you feel you cannot cope. Call 112. Or call the free Tele-MANAS mental health helpline on 14416.
 
-## Physical causes
-Thyroid problems, heart rhythm problems and some medicines can mimic anxiety. A doctor can check.`,
+## Body causes
+Thyroid problems, heart rhythm problems and some medicines can feel like anxiety. A doctor can check.`,
   },
   {
     slug: 'can-homeopathy-cure-arthritis',
@@ -287,27 +287,27 @@ Thyroid problems, heart rhythm problems and some medicines can mimic anxiety. A 
     query: 'can homeopathy cure arthritis',
     category: 'Health Conditions',
     related: ['joint-pain-arthritis-homeopathy-treatment'],
-    excerpt: 'Arthritis has many types, and some cause permanent joint damage if not treated early. Here is what you need to know before choosing any treatment.',
+    excerpt: 'There are many types of arthritis (joint pain). Some can damage joints for good if not treated early. Read this before you choose a treatment.',
     legal: DMR,
-    body: `## Types matter
-- Osteoarthritis: wear-related, common with age, knees and hips.
-- Rheumatoid arthritis: autoimmune, small joints of hands and feet, morning stiffness, can damage joints within months.
-- Gout: sudden, very painful swelling, often the big toe.
-- Others: psoriatic arthritis, ankylosing spondylitis, infections.
+    body: `## The type matters
+- Wear-and-tear arthritis (osteoarthritis): common with age, mostly in knees and hips.
+- Rheumatoid arthritis: the body attacks its own joints. It hits small joints in hands and feet. Joints are stiff in the morning. It can damage joints in a few months.
+- Gout: sudden, very painful swelling, often in the big toe.
+- Other types: linked to skin problems, the back or infections.
 
-## Why early diagnosis matters
-Rheumatoid and other inflammatory arthritis need early treatment with disease-modifying medicines from a rheumatologist to prevent permanent damage.
+## Why finding it early matters
+Rheumatoid arthritis and similar types need early treatment. A joint expert (rheumatologist) gives medicines that stop joint damage.
 
-## What helps osteoarthritis
-Exercise and physiotherapy, weight management, supportive footwear and pain relief advised by a doctor.
+## What helps wear-and-tear arthritis
+Exercise and physiotherapy, keeping a healthy weight, good shoes, and pain relief your doctor suggests.
 
 ## Homeopathy
-There is no strong proof that homeopathy cures any type of arthritis. It must never replace treatment for inflammatory arthritis.
+There is no strong proof that homeopathy cures any type of arthritis. It must never replace treatment for rheumatoid arthritis.
 
 ## See a doctor right away if
-A single joint is hot, red and very swollen with fever (possible infection), or you have joint pain with rash, eye swelling or very bad morning stiffness.
+One joint is hot, red and very swollen, and you have a fever. This may be an infection. Also see a doctor for joint pain with a rash, swollen eyes or very bad morning stiffness.
 
-Watch our educational video on arthritis types for more.`,
+Watch our video on types of arthritis to learn more.`,
   },
   {
     slug: 'homeopathy-for-enlarged-prostate',
@@ -315,23 +315,23 @@ Watch our educational video on arthritis types for more.`,
     query: 'can homeopathy cure enlarged prostate',
     category: 'Health Conditions',
     related: ['urinary-problems-homeopathy-treatment'],
-    excerpt: 'Urinary problems in older men are often from an enlarged prostate, but other causes must be ruled out. Here is what to check and what helps.',
-    body: `## Common symptoms
-Weak stream, waiting to start, dribbling, getting up at night to pass urine, and feeling the bladder has not emptied.
+    excerpt: 'Urine problems in older men often come from a large prostate. But other causes must be checked first. Here is what to check and what helps.',
+    body: `## Common signs
+A weak flow of urine. Waiting for it to start. Dribbling. Getting up at night to pass urine. Feeling that your bladder is not empty.
 
 ## Get checked first
-A doctor may examine you and suggest urine tests, a PSA blood test after discussion, and an ultrasound. Prostate cancer and infections can cause similar symptoms.
+A doctor may check you and do urine tests, a PSA blood test and an ultrasound. Prostate cancer and infections can cause the same signs.
 
 ## What helps
-- Cut down drinks in the evening, mainly tea, coffee and alcohol.
-- Doctors can prescribe medicines that relax or shrink the prostate.
-- Surgery helps some men.
+- Drink less in the evening, mainly tea, coffee and alcohol.
+- A doctor can give medicines that relax or shrink the prostate.
+- Some men need an operation.
 
 ## Homeopathy
-There is no strong proof that homeopathy shrinks the prostate. Do not use it to delay tests.
+There is no strong proof that homeopathy shrinks the prostate. Do not use it as a reason to put off tests.
 
 ## Go to hospital right away if
-You cannot pass urine at all, there is blood in the urine, fever with back pain, or severe pain.`,
+You cannot pass urine at all. Or you see blood in your urine, have fever with back pain, or have very bad pain.`,
   },
   {
     slug: 'homeopathy-for-fatty-liver',
@@ -339,25 +339,25 @@ You cannot pass urine at all, there is blood in the urine, fever with back pain,
     query: 'homeopathy treatment for fatty liver',
     category: 'Health Conditions',
     related: ['liver-issues-homeopathy-treatment'],
-    excerpt: 'Fatty liver is very common and often reversible with lifestyle change. Here is what helps, what the proof says and the warning signs.',
+    excerpt: 'Fatty liver is very common. It can often be reversed with healthy habits. Here is what helps, what the proof says and the warning signs.',
     legal: DMR,
     body: `## What fatty liver is
-Fat building up in the liver, often found on an ultrasound. It is linked with being overweight, diabetes, high cholesterol and alcohol.
+Fat builds up in the liver. It is often found on an ultrasound. It is linked to extra weight, diabetes, high cholesterol and alcohol.
 
 ## What helps most
-- Slow weight loss of 7 to 10 percent, if overweight, through diet and exercise.
-- Less sugar, sweet drinks, refined flour and fried food.
-- Avoiding alcohol.
-- Controlling diabetes, blood pressure and cholesterol.
+- If you are overweight, lose 7 to 10 out of every 100 kg slowly, with food changes and exercise.
+- Eat less sugar, sweet drinks, maida and fried food.
+- Do not drink alcohol.
+- Keep your sugar, blood pressure and cholesterol in control.
 
 ## Be careful with "liver tonics"
-Some herbal and supplement products can harm the liver. Tell your doctor about everything you take, like mother tinctures.
+Some herbal products and supplements can harm the liver. Tell your doctor everything you take, even mother tinctures.
 
 ## Homeopathy
-There is no strong proof that homeopathy reverses fatty liver. Lifestyle change has the strongest proof.
+There is no strong proof that homeopathy removes liver fat. Healthy habits have the strongest proof.
 
-## See a doctor promptly if
-Yellow eyes or skin, dark urine, swelling of the tummy or legs, vomiting blood, black stools or confusion.`,
+## See a doctor soon if
+Your eyes or skin turn yellow. Or your urine is dark, your stomach or legs swell, you vomit blood, you have black stools or you feel confused.`,
   },
   {
     slug: 'homeopathy-for-fissure-how-long',
@@ -365,25 +365,25 @@ Yellow eyes or skin, dark urine, swelling of the tummy or legs, vomiting blood, 
     query: 'how much time homeopathy takes to cure fissure',
     category: 'Health Conditions',
     related: ['fissure-fistula-homeopathy-treatment', 'piles-treatment-homeopathy-allahabad'],
-    excerpt: 'Most acute fissures heal within a few weeks with soft stools and care. Here is what helps, the honest view on homeopathy and when to see a surgeon.',
+    excerpt: 'Most new fissures heal in a few weeks with soft stools and care. Here is what helps, the honest view on homeopathy and when to see a surgeon.',
     legal: DMR,
     body: `## What a fissure is
-A small tear in the skin of the anus, causing sharp pain while passing stool and sometimes bright red blood.
+A small cut in the skin at the back passage. It causes sharp pain when you pass stool. Sometimes you see bright red blood.
 
-## Healing time
-Most acute fissures heal within about six weeks with good care. Fissures lasting longer are called chronic.
+## How long it takes to heal
+Most new fissures heal in about 6 weeks with good care. If it lasts longer, it is called a long-lasting (chronic) fissure.
 
 ## What helps
-- Soft stools: fibre, water, isabgol as advised.
-- Warm sitz baths for 10 to 15 minutes, two or three times a day.
-- Do not strain or sit on the toilet for long.
-- A doctor may prescribe ointments that relax the muscle and help healing.
+- Keep stools soft: eat fibre, drink water, and take isabgol if your doctor says so.
+- Sit in warm water for 10 to 15 minutes, 2 or 3 times a day.
+- Do not push hard or sit on the toilet for long.
+- A doctor may give a cream that relaxes the muscle and helps healing.
 
 ## Homeopathy
 There is no strong proof that homeopathy heals fissures faster. Healing usually comes from soft stools and time.
 
 ## See a doctor or surgeon if
-Pain or bleeding lasts more than six weeks, there is a lump, discharge or fever, or you are over 50 with a change in bowel habit.`,
+Pain or bleeding lasts more than 6 weeks. Or you find a lump, pus or fever. Or you are over 50 and your toilet habits have changed.`,
   },
   {
     slug: 'homeopathy-for-tinnitus',
@@ -391,24 +391,24 @@ Pain or bleeding lasts more than six weeks, there is a lump, discharge or fever,
     query: 'homeopathy treatment for tinnitus',
     category: 'Health Conditions',
     related: [],
-    excerpt: 'Tinnitus is a ringing or buzzing in the ears. It has many causes. Here is how it is checked, what helps and when it is urgent.',
+    excerpt: 'Tinnitus is a ringing or buzzing sound in the ears. It has many causes. Here is how it is checked, what helps and when it is urgent.',
     body: `## Common causes
-Age-related hearing loss, loud noise exposure, ear wax, ear infections, some medicines, high blood pressure and stress.
+Hearing loss with age, loud noise, ear wax, ear infections, some medicines, high blood pressure and stress.
 
-## Check-up
-An ENT doctor may examine your ears and arrange a hearing test.
+## Getting checked
+An ENT doctor may look in your ears and do a hearing test.
 
 ## What helps
-- Removing wax, if that is the cause (by an expert, not cotton buds).
-- Hearing aids for hearing loss.
-- Sound therapy and tinnitus counselling, which teach the brain to notice it less.
-- Protecting your ears from loud noise.
+- Removing ear wax, if that is the cause. Let an expert do it. Do not use cotton buds.
+- Hearing aids, if you have hearing loss.
+- Sound therapy and counselling. These teach the brain to notice the sound less.
+- Keeping your ears safe from loud noise.
 
 ## Homeopathy
 There is no good proof that homeopathy helps tinnitus.
 
 ## See a doctor right away if
-Tinnitus is in one ear only, comes with sudden hearing loss, dizziness or facial weakness, or pulses in time with your heartbeat. Sudden hearing loss needs treatment within days.`,
+The sound is in one ear only. Or it comes with sudden hearing loss, dizziness or a weak face. Or it beats in time with your heart. Sudden hearing loss needs treatment within days.`,
   },
   {
     slug: 'homeopathy-for-psoriasis',
@@ -416,24 +416,24 @@ Tinnitus is in one ear only, comes with sudden hearing loss, dizziness or facial
     query: 'homeopathy treatment for psoriasis near me',
     category: 'Health Conditions',
     related: ['skin-disease-eczema-psoriasis-homeopathy-treatment'],
-    excerpt: 'Psoriasis is a long-term immune condition with good treatments. Here is what triggers flares, what helps and the honest view on homeopathy.',
+    excerpt: 'Psoriasis is a long-term skin problem. There are good treatments for it. Here is what makes it flare, what helps and the honest view on homeopathy.',
     body: `## What psoriasis is
-A long-term immune condition causing raised, scaly patches, often on elbows, knees, scalp and lower back. It comes and goes in flares. It is not contagious.
+A long-term problem where the body's defence system makes skin grow too fast. It causes raised, scaly patches. They are often on the elbows, knees, scalp and lower back. It comes and goes. You cannot catch it from someone else.
 
-## Common triggers
-Stress, infections such as sore throat, skin injury, smoking, alcohol and some medicines.
+## What makes it flare
+Stress, infections like a sore throat, skin cuts, smoking, alcohol and some medicines.
 
-## Treatments with proof
-Moisturisers, medicated creams, phototherapy and, for more very bad disease, tablets or injections from a dermatologist.
+## Treatments that work
+Creams to keep skin soft, medicated creams, light therapy and, for bad cases, tablets or injections from a skin doctor.
 
-## Linked conditions
-Psoriasis is linked with joint pain (psoriatic arthritis), heart disease, diabetes and depression. Tell your doctor about joint pain or stiffness.
+## Linked problems
+Psoriasis is linked to joint pain, heart disease, diabetes and low mood. Tell your doctor if your joints hurt or feel stiff.
 
 ## Homeopathy
-There is no strong proof that homeopathy clears psoriasis. Because psoriasis on its own flares and settles, any treatment can appear to work for a time.
+There is no strong proof that homeopathy clears psoriasis. Psoriasis gets better and worse on its own. So any treatment can seem to work for a while.
 
 ## See a doctor quickly if
-Skin becomes red all over, or you develop pus-filled spots with fever. These need urgent care.`,
+Your skin turns red all over. Or you get spots full of pus with a fever. These need urgent care.`,
   },
   {
     slug: 'homeopathy-for-ringworm-how-long',
@@ -441,69 +441,69 @@ Skin becomes red all over, or you develop pus-filled spots with fever. These nee
     query: 'how long homeopathy takes to cure ringworm',
     category: 'Health Conditions',
     related: ['skin-disease-eczema-psoriasis-homeopathy-treatment'],
-    excerpt: 'Ringworm is a fungal infection, very common in India\'s heat and humidity. Here is how to treat it properly and avoid it coming back.',
+    excerpt: 'Ringworm is a skin fungus. It is very common in India\'s heat and sweat. Here is how to treat it the right way so it does not come back.',
     body: `## What ringworm is
-A fungal skin infection causing itchy, ring-shaped red patches, often in the groin, waist, underarms or feet. It is not a worm.
+A fungus on the skin. It makes itchy, red rings, often in the groin, waist, underarms or feet. It is not a worm.
 
 ## Why it keeps coming back
-- Stopping treatment as soon as itching stops.
-- Using steroid creams or mixed creams bought without prescription, which can make it worse.
-- Sharing towels and clothes, tight synthetic clothing and sweat.
+- Stopping the cream as soon as the itching stops.
+- Using steroid creams or mixed creams bought without a doctor. These can make it worse.
+- Sharing towels and clothes, wearing tight clothes, and sweating.
 
-## Treatment with proof
-Antifungal creams for the full course a doctor advises, often two weeks beyond when the skin looks clear. Widespread infection may need tablets.
+## Treatment that works
+Use antifungal cream for as long as your doctor says. This is often 2 weeks after the skin looks clear. If it has spread a lot, you may need tablets.
 
-## Prevention
-Dry skin well, wear loose cotton, wash clothes and towels in hot water, treat everyone affected at home.
+## How to stop it coming back
+Dry your skin well. Wear loose cotton clothes. Wash clothes and towels in hot water. Treat everyone at home who has it.
 
 ## Homeopathy
-There is no reliable evidence that homeopathy clears fungal infections. Antifungal treatment is the standard of care.`,
+There is no strong proof that homeopathy clears fungus. Antifungal medicine is the right treatment.`,
   },
   {
     slug: 'how-long-does-homeopathy-take-to-work',
-    title: 'How Long Does Homeopathy Take to Work? Setting Realistic Expectations',
+    title: 'How Long Does Homeopathy Take to Work? What to Really Expect',
     query: 'how long homeopathy takes to work',
     category: 'Homeopathy Basics',
     related: [],
-    excerpt: 'No one can honestly promise a timeline. Here is how to set a review date, measure progress and know when to change course.',
-    body: `## No fixed timeline
-Claims such as "results in 21 days" or "cure in 3 months" are not based on reliable evidence. Many problems also improve on their own, which makes timelines hard to judge.
+    excerpt: 'No one can honestly promise how long it will take. Here is how to set a check date, track your progress and know when to try something else.',
+    body: `## No fixed time
+Promises like "results in 21 days" or "cure in 3 months" are not based on proof. Many problems also get better on their own. This makes it hard to judge any time frame.
 
-## Set a review date together
-- Short illnesses: if you are not improving within two or three days, or getting worse, see a doctor.
-- Long-standing problems: agree a review point, for example after four to eight weeks, and what change you expect by then.
+## Set a check date together
+- Short illness: if you are not better in 2 or 3 days, or you are getting worse, see a doctor.
+- Old problem: agree on a check date, like 4 to 8 weeks. Agree on what change you hope to see by then.
 
-## Measure progress honestly
-- Keep a symptom diary with a 0 to 10 score.
-- Note sleep, energy and how often symptoms happen.
+## Track your progress honestly
+- Keep a diary. Give your problem a score from 0 to 10 each day.
+- Write down your sleep, energy and how often the problem comes.
 - Take photos for skin and hair problems.
 
-## When to change course
-No clear improvement by the review date, new symptoms, or any warning sign. A good doctor will suggest tests or referral rather than simply continuing.`,
+## When to try something else
+If there is no clear change by the check date, if new problems start, or if you see any warning sign. A good doctor will suggest tests or another doctor, not just more of the same.`,
   },
   {
     slug: 'bhms-full-form-and-course-details',
-    title: 'BHMS Full Form, Course Duration and What Students Study',
+    title: 'BHMS Full Form, Course Length and What Students Study',
     query: 'bhms full form',
     category: 'Courses & Careers',
     related: [],
-    excerpt: 'BHMS stands for Bachelor of Homoeopathic Medicine and Surgery. Here is how long the course is, what is studied and how to check a college.',
+    excerpt: 'BHMS means Bachelor of Homoeopathic Medicine and Surgery. Here is how long the course is, what students learn and how to check a college.',
     body: `## Full form
-BHMS = Bachelor of Homoeopathic Medicine and Surgery. In Hindi it is written बैचलर ऑफ होम्योपैथिक मेडिसिन एंड सर्जरी.
+BHMS = Bachelor of Homoeopathic Medicine and Surgery. In Hindi: बैचलर ऑफ होम्योपैथिक मेडिसिन एंड सर्जरी.
 
-## Duration
-About five and a half years: four and a half years of study plus a one-year compulsory internship.
+## How long it takes
+About five and a half years. That is four and a half years of study, plus one year of training in a hospital.
 
-## What students study
-Anatomy, physiology, biochemistry, pathology, microbiology, forensic medicine, community medicine, surgery, obstetrics and gynaecology, practice of medicine, and homeopathic subjects such as materia medica, repertory and organon.
+## What students learn
+How the body is built and how it works. How illness happens. Germs, medicine, surgery, and care for women and babies. They also learn homeopathy subjects, like how homeopathic medicines are chosen.
 
-## Who regulates it
-The National Commission for Homoeopathy (NCH) sets the curriculum and recognises colleges.
+## Who makes the rules
+The National Commission for Homoeopathy (NCH) decides what is taught. It also approves colleges.
 
 ## Choosing a college
-- Check that the college and its seats are on the NCH list of permitted colleges for the year.
-- Check fees directly with the college and official counselling. Fees vary widely, and figures online are often out of date.
-- Check hospital attachment and patient numbers for clinical training.`,
+- Check that the college is on the NCH list of approved colleges for that year.
+- Ask the college and the official counselling about fees. Fees online are often old.
+- Check that the college has a hospital with enough patients for training.`,
   },
   {
     slug: 'can-you-study-homeopathy-without-neet',
@@ -511,22 +511,22 @@ The National Commission for Homoeopathy (NCH) sets the curriculum and recognises
     query: 'homeopathy without neet',
     category: 'Courses & Careers',
     related: [],
-    excerpt: 'Admission to BHMS in India is through NEET-UG. Here is how admission works and why to avoid "no NEET" offers for BHMS.',
+    excerpt: 'To join BHMS in India, you must pass NEET-UG. Here is how admission works, and why to stay away from "no NEET" offers.',
     body: `## The short answer
-For BHMS admission in India, you need to qualify NEET-UG. Admission is through official counselling for all-India and state quota seats.
+No. To join BHMS in India, you must pass NEET-UG. Seats are given through official counselling.
 
 ## How admission works
-- Qualify NEET-UG.
-- Register for counselling: the all-India Ayush counselling for some seats, and state counselling for state quota seats.
-- Choose recognised colleges and verify documents.
+- Pass NEET-UG.
+- Sign up for counselling. There is all-India Ayush counselling for some seats, and state counselling for state seats.
+- Choose approved colleges and get your papers checked.
 
-## Be careful with "no NEET" offers
-Offers of BHMS admission without NEET, or "direct admission" for a fee, can be fraudulent. A degree from an unrecognised route may not allow registration to practise.
+## Be careful of "no NEET" offers
+Some people offer BHMS seats without NEET, or "direct admission" for money. This can be a trick. A degree from such a route may not let you work as a doctor.
 
-## Other choices without NEET
-Diploma or certificate courses in homeopathy do not make you a registered homeopathic doctor. Check the recognition of any course before paying fees.
+## Other courses without NEET
+Diploma or certificate courses in homeopathy do not make you a registered doctor. Check that a course is approved before you pay.
 
 ## Check the latest rules
-Admission rules change. Always check the current NEET and counselling notices from official sources.`,
+Rules can change. Always read the latest NEET and counselling notices on official websites.`,
   },
 ];
