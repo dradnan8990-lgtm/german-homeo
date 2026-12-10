@@ -7,6 +7,8 @@ import { getDiseaseBySlug } from '@/lib/diseases';
 import { siteConfig } from '@/lib/site-config';
 import { telHref, waHref } from '@/lib/clinic';
 import CTASection from '@/components/CTASection';
+import FAQSection from '@/components/FAQSection';
+import { FAQSchema } from '@/components/StructuredData';
 
 /** No blog post has a recorded medical review yet. Posts with serious-condition or cure framing are noindexed until rewritten and approved. */
 const NOINDEX_UNTIL_REVIEWED = new Set(['piles-ka-permanent-solution', 'pcos-natural-treatment-guide']);
@@ -114,6 +116,13 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
             <div className="prose max-w-none">
               {renderMarkdown(post.content)}
             </div>
+
+            {post.faqs && post.faqs.length > 0 && (
+              <>
+                <FAQSection faqs={post.faqs} title={post.lang === 'hi' ? 'अक्सर पूछे जाने वाले सवाल' : 'Frequently Asked Questions'} />
+                {!post.draft && <FAQSchema faqs={post.faqs} />}
+              </>
+            )}
 
             {/* Related disease links internal linking */}
             {relatedDiseasePages.length > 0 && (

@@ -6,6 +6,9 @@ import { familyPosts } from './family';
 import { conditionPosts } from './conditions';
 import { hindiPosts } from './hindi';
 import { POST_SEO, LOCAL_SECTION } from './seo';
+import { DEEP } from './deep';
+
+export { DEEP } from './deep';
 
 export { POST_SEO } from './seo';
 
@@ -38,5 +41,6 @@ const FOOTER_HI = `
 
 export function questionPostContent(p: QuestionPost): string {
   const local = LOCAL_SECTION[p.category];
-  return `${p.body}\n${local ? `\n${local}\n` : ''}${p.lang === 'hi' ? FOOTER_HI : FOOTER_EN}`;
+  const deep = DEEP[p.slug]?.sections;
+  return `${p.body}\n${deep ? `\n${deep}\n` : ''}${local ? `\n${local}\n` : ''}${p.lang === 'hi' ? FOOTER_HI : FOOTER_EN}`;
 }
