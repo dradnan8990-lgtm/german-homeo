@@ -31,7 +31,7 @@ const legacyPosts: BlogPost[] = [
       'Is homeopathy effective? This simple guide explains what homeopathy is, what patients should ask, and why a qualified doctor should guide every treatment plan.',
     category: 'education',
     tags: ['homeopathy basics', 'evidence based', 'science'],
-    publishedAt: '2024-01-15',
+    publishedAt: '2026-12-10',
     metaTitle: 'Is Homeopathy Effective? Simple Guide | Dr Adnan Ahmad Blog',
     metaDescription:
       'Learn how to think about homeopathy, evidence, safety, and medical guidance before choosing a homeopathy consultation in India.',
@@ -55,10 +55,10 @@ World Health Organization ne homeopathy ko Traditional Medicine Systems mein inc
 
 ## Practical Reality
 
-Hamari practice mein hum rozana dekhte hain ki:
-- Hair fall ke patients jahan 2-3 saal se koi improvement nahi tha, homeopathy se improve hue
-- Piles ke patients jo surgery se bachna chahte the, homeopathy se theek hue
-- Chronic skin conditions jo steroids se bas suppress ho rahi thi, homeopathy se permanently theek hui
+Results are not the same for everyone, and nobody can promise a result.
+- Keep taking the medicines your doctor gave you.
+- Bring your reports and medicine list to the visit.
+- If a problem is serious, sudden or getting worse, go to a hospital.
 
 ## Conclusion
 
@@ -73,7 +73,7 @@ Homeopathy har condition mein perfect nahi hai aur koi bhi responsible doctor ai
       'Learn common reasons for hair fall, simple daily care tips, and when to speak with a doctor about hair fall treatment in homeopathy.',
     category: 'hair',
     tags: ['hair fall', 'natural treatment', 'homeopathy'],
-    publishedAt: '2024-02-01',
+    publishedAt: '2026-12-10',
     metaTitle: 'Hair Fall Natural Treatment Guide | Dr Adnan Ahmad Blog Allahabad',
     metaDescription:
       'Learn natural hair fall care, food tips, warning signs, and when to seek a homeopathy consultation for hair fall in Allahabad.',
@@ -123,7 +123,7 @@ Dr Adnan Ahmad detailed case-taking karte hain jisme aapka diet, stress, hormona
       'Learn about piles symptoms, food and lifestyle changes, and when to ask a qualified doctor about piles treatment without surgery.',
     category: 'digestive',
     tags: ['piles', 'bawaseer', 'surgery alternative'],
-    publishedAt: '2024-02-15',
+    publishedAt: '2026-12-10',
     metaTitle: 'Piles Treatment Without Surgery | Dr Adnan Ahmad Blog',
     metaDescription:
       'A simple guide to piles symptoms, daily care, diet, and a safe discussion about homeopathy consultation before choosing treatment.',
@@ -180,7 +180,7 @@ Homeopathy piles mein kaafi effective hai:
       'Homeopathy aur allopathy dono ke apne fayde aur limitations hain. Smart patient woh hai jo jaanta ho ki kab kya use karna hai. Complete comparison guide.',
     category: 'education',
     tags: ['homeopathy vs allopathy', 'treatment choice', 'comparison'],
-    publishedAt: '2024-03-01',
+    publishedAt: '2026-12-10',
     metaTitle: 'Homeopathy vs Allopathy Difference | Dr Adnan Ahmad Blog',
     metaDescription:
       'Homeopathy aur allopathy mein kya farak hai? Kab homeopathy better hai aur kab allopathy? Honest comparison from Dr Adnan Ahmad.',
@@ -226,7 +226,7 @@ Main kabhi allopathic medicines suddenly band karne ki advice nahi deta. Gradual
       'PCOS (Polycystic Ovary Syndrome) se lakhs of women suffer karti hain. Lifetime hormonal pills ka alternative kya hai? Homeopathy mein PCOS ke encouraging results hain.',
     category: 'womens-health',
     tags: ['PCOS', 'PCOD', 'womens health', 'hormonal balance'],
-    publishedAt: '2024-03-15',
+    publishedAt: '2026-12-10',
     metaTitle: 'PCOS Natural Treatment Homeopathy | Dr Adnan Ahmad Blog',
     metaDescription:
       'PCOS mein homeopathy ki effectiveness. Periods regular karna, cysts reduce karna, fertility improve karna – real cases aur homeopathic approach.',
@@ -285,7 +285,7 @@ Results individual vary karte hain – koi guarantee nahi di jaati.
       'Homeopathy ke baare mein bahut galat fahmiyaan hain – ek ki medicines sirf sweet pills hain, ya treatment bahut slow hai. Sach kya hai? Dr Adnan Ahmad ne detail mein samjhaya.',
     category: 'education',
     tags: ['homeopathy myths', 'facts', 'education'],
-    publishedAt: '2024-04-01',
+    publishedAt: '2026-12-10',
     metaTitle: '5 Myths About Homeopathy – Truth | Dr Adnan Ahmad Blog',
     metaDescription:
       'Homeopathy ke baare mein 5 bade myths aur unka sach. Dr Adnan Ahmad ne detail mein explain kiya hai kya sach hai aur kya galat.',

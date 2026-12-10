@@ -1,5 +1,7 @@
 'use client';
 
+import { hiLang } from '@/lib/utils';
+
 import { useMemo, useState } from 'react';
 import Link from 'next/link';
 import { Search, ArrowRight, X } from 'lucide-react';
@@ -53,7 +55,7 @@ export default function BlogExplorer({ posts, categories }: { posts: BlogCard[];
               onClick={() => setCat(c)}
               className={`shrink-0 rounded-full px-4 py-1.5 text-sm font-medium transition-colors ${cat === c ? 'bg-green-700 text-white' : 'bg-gray-100 text-gray-700 hover:bg-green-50 hover:text-green-800'}`}
             >
-              {c}
+              <span lang={hiLang(c)}>{c}</span>
             </button>
           ))}
         </div>
@@ -75,7 +77,7 @@ export default function BlogExplorer({ posts, categories }: { posts: BlogCard[];
               className="group flex flex-col rounded-2xl border border-gray-200 bg-white p-6 transition-all hover:-translate-y-0.5 hover:border-green-400 hover:shadow-lg"
             >
               <div className="mb-3 flex items-center gap-2">
-                <span className="rounded-full bg-green-50 px-2.5 py-1 text-[11px] font-semibold uppercase tracking-wide text-green-800">{post.category}</span>
+                <span className="rounded-full bg-green-50 px-2.5 py-1 text-[11px] font-semibold uppercase tracking-wide text-green-800" lang={hiLang(post.category)}>{post.category}</span>
                 {post.draft && <span className="rounded-full bg-amber-100 px-2 py-1 text-[10px] font-bold uppercase text-amber-800">Draft</span>}
               </div>
               <h2 className="mb-2 font-bold leading-snug text-gray-900 group-hover:text-green-700">{post.title}</h2>

@@ -1,5 +1,5 @@
 import { siteConfig } from '@/lib/site-config';
-import { clinic, doctor, isPublic, publicValue, verifiedBranches, SITE_URL } from '@/lib/clinic';
+import { clinic, doctor, isPublic, publicValue, verifiedBranches, SITE_URL, DISPLAY_DOCTOR_NAME } from '@/lib/clinic';
 import type { ContentPage } from '@/lib/content/types';
 import { contentUrl } from '@/lib/content';
 
@@ -10,33 +10,46 @@ import { contentUrl } from '@/lib/content';
  *  - markup must match visible page content.
  */
 
-export function MedicalBusinessSchema() {
+export const ORG_ID = `${SITE_URL}/#org`;
+export const DOCTOR_ID = `${SITE_URL}/about#doctor`;
+
+/** The clinic's own channels, as linked on the site (see HeroVideoShowcase, shorts.ts, lib/clinic.ts). */
+const SAME_AS = [
+  'https://www.youtube.com/@Thehomeopath07',
+  ...clinic.instagram.map((f) => f.value),
+  ...clinic.listings.filter(isPublic).map((f) => f.value),
+];
+
+function JsonLd({ data }: { data: Record<string, unknown> }) {
+  return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(data) }} />;
+}
+
+/**
+ * Sitewide Organization + WebSite.
+ * Street address, phone and hours are added only once they are 'verified' in lib/clinic.ts.
+ */
+export function OrganizationSchema() {
   const phone = publicValue(clinic.phone);
   const hours = publicValue(clinic.hours);
   const branches = verifiedBranches();
-  const schema: Record<string, unknown> = {
+  const org: Record<string, unknown> = {
     '@context': 'https://schema.org',
-    '@type': 'MedicalClinic',
-    '@id': `${SITE_URL}/#organization`,
+    '@type': 'MedicalOrganization',
+    '@id': ORG_ID,
     name: siteConfig.clinicName,
+    alternateName: clinic.nameVariants,
     url: SITE_URL,
+    logo: `${SITE_URL}/icon.png`,
     image: `${SITE_URL}/images/og-dr-adnan-ahmad.jpg`,
     medicalSpecialty: 'Homeopathic',
     areaServed: { '@type': 'City', name: 'Prayagraj', alternateName: 'Allahabad' },
-    address: {
-      '@type': 'PostalAddress',
-      addressLocality: clinic.city,
-      addressRegion: clinic.state,
-      addressCountry: clinic.country,
-    },
+    address: { '@type': 'PostalAddress', addressLocality: clinic.city, addressRegion: clinic.state, addressCountry: clinic.country },
+    sameAs: SAME_AS,
   };
-  if (phone) schema.telephone = phone;
-  if (hours) schema.openingHours = hours;
-  if (isPublic(doctor.name)) schema.employee = { '@id': `${SITE_URL}/#person` };
-  const sameAs = [...clinic.instagram, ...clinic.listings].filter(isPublic).map((f) => f.value);
-  if (sameAs.length) schema.sameAs = sameAs;
+  if (phone) org.telephone = phone;
+  if (hours) org.openingHours = hours;
   if (branches.length) {
-    schema.department = branches.map((b) => ({
+    org.department = branches.map((b) => ({
       '@type': 'MedicalClinic',
       name: `${siteConfig.clinicName} – ${b.locality}`,
       address: { '@type': 'PostalAddress', streetAddress: b.address.value, addressLocality: clinic.city, addressRegion: clinic.state, addressCountry: clinic.country },
@@ -44,27 +57,94 @@ export function MedicalBusinessSchema() {
       ...(isPublic(b.hours) ? { openingHours: b.hours.value } : {}),
     }));
   }
-
-  return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />;
+  const site = {
+    '@context': 'https://schema.org',
+    '@type': 'WebSite',
+    '@id': `${SITE_URL}/#website`,
+    name: siteConfig.clinicName,
+    url: SITE_URL,
+    inLanguage: 'en-IN',
+    publisher: { '@id': ORG_ID },
+  };
+  return (
+    <>
+      <JsonLd data={org} />
+      <JsonLd data={site} />
+    </>
+  );
 }
 
-export function PersonSchema() {
-  const schema: Record<string, unknown> = {
-    '@context': 'https://schema.org',
-    '@type': 'Person',
-    '@id': `${SITE_URL}/#person`,
-    name: doctor.name.value,
+/** /about only: ProfilePage about the doctor. Credentials are added only once verified. */
+export function DoctorProfileSchema() {
+  const doc: Record<string, unknown> = {
+    '@type': ['Physician', 'Person'],
+    '@id': DOCTOR_ID,
+    name: DISPLAY_DOCTOR_NAME,
     jobTitle: 'Homeopathic Doctor',
-    worksFor: { '@id': `${SITE_URL}/#organization` },
+    medicalSpecialty: 'Homeopathic',
+    worksFor: { '@id': ORG_ID },
     url: `${SITE_URL}/about`,
-    image: `${SITE_URL}/images/dr-adnan-ahmad.jpg`,
+    image: `${SITE_URL}/images/dr-adnan-ahmad-portrait.webp`,
   };
   const qual = publicValue(doctor.qualification);
-  if (qual) schema.hasCredential = { '@type': 'EducationalOccupationalCredential', credentialCategory: 'degree', name: qual };
+  if (qual) doc.hasCredential = { '@type': 'EducationalOccupationalCredential', credentialCategory: 'degree', name: qual };
   const inst = publicValue(doctor.institution);
-  if (inst) schema.alumniOf = { '@type': 'CollegeOrUniversity', name: inst };
+  if (inst) doc.alumniOf = { '@type': 'CollegeOrUniversity', name: inst };
+  return (
+    <JsonLd
+      data={{
+        '@context': 'https://schema.org',
+        '@type': 'ProfilePage',
+        url: `${SITE_URL}/about`,
+        name: `About ${DISPLAY_DOCTOR_NAME}`,
+        isPartOf: { '@id': `${SITE_URL}/#website` },
+        mainEntity: doc,
+      }}
+    />
+  );
+}
 
-  return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />;
+/** Condition pages: MedicalWebPage about the condition named on the page. */
+export function ConditionPageSchema({ name, url, description }: { name: string; url: string; description: string }) {
+  return (
+    <JsonLd
+      data={{
+        '@context': 'https://schema.org',
+        '@type': 'MedicalWebPage',
+        url,
+        name,
+        description,
+        inLanguage: 'en-IN',
+        isPartOf: { '@id': `${SITE_URL}/#website` },
+        publisher: { '@id': ORG_ID },
+        about: { '@type': 'MedicalCondition', name },
+      }}
+    />
+  );
+}
+
+/** Blog posts. The visible byline is the clinic's editorial team, so the author is the clinic. */
+export function BlogArticleSchema({ headline, description, url, datePublished, dateModified, lang }: {
+  headline: string; description: string; url: string; datePublished: string; dateModified?: string; lang?: 'en' | 'hi';
+}) {
+  return (
+    <JsonLd
+      data={{
+        '@context': 'https://schema.org',
+        '@type': 'Article',
+        headline,
+        description,
+        url,
+        mainEntityOfPage: url,
+        datePublished,
+        dateModified: dateModified ?? datePublished,
+        inLanguage: lang === 'hi' ? 'hi-IN' : 'en-IN',
+        image: `${SITE_URL}/images/og-dr-adnan-ahmad.jpg`,
+        author: { '@id': ORG_ID },
+        publisher: { '@id': ORG_ID },
+      }}
+    />
+  );
 }
 
 export function ArticleSchema({ page }: { page: ContentPage }) {
@@ -80,7 +160,8 @@ export function ArticleSchema({ page }: { page: ContentPage }) {
     ...(page.reviewedOn ? { lastReviewed: page.reviewedOn } : {}),
     ...(page.medicalReviewer ? { reviewedBy: { '@type': 'Person', name: page.medicalReviewer } } : {}),
     author: { '@type': 'Organization', name: page.author },
-    publisher: { '@id': `${SITE_URL}/#organization` },
+    isPartOf: { '@id': `${SITE_URL}/#website` },
+    publisher: { '@id': ORG_ID },
     citation: page.sources.map((s) => s.url),
   };
   return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />;

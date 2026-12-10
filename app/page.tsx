@@ -11,8 +11,16 @@ import ShortsRail from '@/components/ShortsRail';
 import HeroVideoShowcase, { type ShowcaseVideo } from '@/components/HeroVideoShowcase';
 import { videos as allVideos, isVideoVisible, formatDuration } from '@/lib/content/videos';
 
+const HOME_TITLE = 'Homeopathic Doctor in Prayagraj | Dr Adnan Ahmad, Mundera';
+const HOME_DESCRIPTION =
+  'See Dr Adnan Ahmad at German Homoeopathic Clinic in Mundera or Kareli, Prayagraj. Care for skin, hair, piles, stomach and more. Call or WhatsApp to book.';
+
 export const metadata: Metadata = {
+  title: { absolute: HOME_TITLE },
+  description: HOME_DESCRIPTION,
   alternates: { canonical: siteConfig.url },
+  openGraph: { title: HOME_TITLE, description: HOME_DESCRIPTION, url: siteConfig.url },
+  twitter: { title: HOME_TITLE, description: HOME_DESCRIPTION },
 };
 
 const stats = [
@@ -59,7 +67,7 @@ export default function HomePage() {
               Homeopathic Doctor in <span className="text-green-400">Prayagraj (Allahabad)</span>
             </h1>
             <p className="text-[15px] sm:text-lg text-gray-300 leading-relaxed mb-6 max-w-xl">
-              Meet <strong className="text-white font-semibold">Dr Adnan Ahmad</strong>. He listens to your problem, checks your reports and tells you the truth about what homeopathy can do for you.
+              Meet <strong className="text-white font-semibold">Dr Adnan Ahmad</strong>. He sees patients at our clinics in Mundera and Kareli. He listens to your problem, looks at your reports and explains your care in simple words.
             </p>
             <div className="grid grid-cols-2 sm:flex sm:flex-wrap gap-3 mb-6">
               <a href={waUrl} target="_blank" rel="noopener noreferrer" className="col-span-2 sm:col-span-1 inline-flex min-h-[52px] items-center justify-center gap-2 rounded-xl bg-green-500 px-6 font-bold text-gray-950 shadow-lg shadow-green-900/40 transition hover:bg-green-400 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-green-300 focus-visible:ring-offset-2 focus-visible:ring-offset-gray-900">
@@ -157,7 +165,7 @@ export default function HomePage() {
           <div>
             <img
               src="/images/dr-adnan-ahmad-portrait.webp"
-              alt="Dr Adnan Ahmad, homeopathic doctor, at his desk in German Homoeopathic Clinic, Prayagraj"
+              alt=""
               width={960}
               height={1200}
               loading="lazy"

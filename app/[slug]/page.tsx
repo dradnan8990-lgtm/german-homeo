@@ -13,7 +13,7 @@ import { blogPosts } from '@/lib/blog-data';
 import { videos as videoLibrary, isVideoVisible } from '@/lib/content/videos';
 import LeadForm from '@/components/LeadForm';
 import FAQSection from '@/components/FAQSection';
-import { FAQSchema, BreadcrumbSchema } from '@/components/StructuredData';
+import { FAQSchema, BreadcrumbSchema, ConditionPageSchema } from '@/components/StructuredData';
 import { getDiseaseReview } from '@/lib/content/disease-review';
 import { STATUS_LABEL } from '@/lib/content';
 import { getConditionGuide } from '@/lib/content/condition-guides';
@@ -80,11 +80,12 @@ export default function DiseasePage({ params }: { params: { slug: string } }) {
     <>
       {reviewed && <FAQSchema faqs={faqs} />}
       <BreadcrumbSchema items={breadcrumbs} />
+      <ConditionPageSchema name={disease.name} url={`${siteConfig.url}/${disease.slug}`} description={review.metaDescription || disease.metaDescription} />
 
       {/* Breadcrumb */}
       <div className="bg-gray-50 border-b border-gray-200">
         <div className="max-w-7xl mx-auto px-4 py-3">
-          <nav className="flex items-center gap-1 text-sm text-gray-500">
+          <nav aria-label="Breadcrumb" className="flex items-center gap-1 text-sm text-gray-500">
             <Link href="/" className="hover:text-green-700 transition-colors">Home</Link>
             <ChevronRight className="h-3.5 w-3.5" />
             <Link href="/diseases" className="hover:text-green-700 transition-colors">Diseases</Link>
@@ -110,7 +111,7 @@ export default function DiseasePage({ params }: { params: { slug: string } }) {
             <div className="text-sm text-green-300 font-medium uppercase tracking-wide mb-3">{disease.category.toUpperCase()} | HEALTH GUIDE</div>
             <h1 className="text-3xl sm:text-4xl font-bold leading-tight mb-3">{disease.heroTitle}</h1>
             {disease.nameHindi && (
-              <p className="text-green-300 text-lg mb-3">{disease.nameHindi}</p>
+              <p lang="hi" className="text-green-300 text-lg mb-3">{disease.nameHindi}</p>
             )}
             <p className="text-gray-300 mb-6">{disease.heroSubtitle}</p>
             <div className="flex flex-wrap gap-3">
@@ -352,7 +353,7 @@ export default function DiseasePage({ params }: { params: { slug: string } }) {
               {relatedDiseases.map((rd) => (
                 <Link key={rd.slug} href={`/${rd.slug}`} className="bg-white border border-gray-200 rounded-xl p-4 hover:border-green-400 hover:shadow-md transition-all group">
                   <div className="font-semibold text-gray-900 group-hover:text-green-700 transition-colors mb-1">{rd.name}</div>
-                  {rd.nameHindi && <div className="text-xs text-gray-500">{rd.nameHindi}</div>}
+                  {rd.nameHindi && <div lang="hi" className="text-xs text-gray-500">{rd.nameHindi}</div>}
                   <div className="text-xs text-green-600 font-medium mt-2">Read More →</div>
                 </Link>
               ))}

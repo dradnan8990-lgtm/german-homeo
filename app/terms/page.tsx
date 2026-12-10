@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import Breadcrumbs from '@/components/Breadcrumbs';
 import { siteConfig, DISCLAIMER } from '@/lib/site-config';
 
 export const metadata: Metadata = {
@@ -9,9 +10,11 @@ export const metadata: Metadata = {
 
 export default function TermsPage() {
   return (
+    <>
+    <Breadcrumbs width="max-w-3xl" items={[{ name: 'Terms of Use', path: '/terms' }]} />
     <div className="max-w-3xl mx-auto px-4 py-12">
       <h1 className="text-3xl font-bold text-gray-900 mb-2">Terms of Use</h1>
-      <p className="text-gray-500 text-sm mb-8">Last updated: {new Date().toLocaleDateString('en-IN', { day: 'numeric', month: 'long', year: 'numeric' })}</p>
+      <p className="text-gray-500 text-sm mb-8">Last updated: 10 December 2026</p>
 
       <div className="prose prose-gray max-w-none space-y-6 text-gray-700 leading-relaxed">
         <section>
@@ -87,5 +90,6 @@ export default function TermsPage() {
         </section>
       </div>
     </div>
+    </>
   );
 }

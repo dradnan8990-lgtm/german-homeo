@@ -73,7 +73,7 @@ export default function VideoPage({ params }: { params: { slug: string } }) {
 
       <div className="bg-gray-50 border-b border-gray-200">
         <div className="max-w-5xl mx-auto px-4 py-3">
-          <nav className="flex items-center gap-1 text-sm text-gray-500">
+          <nav aria-label="Breadcrumb" className="flex items-center gap-1 text-sm text-gray-500">
             <Link href="/" className="hover:text-green-700">Home</Link>
             <ChevronRight className="h-3.5 w-3.5" />
             <Link href="/videos" className="hover:text-green-700">Videos</Link>

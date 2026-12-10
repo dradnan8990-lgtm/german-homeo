@@ -4,6 +4,7 @@ import { ArrowRight } from 'lucide-react';
 import { diseases } from '@/lib/diseases';
 import { siteConfig } from '@/lib/site-config';
 import CTASection from '@/components/CTASection';
+import Breadcrumbs from '@/components/Breadcrumbs';
 
 export const metadata: Metadata = {
   title: 'Health Conditions: Symptoms, Warning Signs and Visit Guides',
@@ -31,6 +32,7 @@ const categories = [
 export default function DiseasesPage() {
   return (
     <>
+      <Breadcrumbs items={[{ name: 'Health Topics', path: '/diseases' }]} />
       <section className="bg-gradient-to-br from-gray-900 to-green-900 text-white py-14 px-4">
         <div className="max-w-4xl mx-auto text-center">
           <h1 className="text-3xl sm:text-4xl font-bold mb-4">Health Conditions: Guides and Consultation Information</h1>
@@ -60,7 +62,7 @@ export default function DiseasesPage() {
                   >
                     <div>
                       <div className="font-semibold text-gray-900 text-sm group-hover:text-green-700 transition-colors">{d.name}</div>
-                      {d.nameHindi && <div className="text-xs text-gray-500">{d.nameHindi}</div>}
+                      {d.nameHindi && <div lang="hi" className="text-xs text-gray-500">{d.nameHindi}</div>}
                       <div className="text-xs text-green-600 font-medium mt-1 flex items-center gap-1">
                         Read More <ArrowRight className="h-3 w-3" />
                       </div>

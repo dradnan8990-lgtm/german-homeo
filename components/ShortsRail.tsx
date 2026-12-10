@@ -156,7 +156,7 @@ function ShortCard({ s, onOpen }: { s: Short; onOpen: () => void }) {
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img
         src={`/images/shorts/${s.id}.webp`}
-        alt=""
+        alt={`Dr Adnan Ahmad explains in Hindi: ${s.label}`}
         loading="lazy"
         decoding="async"
         width={288}

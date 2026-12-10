@@ -28,6 +28,7 @@ function resolveOtherRefs(refs: string[]): Array<{ href: string; label: string }
 }
 import { BreadcrumbSchema, ArticleSchema } from '@/components/StructuredData';
 import CTASection from '@/components/CTASection';
+import { hiLang } from '@/lib/utils';
 import { SITE_URL } from '@/lib/clinic';
 
 const PILLAR_LABEL: Record<ContentPage['pillar'], { name: string; href: string }> = {
@@ -140,7 +141,7 @@ export default function ContentPageView({ page }: { page: ContentPage }) {
         <nav aria-label="Breadcrumb" className="max-w-4xl mx-auto px-4 py-3 flex items-center gap-1 text-sm text-gray-500 flex-wrap">
           <Link href="/" className="hover:text-green-700">Home</Link>
           <ChevronRight className="h-3.5 w-3.5" aria-hidden="true" />
-          <Link href={pillar.href} className="hover:text-green-700">{pillar.name}</Link>
+          <Link href={pillar.href} lang={hiLang(pillar.name)} className="hover:text-green-700">{pillar.name}</Link>
           <ChevronRight className="h-3.5 w-3.5" aria-hidden="true" />
           <span className="text-gray-900 font-medium" aria-current="page">{page.h1}</span>
         </nav>
@@ -175,7 +176,7 @@ export default function ContentPageView({ page }: { page: ContentPage }) {
             {translations.map((t, i) => (
               <span key={t.slug}>
                 {i > 0 && ', '}
-                <Link href={contentPath(t)} hrefLang={HREFLANG[t.language]} className="text-green-700 underline">
+                <Link href={contentPath(t)} hrefLang={HREFLANG[t.language]} lang={t.language === 'hi' ? 'hi' : undefined} className="text-green-700 underline">
                   {t.language === 'hi' ? 'हिंदी' : t.language === 'hi-Latn' ? 'Hinglish' : 'English'}
                 </Link>
               </span>

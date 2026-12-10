@@ -14,7 +14,7 @@ export default function BlogClips({ clips, lang }: { clips: BlogClip[]; lang?: '
     <section aria-labelledby="clips-title" className="not-prose my-8 rounded-2xl border border-gray-200 bg-gray-50 p-4 sm:p-6">
       <div className="mb-4 flex items-center gap-2">
         <Youtube className="h-5 w-5 text-red-600" aria-hidden="true" />
-        <h2 id="clips-title" className="text-lg font-bold text-gray-900">
+        <h2 id="clips-title" className="text-lg font-bold text-gray-900" lang={lang === 'hi' ? 'hi' : undefined}>
           {lang === 'hi' ? 'वीडियो: डॉ अदनान अहमद से समझें' : 'Watch: Dr Adnan Ahmad explains'}
         </h2>
       </div>
@@ -59,7 +59,7 @@ function ClipPlayer({ clip }: { clip: BlogClip }) {
         ) : (
           <button type="button" onClick={() => setPlaying(true)} aria-label={`Play video: ${clip.label}`} className="group absolute inset-0 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-green-500">
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src={thumb} alt="" loading="lazy" className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105" />
+            <img src={thumb} alt={`Dr Adnan Ahmad explains in Hindi: ${clip.label}`} loading="lazy" className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105" />
             <span className="absolute inset-0 bg-black/25 group-hover:bg-black/10 transition" />
             <span className="absolute inset-0 grid place-items-center">
               <span className="grid h-14 w-14 place-items-center rounded-full bg-white/95 shadow-lg group-hover:bg-green-500 transition">

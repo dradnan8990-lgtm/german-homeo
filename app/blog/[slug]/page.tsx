@@ -2,14 +2,15 @@ import { notFound } from 'next/navigation';
 import { ogImage } from '@/lib/og';
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import { Clock, ChevronRight, ArrowRight } from 'lucide-react';
+import { Clock, ArrowRight } from 'lucide-react';
 import { getBlogPostBySlug, getAllBlogSlugs, blogPosts } from '@/lib/blog-data';
 import { getDiseaseBySlug } from '@/lib/diseases';
 import { siteConfig } from '@/lib/site-config';
 import { telHref, waHref } from '@/lib/clinic';
 import CTASection from '@/components/CTASection';
 import FAQSection from '@/components/FAQSection';
-import { FAQSchema } from '@/components/StructuredData';
+import { FAQSchema, BlogArticleSchema } from '@/components/StructuredData';
+import Breadcrumbs from '@/components/Breadcrumbs';
 import BlogClips, { type BlogClip } from '@/components/BlogClips';
 import { videos, isVideoVisible } from '@/lib/content/videos';
 
@@ -88,18 +89,7 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
 
   return (
     <>
-      {/* Breadcrumb */}
-      <div className="bg-gray-50 border-b border-gray-200">
-        <div className="max-w-7xl mx-auto px-4 py-3">
-          <nav aria-label="Breadcrumb" className="flex items-center gap-1 text-sm text-gray-500">
-            <Link href="/" className="hover:text-green-700 transition-colors">Home</Link>
-            <ChevronRight className="h-3.5 w-3.5" />
-            <Link href="/blog" className="hover:text-green-700 transition-colors">Blog</Link>
-            <ChevronRight className="h-3.5 w-3.5" />
-            <span className="text-gray-900 font-medium line-clamp-1">{post.title}</span>
-          </nav>
-        </div>
-      </div>
+      <Breadcrumbs items={[{ name: 'Blog', path: '/blog' }, { name: post.title, path: `/blog/${post.slug}` }]} />
 
       <div className="max-w-7xl mx-auto px-4 py-12">
         <div className="grid lg:grid-cols-3 gap-10">
@@ -132,23 +122,12 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
                 <div className="text-xs text-gray-500">General health information, not a diagnosis or prescription</div>
               </div>
             </div>
-            <script
-              type="application/ld+json"
-              dangerouslySetInnerHTML={{
-                __html: JSON.stringify({
-                  '@context': 'https://schema.org',
-                  '@type': 'BlogPosting',
-                  headline: post.title,
-                  description: post.metaDescription,
-                  datePublished: post.publishedAt,
-                  inLanguage: post.lang === 'hi' ? 'hi-IN' : 'en-IN',
-                  mainEntityOfPage: `${siteConfig.url}/blog/${post.slug}`,
-                  image: `${siteConfig.url}/images/og-dr-adnan-ahmad.jpg`,
-                  author: { '@type': 'Organization', name: siteConfig.clinicName, url: siteConfig.url },
-                  publisher: { '@type': 'Organization', name: siteConfig.clinicName, url: siteConfig.url },
-                  ...(clips.length ? { video: clips.map((c) => ({ '@type': 'VideoObject', name: c.label, embedUrl: `https://www.youtube.com/embed/${c.id}`, thumbnailUrl: `https://i.ytimg.com/vi/${c.id}/hqdefault.jpg`, uploadDate: post.publishedAt })) } : {}),
-                }),
-              }}
+            <BlogArticleSchema
+              headline={post.title}
+              description={post.metaDescription}
+              url={`${siteConfig.url}/blog/${post.slug}`}
+              datePublished={post.publishedAt}
+              lang={post.lang}
             />
             {clips.length > 0 && <BlogClips clips={clips} lang={post.lang} />}
             <div className="prose max-w-none">

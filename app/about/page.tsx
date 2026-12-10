@@ -4,11 +4,13 @@ import { CheckCircle, MessageCircle } from 'lucide-react';
 import { siteConfig } from '@/lib/site-config';
 import { waHref, doctor } from '@/lib/clinic';
 import CTASection from '@/components/CTASection';
+import Breadcrumbs from '@/components/Breadcrumbs';
+import { DoctorProfileSchema } from '@/components/StructuredData';
 
 export const metadata: Metadata = {
   title: 'About Dr Adnan Ahmad – Homeopathic Doctor Allahabad (Prayagraj)',
   description:
-    'About Dr Adnan Ahmad, homeopathic doctor at German Homoeopathic Clinic, Prayagraj (Allahabad): visit approach, verified credentials and how to contact the clinic.',
+    'About Dr Adnan Ahmad, homeopathic doctor at German Homoeopathic Clinic in Mundera and Kareli, Prayagraj (Allahabad). How visits work and how to contact the clinic.',
   alternates: { canonical: `${siteConfig.url}/about` },
 };
 
@@ -41,6 +43,8 @@ const expertise = [
 export default function AboutPage() {
   return (
     <>
+      <DoctorProfileSchema />
+      <Breadcrumbs items={[{ name: 'About Dr Adnan Ahmad', path: '/about' }]} />
       <section className="bg-gradient-to-br from-gray-900 to-green-900 text-white py-14 px-4">
         <div className="max-w-4xl mx-auto text-center">
           <h1 className="text-3xl sm:text-4xl font-bold mb-4">About Dr Adnan Ahmad</h1>

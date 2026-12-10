@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import { blogPosts } from '@/lib/blog-data';
 import { siteConfig } from '@/lib/site-config';
 import CTASection from '@/components/CTASection';
+import Breadcrumbs from '@/components/Breadcrumbs';
 import BlogExplorer, { type BlogCard } from './BlogExplorer';
 
 export const metadata: Metadata = {
@@ -41,10 +42,11 @@ export default function BlogPage() {
 
   return (
     <>
+      <Breadcrumbs items={[{ name: 'Blog', path: '/blog' }]} />
       <section className="relative overflow-hidden bg-gradient-to-br from-gray-900 via-gray-800 to-green-900 text-white py-16 px-4">
         <div className="absolute inset-0 opacity-[0.06] [background-image:radial-gradient(circle_at_1px_1px,white_1px,transparent_0)] [background-size:22px_22px]" aria-hidden />
         <div className="relative max-w-3xl mx-auto text-center">
-          <p className="text-xs font-bold uppercase tracking-[0.18em] text-green-300 mb-3">Health Blog · English &amp; हिंदी</p>
+          <p className="text-xs font-bold uppercase tracking-[0.18em] text-green-300 mb-3">Health Blog · English &amp; <span lang="hi">हिंदी</span></p>
           <h1 className="text-3xl sm:text-5xl font-bold leading-tight mb-4">Your Homeopathy Questions, Answered Honestly</h1>
           <p className="text-gray-300 text-lg">
             Real questions people ask on Google, answered in simple words: what homeopathy can and cannot do, how to take medicines safely, and when you need another doctor.

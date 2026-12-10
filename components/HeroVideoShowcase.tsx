@@ -42,7 +42,7 @@ export default function HeroVideoShowcase({ videos }: { videos: ShowcaseVideo[] 
           ) : (
             <button type="button" onClick={() => setPlaying(true)} className="group absolute inset-0 w-full h-full text-left" aria-label={`Play video: ${v.title}`}>
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src={`https://i.ytimg.com/vi/${v.platformId}/hqdefault.jpg`} alt="" className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
+              <img src={`https://i.ytimg.com/vi/${v.platformId}/hqdefault.jpg`} alt={`Dr Adnan Ahmad explains in Hindi: ${v.title}`} className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
               <span className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/20 to-transparent" />
               <span className="absolute inset-0 flex items-center justify-center">
                 <span className="relative flex h-16 w-16 items-center justify-center rounded-full bg-white text-green-700 shadow-xl transition-transform group-hover:scale-110">
@@ -74,7 +74,7 @@ export default function HeroVideoShowcase({ videos }: { videos: ShowcaseVideo[] 
               >
                 <span className="relative block aspect-video">
                   {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img src={`https://i.ytimg.com/vi/${item.platformId}/mqdefault.jpg`} alt="" className="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition" loading="lazy" />
+                  <img src={`https://i.ytimg.com/vi/${item.platformId}/mqdefault.jpg`} alt={`Dr Adnan Ahmad explains in Hindi: ${item.title}`} className="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition" loading="lazy" />
                   <span className="absolute bottom-1 right-1 flex items-center gap-0.5 rounded bg-black/75 px-1 text-[10px] text-white"><Clock className="h-2.5 w-2.5" />{item.duration}</span>
                 </span>
                 <span className="block px-1.5 py-1 text-[11px] leading-tight text-gray-300 line-clamp-2 group-hover:text-white">{item.title}</span>

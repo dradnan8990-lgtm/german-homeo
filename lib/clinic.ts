@@ -125,7 +125,7 @@ export const clinic = {
 };
 
 export const doctor = {
-  name: { value: 'Dr. Adnan Ahmad', status: 'reported', source: 'Owner brief' } as Fact<string>,
+  name: { value: 'Dr Adnan Ahmad', status: 'reported', source: 'Owner brief' } as Fact<string>,
   qualification: {
     value: 'BHMS',
     status: 'reported',

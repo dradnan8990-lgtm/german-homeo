@@ -4,6 +4,7 @@ import { ClipboardList, MessageCircle } from 'lucide-react';
 import { siteConfig } from '@/lib/site-config';
 import { waHref } from '@/lib/clinic';
 import PrintButton from './PrintButton';
+import Breadcrumbs from '@/components/Breadcrumbs';
 
 /**
  * Free lead magnet: a practical, printable checklist. It contains no medical claims or
@@ -23,6 +24,7 @@ const DAYS = ['Day 1', 'Day 2', 'Day 3', 'Day 4', 'Day 5', 'Day 6', 'Day 7'];
 export default function ChecklistPage() {
   return (
     <>
+      <div className="print:hidden"><Breadcrumbs items={[{ name: 'First-Visit Checklist', path: '/consultation-checklist' }]} /></div>
       <section className="bg-gradient-to-br from-gray-900 to-green-900 text-white py-12 px-4 print:hidden">
         <div className="max-w-3xl mx-auto text-center">
           <span className="inline-flex items-center gap-2 rounded-full bg-green-500/20 px-3 py-1 text-xs font-bold uppercase tracking-wider text-green-300"><ClipboardList className="h-4 w-4" /> Free · Printable</span>
