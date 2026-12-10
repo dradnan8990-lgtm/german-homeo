@@ -36,3 +36,18 @@ No claim is made that any AI system will mention or cite the clinic. **AI visibi
 
 - Name collisions (other "German homeo clinics", other "Dr Adnan Ahmad"s) can cause AI answers to merge entities. Consistent NAP + schema + GBP reduce this.
 - Old site content with cure claims may already be cached by AI systems; corrections take time to propagate.
+
+## Real tests run on 2026-12-10 (Google AI Overviews, logged-out browser in India)
+
+8 questions were tested. The results are in `AI_SEARCH_QUERY_DATABASE.csv`, rows AI-121 to AI-128.
+
+| Finding | Evidence | Action |
+|---|---|---|
+| The clinic **is** known to Google's AI for branded "who / where" questions | "Who is Dr Adnan Ahmad…" → German Homoeopathic Clinic, Kareli, 8808900768. "Where is German Homoeopathic Clinic Prayagraj" → a Mundera address | Keep NAP identical everywhere. Verify the addresses. |
+| The website itself was **not cited** in any answer | Sources were Justdial, Practo, Instagram and Maps | Publish reviewed pages. Add Organization/Person schema with sameAs links. Keep the About and clinic-locations pages factual. |
+| **Brand name confusion** | "Book a consultation at German Homoeopathic Clinic" returned unrelated clinics in Greater Noida and Ghaziabad | Always pair the name with "Prayagraj" and "Dr Adnan Ahmad". Use one consistent entity description. |
+| **Address conflict** | AI shows "Shamim Market Colony, Mundera 211011"; the brief says "Singh Market" | Added to FACT_VERIFICATION #8 |
+| Non-branded local answers ("best homeopathic doctor in Prayagraj", Hindi "prayagraj me homeopathy doctor") list only competitors | They rank by Google review volume and location (Civil Lines) | Verify the GBP for each real branch and ask for honest reviews without incentives. Content alone will not change the local pack. |
+| Evidence questions get a consensus answer matching our guides | "Is homeopathy a replacement…" → "No", citing NCCIH and NHS | Our honest framing matches what AI systems already say |
+
+ChatGPT, Perplexity and Gemini were **not** tested, because they need sign-in. Run those tests manually, using the rows marked NOT TESTED.

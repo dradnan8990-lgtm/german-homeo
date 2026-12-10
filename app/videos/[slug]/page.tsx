@@ -87,7 +87,7 @@ export default function VideoPage({ params }: { params: { slug: string } }) {
       {!live && (
         <div className="bg-amber-50 border-b border-amber-200 text-amber-900 text-sm">
           <div className="max-w-5xl mx-auto px-4 py-2.5">
-            Draft ({STATUS_LABEL[v.status]}, {v.suitability}). Visible only on localhost. Review note: {v.reviewNote}
+            Draft ({STATUS_LABEL[v.status]}, {v.suitability}). Visible only on localhost. Review note: {v.reviewNote}{v.legalFlag ? ` ${v.legalFlag}` : ""}
           </div>
         </div>
       )}
@@ -139,6 +139,17 @@ export default function VideoPage({ params }: { params: { slug: string } }) {
               <ul className="list-disc pl-6 space-y-1 text-green-700">
                 {relatedConditions.map((d) => d && <li key={d.slug}><Link href={`/${d.slug}`} className="underline">{d.name}: symptoms, warning signs and care</Link></li>)}
                 {relatedGuides.map((g) => <li key={g}><Link href={`/${g}`} className="underline">{g.replace('guides/', '').replace(/-/g, ' ')}</Link></li>)}
+              </ul>
+            </section>
+          )}
+
+          {v.sources && v.sources.length > 0 && (
+            <section className="mt-8">
+              <h2 className="text-2xl font-bold text-gray-900 mb-3">Sources for the Safety Information</h2>
+              <ul className="list-disc pl-6 space-y-1 text-sm text-gray-700">
+                {v.sources.map((s) => (
+                  <li key={s.url}><a href={s.url} target="_blank" rel="noopener noreferrer" className="underline text-green-700">{s.title}</a> ({s.publisher}, accessed {s.accessed})</li>
+                ))}
               </ul>
             </section>
           )}

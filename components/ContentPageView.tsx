@@ -4,6 +4,28 @@ import type { Metadata } from 'next';
 import { ChevronRight, AlertTriangle, Info, ShieldAlert, BookOpen } from 'lucide-react';
 import type { Block, ContentPage } from '@/lib/content/types';
 import { contentPath, contentUrl, isIndexable, isLive, resolveRefs, STATUS_LABEL } from '@/lib/content';
+import { getDiseaseBySlug } from '@/lib/diseases';
+import { getVideo, isVideoVisible } from '@/lib/content/videos';
+
+const STATIC_REFS: Record<string, string> = { 'clinic-locations': 'Clinic locations and directions', contact: 'Contact the clinic', consultation: 'Request a consultation' };
+
+/** Links to condition pages, videos and static pages (refs that are not guide/hi/policy pages). */
+function resolveOtherRefs(refs: string[]): Array<{ href: string; label: string }> {
+  const out: Array<{ href: string; label: string }> = [];
+  for (const r of refs) {
+    if (STATIC_REFS[r]) { out.push({ href: `/${r}`, label: STATIC_REFS[r] }); continue; }
+    if (r.startsWith('videos/')) {
+      const v = getVideo(r.slice(7));
+      if (v && isVideoVisible(v)) out.push({ href: `/${r}`, label: `Video: ${v.title}` });
+      continue;
+    }
+    if (!r.includes('/')) {
+      const d = getDiseaseBySlug(r);
+      if (d) out.push({ href: `/${r}`, label: `${d.name}: health guide` });
+    }
+  }
+  return out;
+}
 import { BreadcrumbSchema, ArticleSchema } from '@/components/StructuredData';
 import CTASection from '@/components/CTASection';
 import { SITE_URL } from '@/lib/clinic';
@@ -99,6 +121,7 @@ function BlockView({ b }: { b: Block }) {
 export default function ContentPageView({ page }: { page: ContentPage }) {
   const pillar = PILLAR_LABEL[page.pillar];
   const related = resolveRefs(page.related);
+  const otherRelated = resolveOtherRefs(page.related);
   const translations = resolveRefs(Object.values(page.translations ?? {}).filter(Boolean) as string[]);
   const lang = HREFLANG[page.language].replace('-IN', '');
   const crumbs = [
@@ -195,7 +218,7 @@ export default function ContentPageView({ page }: { page: ContentPage }) {
             </section>
           )}
 
-          {related.length > 0 && (
+          {(related.length > 0 || otherRelated.length > 0) && (
             <section>
               <h2 className="text-xl font-bold text-gray-900 mb-3">Related guides</h2>
               <ul className="grid sm:grid-cols-2 gap-3">
@@ -203,6 +226,13 @@ export default function ContentPageView({ page }: { page: ContentPage }) {
                   <li key={r.slug}>
                     <Link href={contentPath(r)} className="block border border-gray-200 rounded-xl p-4 hover:border-green-400 transition-colors">
                       <span className="font-semibold text-gray-900">{r.h1}</span>
+                    </Link>
+                  </li>
+                ))}
+                {otherRelated.map((r) => (
+                  <li key={r.href}>
+                    <Link href={r.href} className="block border border-gray-200 rounded-xl p-4 hover:border-green-400 transition-colors">
+                      <span className="font-semibold text-gray-900">{r.label}</span>
                     </Link>
                   </li>
                 ))}

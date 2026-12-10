@@ -40,7 +40,7 @@ export const diseaseReview: Record<string, DiseaseReview> = {
   'joint-pain-arthritis-homeopathy-treatment': { status: 'awaiting-medical-review', indexable: true, metaDescription: base('Joint pain and arthritis') },
   'digestive-issues-homeopathy-treatment': { status: 'awaiting-medical-review', indexable: true, metaDescription: base('Gas, acidity and IBS') },
   'depression-anxiety-homeopathy-treatment': { status: 'awaiting-medical-review', indexable: false, metaDescription: base('Depression and anxiety'), riskNote: SERIOUS + ' Mental health crisis content needs helpline information.' },
-  'weight-management-homeopathy-treatment': { status: 'awaiting-medical-review', indexable: true, metaDescription: base('Weight concerns') },
+  'weight-management-homeopathy-treatment': { status: 'awaiting-medical-review', indexable: false, metaDescription: base('Weight concerns'), riskNote: 'Obesity is listed in the Schedule of the Drugs and Magic Remedies (Objectionable Advertisements) Act, 1954 (see seo/COMPLIANCE_REVIEW.md). Noindex until legal and medical review.' },
   'urinary-problems-homeopathy-treatment': { status: 'awaiting-medical-review', indexable: true, metaDescription: base('Urinary problems') },
   'liver-issues-homeopathy-treatment': { status: 'awaiting-medical-review', indexable: false, metaDescription: base('Liver health'), riskNote: SERIOUS },
   'sinus-homeopathy-treatment': { status: 'awaiting-medical-review', indexable: true, metaDescription: base('Sinusitis') },

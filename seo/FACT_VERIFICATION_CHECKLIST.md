@@ -11,12 +11,12 @@
 | 5 | Years of experience | — | pending | Registration date / employment record | **Brief: ~12 yrs · Bajaj Finserv Health: 7 yrs · old site: 15+** |
 | 6 | Clinic name | German Homoeopathic Clinic | reported | Shop & establishment / signage photo | Justdial says "German Homeopathic Clinic" (spelling) |
 | 7 | Branch 1 address | GR World, Kandhaipur Mod, Dhoomanganj | reported | Visit/photo + Google Maps pin | — |
-| 8 | Branch 2 address | Ponghat Pul, Mundera, Singh Market | reported | same | Justdial lists as "Second Branch" |
+| 8 | Branch 2 address | Ponghat Pul, Mundera, Singh Market | reported | same | Justdial lists as "Second Branch". **Google AI Overview (2026-12-10) shows "34/2, Grand Trunk Rd, Ponghat Pul, Shamim Market Colony, Mundera, Prayagraj 211011"** (probably from the Google Business Profile) — confirm which is correct |
 | 9 | Branch 3 address | Kareli, 16 Market | reported | same | — |
 | 10 | Each branch active & staffed? | — | reported | Owner confirmation, days doctor attends | — |
 | 11 | Phone per branch | 8808900768 (one number reported) | reported | Owner confirmation; test call | — |
 | 12 | WhatsApp number | — | pending | Confirm same as phone or different | — |
-| 13 | Working hours | — | pending | Per branch, per day | Old site "Mon–Sat 10–7" had no source — removed |
+| 13 | Working hours | — | pending | Per branch, per day | Google AI Overview says Mundera "opens around 9:00 AM" (unverified) · Old site "Mon–Sat 10–7" had no source — removed |
 | 14 | Consultation fees | — | pending | Owner decision to publish | Bajaj listing "from ₹200" (unverified) |
 | 15 | Appointment process | — | pending | Walk-in vs booking, how confirmed | — |
 | 16 | Online consultation | — | reported | Confirm offered + follows Telemedicine Practice Guidelines | — |

@@ -94,3 +94,15 @@ Tested: `npx tsc --noEmit` passed; `npx next build` passed (only the existing Su
 - **Facts:** the institution "Govt. Homoeopathic Medical College" is recorded as *reported* (from the Instagram bio), not verified. Fact checks for video ownership and consent have been added.
 
 Still pending: medical review of everything, the doctor's corrections to the transcripts, Instagram reel audio or notes, the business-fact verification, push to GitHub, the Supabase migration, and the production deploy (none of these are approved yet).
+
+## Update 2026-12-10 (round 3: full brief coverage)
+
+See `BRIEF_COVERAGE_MATRIX.md`, which maps every section of the brief to its status and evidence.
+
+- `COMPLIANCE_REVIEW.md` added (§36): 10 items flagged for legal review, including Drugs and Magic Remedies Act Schedule diseases and the domain name. `/weight-management-homeopathy-treatment` was switched to noindex (obesity is a Schedule item).
+- 22 more draft pages added (`pages-new2.ts`), covering education, clinic FAQ, care limits, consultation, 7 symptom pages, and Hindi/Hinglish.
+- `CONDITION_RESEARCH_70.csv` covers all §21 fields for 70 conditions.
+- 8 real Google AI Overview tests were run (AI-121 to AI-128). They found an address conflict for the Mundera branch and brand-name confusion with unrelated "German" clinics.
+- Videos now have sources and legal flags. Related links now include condition pages and videos.
+
+Tests: `npx tsc --noEmit` passed. `npx next build` passed (exit 0). Production output has no draft pages, no highlight markup and no draft URLs in the sitemap. On dev, all new routes return 200.

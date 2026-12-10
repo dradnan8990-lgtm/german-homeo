@@ -17,7 +17,8 @@
  *  - 'not-for-website' patient testimonial / emergency-condition claim / home
  *                    self-medication for infants: never embedded on this site
  */
-import type { ContentStatus } from '@/lib/content/types';
+import type { ContentStatus, Source } from '@/lib/content/types';
+import { nhsPage, SRC } from '@/lib/content/sources';
 
 export type VideoSuitability = 'educational' | 'needs-edit' | 'not-for-website';
 
@@ -46,6 +47,10 @@ export interface VideoEntry {
   transcript: 'youtube-auto-hi' | 'none';
   suitability: VideoSuitability;
   reviewNote: string;
+  /** Legal flag (seo/COMPLIANCE_REVIEW.md), e.g. a DMR Act Schedule disease with remedy recommendations */
+  legalFlag?: string;
+  /** References for the safety note and summary context */
+  sources?: Source[];
   status: ContentStatus;
 }
 
@@ -81,6 +86,7 @@ export const videos: VideoEntry[] = [
       'A hot, red, swollen joint with fever needs same-day medical care. Rheumatoid arthritis needs early specialist (rheumatologist) treatment to prevent joint damage.',
     transcript: 'youtube-auto-hi', suitability: 'educational',
     reviewNote: 'Best candidate to publish first: education only, no remedy advice. Correct the auto captions.',
+    sources: [nhsPage('conditions/arthritis', 'Arthritis'), nhsPage('conditions/osteoarthritis', 'Osteoarthritis'), nhsPage('conditions/rheumatoid-arthritis', 'Rheumatoid arthritis')],
     status: 'awaiting-medical-review',
   },
   {
@@ -103,6 +109,8 @@ export const videos: VideoEntry[] = [
     safetyNote: `Severe pain with fever, shivering or vomiting, or not being able to pass urine, needs hospital care the same day. Stone size and position should be checked with a scan. ${REMEDY_NOTE}`,
     transcript: 'youtube-auto-hi', suitability: 'needs-edit',
     reviewNote: 'Good myth-busting opening. Remedy and dose section conflicts with the site rules on self-treatment; doctor to decide.',
+    legalFlag: 'Compliance item L2: Schedule disease under the Drugs and Magic Remedies Act 1954. Legal review needed before any use.',
+    sources: [nhsPage('conditions/kidney-stones', 'Kidney stones'), SRC.nhs],
     status: 'awaiting-medical-review',
   },
   {
@@ -126,6 +134,7 @@ export const videos: VideoEntry[] = [
     safetyNote: `Get urgent help for breathlessness, blue lips, coughing blood, chest pain, or a cough with high fever in a baby. A cough lasting more than 3 weeks needs a doctor (and in India, a TB test may be needed). ${REMEDY_NOTE}`,
     transcript: 'youtube-auto-hi', suitability: 'needs-edit',
     reviewNote: 'Names remedies with doses. Keep the doctor-consult message; consider trimming dosing.',
+    sources: [SRC.nhsAE, SRC.nhs],
     status: 'awaiting-medical-review',
   },
   {
@@ -148,6 +157,7 @@ export const videos: VideoEntry[] = [
     safetyNote: `Antihistamines and steroid nasal sprays have good evidence for allergic rhinitis. Wheezing or breathlessness needs a doctor. ${REMEDY_NOTE}`,
     transcript: 'youtube-auto-hi', suitability: 'needs-edit',
     reviewNote: 'Educational first half; remedy section needs a decision.',
+    sources: [nhsPage('conditions/allergic-rhinitis', 'Allergic rhinitis'), SRC.nhs],
     status: 'awaiting-medical-review',
   },
   {
@@ -171,6 +181,7 @@ export const videos: VideoEntry[] = [
     safetyNote: `Fatty liver is checked with blood tests and an ultrasound. Weight loss and avoiding alcohol have the best evidence. Yellow eyes, vomiting blood or a swollen tummy need urgent care. ${REMEDY_NOTE}`,
     transcript: 'youtube-auto-hi', suitability: 'needs-edit',
     reviewNote: 'Original title says "Cure" — page title rewritten. Remedy section needs a decision.',
+    sources: [nhsPage('conditions/non-alcoholic-fatty-liver-disease', 'Non-alcoholic fatty liver disease (NAFLD)'), SRC.nhs],
     status: 'awaiting-medical-review',
   },
   {
@@ -193,6 +204,7 @@ export const videos: VideoEntry[] = [
     safetyNote: `Any bleeding from the bottom should be checked by a doctor. Heavy bleeding, black stools or bleeding with weight loss need urgent care. ${REMEDY_NOTE}`,
     transcript: 'youtube-auto-hi', suitability: 'needs-edit',
     reviewNote: 'Original title promises "relief in 3 days" — removed. Remedy section needs a decision.',
+    sources: [nhsPage('conditions/piles-haemorrhoids', 'Piles (haemorrhoids)'), nhsPage('conditions/bleeding-from-the-bottom-rectal-bleeding', 'Bleeding from the bottom'), SRC.nhs],
     status: 'awaiting-medical-review',
   },
   {
@@ -214,6 +226,7 @@ export const videos: VideoEntry[] = [
     safetyNote: `Sudden or patchy hair loss, or hair loss with tiredness or weight change, should be checked (iron, thyroid). Pattern hair loss in men is largely genetic. ${REMEDY_NOTE}`,
     transcript: 'youtube-auto-hi', suitability: 'needs-edit',
     reviewNote: 'Original title promises fast results — removed. Add genetics as the main cause of male pattern loss.',
+    sources: [nhsPage('conditions/hair-loss', 'Hair loss'), SRC.nhs],
     status: 'awaiting-medical-review',
   },
   {
@@ -236,6 +249,7 @@ export const videos: VideoEntry[] = [
     safetyNote: `Ask your doctor about blood tests for iron, thyroid and hormones. ${REMEDY_NOTE}`,
     transcript: 'youtube-auto-hi', suitability: 'needs-edit',
     reviewNote: 'Good mention of thyroid/iron testing. Title "stop instantly" removed.',
+    sources: [nhsPage('conditions/hair-loss', 'Hair loss'), nhsPage('conditions/underactive-thyroid-hypothyroidism', 'Underactive thyroid'), SRC.nhs],
     status: 'awaiting-medical-review',
   },
   {
@@ -260,6 +274,7 @@ export const videos: VideoEntry[] = [
       'Get urgent medical help if a baby has a fever (especially under 3 months), breathing difficulty, is floppy or hard to wake, has a rash that does not fade, is not feeding, or has fewer wet nappies.',
     transcript: 'youtube-auto-hi', suitability: 'educational',
     reviewNote: 'Education only. Add the urgent-care signs on screen or in the page (done on the page).',
+    sources: [nhsPage('conditions/fever-in-children', 'Fever in children'), SRC.nhsAE],
     status: 'awaiting-medical-review',
   },
   {
@@ -282,6 +297,8 @@ export const videos: VideoEntry[] = [
     safetyNote: `Fever with bleeding gums, black stools, severe tummy pain, repeated vomiting or drowsiness can mean severe dengue: go to hospital. Use paracetamol, not ibuprofen or aspirin, unless a doctor says otherwise. ${REMEDY_NOTE}`,
     transcript: 'youtube-auto-hi', suitability: 'needs-edit',
     reviewNote: 'Correctly recommends testing. Remedy section for possible dengue is high risk; doctor to decide.',
+    legalFlag: 'Compliance item L4: Schedule disease under the Drugs and Magic Remedies Act 1954. Legal review needed before any use.',
+    sources: [nhsPage('conditions/dengue', 'Dengue'), nhsPage('conditions/fever-in-adults', 'Fever in adults'), SRC.nhs],
     status: 'awaiting-medical-review',
   },
   {
@@ -304,6 +321,8 @@ export const videos: VideoEntry[] = [
     safetyNote: `Get tested: dengue and chikungunya can look alike, and NSAIDs are unsafe until dengue is ruled out. Prevent mosquito bites with nets and repellents. ${REMEDY_NOTE}`,
     transcript: 'youtube-auto-hi', suitability: 'needs-edit',
     reviewNote: 'NSAID caution is consistent with standard advice until dengue is excluded. Remedy section needs a decision.',
+    legalFlag: 'Compliance item L4: Schedule disease under the Drugs and Magic Remedies Act 1954. Legal review needed before any use.',
+    sources: [nhsPage('conditions/dengue', 'Dengue'), SRC.nhs],
     status: 'awaiting-medical-review',
   },
   {
@@ -321,6 +340,8 @@ export const videos: VideoEntry[] = [
     safetyNote: `Rheumatoid arthritis needs early treatment from a rheumatologist with disease-modifying medicines to prevent permanent joint damage. Do not stop prescribed RA medicines. ${REMEDY_NOTE}`,
     transcript: 'youtube-auto-hi', suitability: 'needs-edit',
     reviewNote: 'Mostly remedy selection. Lower priority.',
+    legalFlag: 'Compliance item L5: Schedule disease under the Drugs and Magic Remedies Act 1954. Legal review needed before any use.',
+    sources: [nhsPage('conditions/rheumatoid-arthritis', 'Rheumatoid arthritis'), SRC.nhs],
     status: 'awaiting-medical-review',
   },
   {
@@ -337,6 +358,7 @@ export const videos: VideoEntry[] = [
     safetyNote: 'Appendicitis is a surgical emergency. Severe pain in the lower right tummy, especially with fever or vomiting, needs hospital care immediately.',
     transcript: 'youtube-auto-hi', suitability: 'not-for-website',
     reviewNote: 'Not for the website: patient testimonial (consent not on file) and an "avoid operation" claim for an emergency condition. Recommend removing or re-titling on YouTube too.',
+    legalFlag: 'Compliance item L3: Schedule disease under the Drugs and Magic Remedies Act 1954. Legal review needed before any use.',
     status: 'archived',
   },
   {
@@ -372,6 +394,7 @@ export const videos: VideoEntry[] = [
     safetyNote: 'Vomiting blood, black stools, severe tummy pain or signs of dehydration need urgent care.',
     transcript: 'none', suitability: 'needs-edit',
     reviewNote: 'Need the audio or the doctor\'s notes to write the summary and transcript.',
+    sources: [nhsPage('conditions/indigestion', 'Indigestion')],
     status: 'awaiting-sources',
   },
   {
@@ -388,6 +411,7 @@ export const videos: VideoEntry[] = [
     safetyNote: 'Fatty liver is diagnosed with blood tests and ultrasound. Yellow eyes or a swollen tummy need urgent care.',
     transcript: 'none', suitability: 'needs-edit',
     reviewNote: 'Need audio/notes. Consider merging with the fatty liver grades video page.',
+    sources: [nhsPage('conditions/non-alcoholic-fatty-liver-disease', 'Non-alcoholic fatty liver disease (NAFLD)')],
     status: 'awaiting-sources',
   },
   {
@@ -404,6 +428,8 @@ export const videos: VideoEntry[] = [
     safetyNote: 'Never stop or reduce diabetes medicines or insulin without your doctor. "Reversal" claims need careful evidence; remission is possible for some people with major weight loss under medical supervision.',
     transcript: 'none', suitability: 'needs-edit',
     reviewNote: 'Caption and thumbnail use "reverse diabetes naturally". Needs careful review before any use.',
+    legalFlag: 'Compliance item L6: Schedule disease under the Drugs and Magic Remedies Act 1954. Legal review needed before any use.',
+    sources: [nhsPage('conditions/type-2-diabetes', 'Type 2 diabetes')],
     status: 'awaiting-sources',
   },
 ];
