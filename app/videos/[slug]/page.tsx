@@ -171,7 +171,7 @@ export default function VideoPage({ params }: { params: { slug: string } }) {
           </section>
         </article>
 
-      <CTASection variant="banner" title="Questions About This Topic?" subtitle="Contact the clinic to ask about a consultation. Bring your reports and a list of your current medicines." />
+      <CTASection variant="banner" title="Questions About This Topic?" subtitle="Contact the clinic to ask about a visit. Bring your reports and a list of your current medicines." />
     </>
   );
 }

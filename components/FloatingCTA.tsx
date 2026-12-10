@@ -13,7 +13,7 @@ export default function FloatingCTA() {
         href={waUrl}
         target="_blank"
         rel="noopener noreferrer"
-        aria-label="WhatsApp Consultation"
+        aria-label="WhatsApp Visit"
         className="flex items-center justify-center h-14 w-14 bg-green-500 text-white rounded-full shadow-lg hover:bg-green-600 hover:scale-105 transition-all duration-200"
       >
         <MessageCircle className="h-7 w-7" />

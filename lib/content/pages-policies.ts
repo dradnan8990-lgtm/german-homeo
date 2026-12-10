@@ -36,7 +36,7 @@ export const policyPages: ContentPage[] = [
     metaDescription: 'This website provides general health information, not diagnosis or treatment. Read how to use it safely.',
     primaryKeyword: 'medical disclaimer',
     clusterId: 'CL-TRUST-01',
-    summary: 'Information on this website is general education. It is not a diagnosis, not personal medical advice, and not a substitute for seeing a qualified doctor in person.',
+    summary: 'Information on this website is general education. It is not a diagnosis, not personal medical advice, and not a replacement for seeing a qualified doctor in person.',
     sections: [
       {
         heading: 'Please read',
@@ -44,7 +44,7 @@ export const policyPages: ContentPage[] = [
           { type: 'ul', items: [
             'Content here is for general information only and may not apply to your situation.',
             'Do not start, stop or change any prescribed medicine based on this website.',
-            'Homeopathy is not a substitute for emergency care or for proven treatment of serious illness.',
+            'Homeopathy is not a replacement for emergency care or for proven treatment of serious illness.',
             'Results differ between people. No outcome is promised or guaranteed.',
             'In an emergency call 112 or go to the nearest hospital.',
           ] },
@@ -71,7 +71,7 @@ export const policyPages: ContentPage[] = [
           { type: 'ul', items: [
             'Each page answers one clear patient question.',
             'We cite government health agencies, recognised medical institutions and peer-reviewed research near the claims they support.',
-            'We say clearly when evidence is limited or absent, including for homeopathy.',
+            'We say clearly when proof is limited or absent, like for homeopathy.',
             'We never publish invented testimonials, ratings, case histories or credentials.',
             'AI tools may help with drafts and translations. A person checks every page, and AI never approves medical content.',
           ] },
@@ -152,10 +152,10 @@ export const policyPages: ContentPage[] = [
           { type: 'ol', items: [
             'Government and public-health agencies (for example Ministry of Health and Family Welfare, NHS, NIH).',
             'Regulators (for example National Commission for Homoeopathy).',
-            'Systematic reviews and evidence summaries.',
+            'Systematic reviews and proof summaries.',
             'Peer-reviewed clinical studies.',
           ] },
-          { type: 'p', text: 'We do not cite marketing material, testimonials or unsourced websites as evidence.' },
+          { type: 'p', text: 'We do not cite marketing material, testimonials or unsourced websites as proof.' },
         ],
       },
     ],

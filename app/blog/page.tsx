@@ -14,14 +14,14 @@ export const metadata: Metadata = {
 const CATEGORY_ORDER = [
   'Homeopathy Basics',
   'How to Take Homeopathic Medicine',
-  'Diet & Precautions',
+  'Diet & Safety steps',
   'Safety',
   'Taking Other Medicines',
   'Potency & Mother Tincture',
   'Pregnancy & Breastfeeding',
   'Children',
   'Health Conditions',
-  'Evidence & Regulation',
+  'Proof & Regulation',
   'Comparisons',
   'Courses & Careers',
   'हिंदी लेख',
@@ -47,7 +47,7 @@ export default function BlogPage() {
           <p className="text-xs font-bold uppercase tracking-[0.18em] text-green-300 mb-3">Health Blog · English &amp; हिंदी</p>
           <h1 className="text-3xl sm:text-5xl font-bold leading-tight mb-4">Your Homeopathy Questions, Answered Honestly</h1>
           <p className="text-gray-300 text-lg">
-            Real questions people search on Google, answered in plain words: what homeopathy can and cannot do, how to take medicines safely, and when you need another doctor.
+            Real questions people ask on Google, answered in simple words: what homeopathy can and cannot do, how to take medicines safely, and when you need another doctor.
           </p>
         </div>
       </section>
@@ -56,7 +56,7 @@ export default function BlogPage() {
         <BlogExplorer posts={cards} categories={categories} />
       </section>
 
-      <CTASection variant="banner" title="Still Have a Question?" subtitle="Send it to the clinic on WhatsApp or request a callback. Dr Adnan Ahmad will give you an honest answer, including when you need a test or another doctor." />
+      <CTASection variant="banner" title="Still Have a Question?" subtitle="Send it to the clinic on WhatsApp or request a callback. Dr Adnan Ahmad will give you an honest answer, like when you need a test or another doctor." />
     </>
   );
 }

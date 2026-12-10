@@ -5,16 +5,16 @@ import type { ContentPage } from '@/lib/content/types';
 import { SITE_URL } from '@/lib/clinic';
 
 export const metadata: Metadata = {
-  title: 'Patient Guides: Homeopathy, Consultations and Health Safety',
-  description: 'Plain-language guides from German Homoeopathic Clinic, Prayagraj: what homeopathy is, the evidence, preparing for a consultation and when to seek urgent care.',
+  title: 'Patient Guides: Homeopathy, Visits and Health Safety',
+  description: 'Plain-language guides from German Homoeopathic Clinic, Prayagraj: what homeopathy is, the proof, preparing for a visit and when to seek urgent care.',
   alternates: { canonical: `${SITE_URL}/guides` },
   // Hub stays noindex until at least one guide is published (avoids an empty, thin page in search)
   robots: allContent.some((p) => isLive(p) && p.route !== 'policies') ? { index: true, follow: true } : { index: false, follow: true },
 };
 
 const GROUPS: Array<{ title: string; pillars: ContentPage['pillar'][] }> = [
-  { title: 'Homeopathy education and evidence', pillars: ['education-evidence'] },
-  { title: 'Preparing for your consultation', pillars: ['consultation'] },
+  { title: 'Homeopathy education and proof', pillars: ['education-evidence'] },
+  { title: 'Preparing for your visit', pillars: ['consultation'] },
   { title: 'Symptoms and safety', pillars: ['symptoms'] },
   { title: 'Choosing a doctor', pillars: ['clinic-doctor'] },
   { title: 'हिंदी और Hinglish', pillars: ['hindi-hinglish'] },

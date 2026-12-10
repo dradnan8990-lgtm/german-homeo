@@ -399,7 +399,7 @@ Age-related hearing loss, loud noise exposure, ear wax, ear infections, some med
 An ENT doctor may examine your ears and arrange a hearing test.
 
 ## What helps
-- Removing wax, if that is the cause (by a expert, not cotton buds).
+- Removing wax, if that is the cause (by an expert, not cotton buds).
 - Hearing aids for hearing loss.
 - Sound therapy and tinnitus counselling, which teach the brain to notice it less.
 - Protecting your ears from loud noise.

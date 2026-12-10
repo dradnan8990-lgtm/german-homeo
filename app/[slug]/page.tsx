@@ -284,9 +284,9 @@ export default function DiseasePage({ params }: { params: { slug: string } }) {
 
             {/* FAQ */}
             {guide ? (
-                <FAQSection faqs={faqs} title={`${disease.name} Frequently Asked Questions`} />
+                <FAQSection faqs={faqs} title={`${disease.name} Often Asked Questions`} />
             ) : (
-              <FAQSection faqs={faqs} title={`${disease.name} Frequently Asked Questions`} />
+              <FAQSection faqs={faqs} title={`${disease.name} Often Asked Questions`} />
             )}
 
             {guide && (
@@ -313,7 +313,7 @@ export default function DiseasePage({ params }: { params: { slug: string } }) {
             {/* Sticky Lead Form */}
             <div className="sticky top-24">
               <LeadForm
-                title={`${disease.name} Ke Liye Consultation`}
+                title={`${disease.name} Ke Liye Visit`}
                 subtitle="Dr Adnan Ahmad se personalized treatment plan lein."
                 defaultProblem={disease.name}
               />
@@ -363,7 +363,7 @@ export default function DiseasePage({ params }: { params: { slug: string } }) {
       {/* CTA Banner */}
       <CTASection
         variant="banner"
-        title={`Ask About a ${disease.name} Consultation`}
+        title={`Ask About a ${disease.name} Visit`}
         subtitle="Appointment availability ke liye clinic se sampark karein. Apni reports aur dawaiyon ki list saath layein."
       />
     </>

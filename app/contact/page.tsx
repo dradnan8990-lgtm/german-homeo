@@ -9,7 +9,7 @@ import CTASection from '@/components/CTASection';
 export const metadata: Metadata = {
   title: 'Contact Dr Adnan Ahmad – Homeopathy Clinic Allahabad',
   description:
-    'Contact Dr Adnan Ahmad, homeopathic doctor in Allahabad (Prayagraj). Call, WhatsApp, or send an online enquiry for homeopathy consultation across India.',
+    'Contact Dr Adnan Ahmad, homeopathic doctor in Allahabad (Prayagraj). Call, WhatsApp, or send an online enquiry for homeopathy visit across India.',
   alternates: { canonical: `${siteConfig.url}/contact` },
 };
 
@@ -22,7 +22,7 @@ export default function ContactPage() {
         <div className="max-w-4xl mx-auto text-center">
           <h1 className="text-3xl sm:text-4xl font-bold mb-4">Contact Dr Adnan Ahmad</h1>
           <p className="text-gray-300">
-            Call, use WhatsApp, or send the form below. Our team will reply as soon as possible.
+            Call, use WhatsApp, or send the form below. We will reply soon.
           </p>
         </div>
       </section>

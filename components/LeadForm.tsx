@@ -128,7 +128,7 @@ export default function LeadForm({ title = 'Request a Callback', subtitle = 'Lea
           )}
         </button>
         <p className="text-xs text-gray-400 text-center">
-          Your information will be kept private.
+          We keep your details private.
         </p>
       </form>
     </div>

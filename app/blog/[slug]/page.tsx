@@ -150,7 +150,7 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
 
             {post.faqs && post.faqs.length > 0 && (
               <>
-                <FAQSection faqs={post.faqs} title={post.lang === 'hi' ? 'अक्सर पूछे जाने वाले सवाल' : 'Frequently Asked Questions'} />
+                <FAQSection faqs={post.faqs} title={post.lang === 'hi' ? 'अक्सर पूछे जाने वाले सवाल' : 'Often Asked Questions'} />
                 {!post.draft && <FAQSchema faqs={post.faqs} />}
               </>
             )}

@@ -18,14 +18,14 @@ function openEnquiry() {
 }
 
 const TRUST = [
-  { icon: ShieldCheck, text: 'Private and confidential' },
-  { icon: FileText, text: 'Your reports reviewed at the visit' },
-  { icon: Check, text: 'Honest advice, including when you need another doctor' },
+  { icon: ShieldCheck, text: 'Your details stay private' },
+  { icon: FileText, text: 'The doctor checks your reports' },
+  { icon: Check, text: 'Honest advice, even if you need another doctor' },
 ];
 
 export default function CTASection({
-  title = 'Get Clear, Honest Advice About Your Health Concern',
-  subtitle = 'Talk to Dr Adnan Ahmad at German Homoeopathic Clinic, Prayagraj. Send a WhatsApp message or request a callback and the clinic will help you book a consultation.',
+  title = 'Get Clear, Honest Help for Your Health Problem',
+  subtitle = 'Talk to Dr Adnan Ahmad at German Homoeopathic Clinic, Prayagraj. Send us a WhatsApp message or ask for a call back. We will help you book a visit.',
   variant = 'default',
 }: CTASectionProps) {
   const waUrl = waHref(siteConfig.whatsappMessage);

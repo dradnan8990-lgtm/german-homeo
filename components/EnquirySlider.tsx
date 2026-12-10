@@ -133,7 +133,7 @@ export default function EnquirySlider() {
         type="button"
         ref={triggerRef}
         onClick={openPanel}
-        aria-label="Open online consultation enquiry form"
+        aria-label="Open online visit enquiry form"
         className="fixed right-0 top-[18%] z-40 hidden origin-bottom-right animate-[ctaFloat_4s_ease-in-out_infinite] group lg:block"
       >
         <span className="flex max-w-[calc(100vw-1rem)] items-center gap-2 rounded-l-2xl border border-green-400/40 bg-gradient-to-br from-green-700 to-green-600 py-3 pl-3 pr-2 text-left shadow-xl shadow-green-950/30 transition-all duration-200 group-hover:pr-4 group-hover:shadow-2xl group-hover:shadow-green-900/50">
@@ -299,7 +299,7 @@ export default function EnquirySlider() {
                   )}
                 </button>
                 <p className="text-xs text-gray-400 text-center">
-                  Your information will be kept private.
+                  We keep your details private.
                 </p>
               </form>
             )}

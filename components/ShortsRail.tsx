@@ -137,7 +137,7 @@ export default function ShortsRail() {
             </button>
           </div>
           <p className="absolute bottom-4 left-0 right-0 text-center text-xs text-gray-400 px-4">
-            General health education, not a diagnosis. Do not start or stop medicines without a doctor.
+            These videos teach about health. They do not replace a doctor. Do not start or stop any medicine on your own.
           </p>
         </div>
       )}

@@ -12,12 +12,12 @@ import PrintButton from './PrintButton';
  */
 export const metadata: Metadata = {
   title: 'Free First-Visit Checklist: What to Bring, Symptom Diary and Medicine List',
-  description: 'A free printable checklist for your doctor or homeopathy consultation in Prayagraj: what to bring, a 7-day symptom diary, a medicine list and questions to ask.',
+  description: 'A free printable checklist for your doctor or homeopathy visit in Prayagraj: what to bring, a 7-day symptom diary, a medicine list and questions to ask.',
   alternates: { canonical: `${siteConfig.url}/consultation-checklist` },
 };
 
 const BRING = ['Recent blood tests, scans and X-ray reports (newest first)', 'All current prescriptions', 'Hospital discharge summaries', 'Strips or bottles of every medicine you take', 'Your symptom diary (below)', 'Your questions, written down', 'A family member, if you would like support'];
-const QUESTIONS = ['What could be causing my symptoms?', 'Do I need any tests or another doctor first?', 'What can this consultation realistically help with, and what can it not do?', 'How will we know if it is not working, and what then?', 'What will consultations and medicines cost?'];
+const QUESTIONS = ['What could be causing my symptoms?', 'Do I need any tests or another doctor first?', 'What can this visit realistically help with, and what can it not do?', 'How will we know if it is not working, and what then?', 'What will visits and medicines cost?'];
 const DAYS = ['Day 1', 'Day 2', 'Day 3', 'Day 4', 'Day 5', 'Day 6', 'Day 7'];
 
 export default function ChecklistPage() {

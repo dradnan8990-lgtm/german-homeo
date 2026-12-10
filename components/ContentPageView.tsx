@@ -6,7 +6,7 @@ import { contentPath, contentUrl, isIndexable, isLive, resolveRefs, STATUS_LABEL
 import { getDiseaseBySlug } from '@/lib/diseases';
 import { getVideo, isVideoVisible } from '@/lib/content/videos';
 
-const STATIC_REFS: Record<string, string> = { 'clinic-locations': 'Clinic locations and directions', contact: 'Contact the clinic', consultation: 'Request a consultation' };
+const STATIC_REFS: Record<string, string> = { 'clinic-locations': 'Clinic locations and directions', contact: 'Contact the clinic', consultation: 'Request a visit' };
 
 /** Links to condition pages, videos and static pages (refs that are not guide/hi/policy pages). */
 function resolveOtherRefs(refs: string[]): Array<{ href: string; label: string }> {
@@ -31,7 +31,7 @@ import { SITE_URL } from '@/lib/clinic';
 
 const PILLAR_LABEL: Record<ContentPage['pillar'], { name: string; href: string }> = {
   'clinic-doctor': { name: 'Patient Guides', href: '/guides' },
-  consultation: { name: 'Consultation Guides', href: '/guides' },
+  consultation: { name: 'Visit Guides', href: '/guides' },
   'education-evidence': { name: 'Homeopathy Education', href: '/guides' },
   conditions: { name: 'Health Topics', href: '/diseases' },
   symptoms: { name: 'Symptoms & Safety', href: '/guides' },
@@ -239,7 +239,7 @@ export default function ContentPageView({ page }: { page: ContentPage }) {
           )}
 
           <p className="text-xs text-gray-500 border-t border-gray-200 pt-4">
-            This page is general information, not a diagnosis. Do not stop prescribed medicine without talking to your doctor. In an emergency call 112.{' '}
+            This page is for learning only. It does not replace a doctor. Do not stop your medicine without asking your doctor. In an emergency, call 112.{' '}
             <Link href="/policies/medical-disclaimer" className="underline">Medical disclaimer</Link> ·{' '}
             <Link href="/policies/editorial-policy" className="underline">Editorial policy</Link>
           </p>

@@ -28,7 +28,7 @@ export default function Orbit3D() {
   return (
     <div
       role="img"
-      aria-label="Animated display of conditions discussed in homeopathic consultation"
+      aria-label="Animated display of conditions discussed in homeopathic visit"
       className="relative flex items-center justify-center w-full max-w-lg mx-auto h-[26rem] sm:h-[30rem] [perspective:1000px]"
     >
       <div

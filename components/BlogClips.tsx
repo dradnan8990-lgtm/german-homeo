@@ -35,7 +35,7 @@ export default function BlogClips({ clips, lang }: { clips: BlogClip[]; lang?: '
         </div>
       )}
       <p className="mt-4 text-xs text-gray-500">
-        Videos are in Hindi and are general health education, not a diagnosis. Do not start or stop medicines without a doctor.
+        Videos are in Hindi. They teach about health. They do not replace a doctor's check-up. Do not start or stop any medicine on your own.
       </p>
     </section>
   );

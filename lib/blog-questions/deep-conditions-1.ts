@@ -172,7 +172,7 @@ Colds are caused by viruses. Antibiotics only work on bacteria, and taking them 
 - Cover coughs and wash hands often.
 
 ## Who should see a doctor early
-Older adults, pregnant women, babies and young children, and anyone with asthma, COPD, heart disease, kidney disease, diabetes or weak body's defence.
+Older adults, pregnant women, babies and young children, and anyone with asthma, COPD, heart disease, kidney disease, diabetes or weak body defence.
 
 ## Myths and facts
 - Myth: going out with wet hair causes colds. Fact: colds are caused by viruses spread by people.
@@ -264,7 +264,7 @@ Straining and hard stools can lead to piles and anal fissures. Treating constipa
       { question: 'Can homeopathy treat chronic constipation?', answer: 'Proof is limited. Fibre, fluids, activity and good toilet habits help most people. A doctor should look for causes such as thyroid problems, medicines or bowel disease.' },
       { question: 'Is it safe to take laxatives every day?', answer: 'Some laxatives, such as fibre supplements and osmotic laxatives, can be used long term on medical advice. Stimulant laxatives should not be used daily without a doctor\'s guidance.' },
       { question: 'When is constipation a warning sign?', answer: 'See a doctor for blood in the stool, black stools, unexplained weight loss, anaemia, very bad tummy pain, or a new change in bowel habit lasting more than three weeks, mainly over age 50.' },
-      { question: 'Where can I get help for constipation in Prayagraj?', answer: 'Dr Adnan Ahmad at German Homoeopathic Clinic, Prayagraj (Allahabad) can review your symptoms, diet and medicines, and will advise tests or a expert doctor when needed.' },
+      { question: 'Where can I get help for constipation in Prayagraj?', answer: 'Dr Adnan Ahmad at German Homoeopathic Clinic, Prayagraj (Allahabad) can review your symptoms, diet and medicines, and will advise tests or an expert doctor when needed.' },
     ],
   },
 };

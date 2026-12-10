@@ -3,9 +3,9 @@ import { siteConfig } from '@/lib/site-config';
 import ConsultationForm from './ConsultationForm';
 
 export const metadata: Metadata = {
-  title: 'Book Online Consultation | Dr Adnan Ahmad Homeopathy Allahabad',
+  title: 'Book Online Visit | Dr Adnan Ahmad Homeopathy Allahabad',
   description:
-    'Book an online homeopathy consultation with Dr Adnan Ahmad in India. Get personal guidance for hair fall, piles, skin disease, PCOS, kidney stone, and other health concerns.',
+    'Book an online homeopathy visit with Dr Adnan Ahmad in India. Get personal guidance for hair fall, piles, skin disease, PCOS, kidney stone, and other health concerns.',
   alternates: { canonical: `${siteConfig.url}/consultation` },
 };
 

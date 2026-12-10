@@ -6,9 +6,9 @@ import { siteConfig } from '@/lib/site-config';
 import CTASection from '@/components/CTASection';
 
 export const metadata: Metadata = {
-  title: 'Health Conditions: Symptoms, Warning Signs and Consultation Guides',
+  title: 'Health Conditions: Symptoms, Warning Signs and Visit Guides',
   description:
-    'Plain-language guides to common health conditions: symptoms, causes, warning signs that need a doctor, standard care and what to expect at a homeopathic consultation in Prayagraj (Allahabad).',
+    'Plain-language guides to common health conditions: symptoms, causes, warning signs that need a doctor, standard care and what to expect at a homeopathic visit in Prayagraj (Allahabad).',
   alternates: { canonical: `${siteConfig.url}/diseases` },
 };
 
@@ -35,7 +35,7 @@ export default function DiseasesPage() {
         <div className="max-w-4xl mx-auto text-center">
           <h1 className="text-3xl sm:text-4xl font-bold mb-4">Health Conditions: Guides and Consultation Information</h1>
           <p className="text-gray-300 max-w-2xl mx-auto">
-            Each page explains symptoms, causes, warning signs, standard medical care and what happens at a consultation. Pages are being reviewed by a doctor.
+            Each page tells you the signs, the causes, when to see a doctor fast, and what happens at a visit.
           </p>
         </div>
       </section>

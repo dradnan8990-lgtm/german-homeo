@@ -8,7 +8,7 @@ import CTASection from '@/components/CTASection';
 export const metadata: Metadata = {
   title: 'About Dr Adnan Ahmad – Homeopathic Doctor Allahabad (Prayagraj)',
   description:
-    'About Dr Adnan Ahmad, homeopathic doctor at German Homoeopathic Clinic, Prayagraj (Allahabad): consultation approach, verified credentials and how to contact the clinic.',
+    'About Dr Adnan Ahmad, homeopathic doctor at German Homoeopathic Clinic, Prayagraj (Allahabad): visit approach, verified credentials and how to contact the clinic.',
   alternates: { canonical: `${siteConfig.url}/about` },
 };
 
@@ -22,19 +22,19 @@ const credentials = [
 const expertise = [
   {
     title: 'Listening First',
-    desc: 'The first consultation covers your symptoms, health history, current medicines and reports.',
+    desc: 'At the first visit, the doctor asks about your problem, your past health, your medicines and your reports.',
   },
   {
     title: 'Working With Your Doctors',
-    desc: 'You are encouraged to continue prescribed treatment and keep your regular doctor informed.',
+    desc: 'Keep taking the medicines your doctor gave you. Tell your other doctors what you take.',
   },
   {
     title: 'Clear Limits',
-    desc: 'Serious, sudden or worsening symptoms need medical assessment. We will tell you when to seek it.',
+    desc: 'If a problem is serious, sudden or getting worse, you need a hospital check. We will tell you when.',
   },
   {
     title: 'Follow-up',
-    desc: 'Progress is reviewed at follow-up visits. Results differ between people and are not guaranteed.',
+    desc: 'We check how you are doing at each visit. Results are not the same for everyone, and nobody can promise them.',
   },
 ];
 
@@ -63,12 +63,12 @@ export default function AboutPage() {
           </div>
 
           <div>
-            <h2 className="text-2xl font-bold text-gray-900 mb-4">A Personal Homeopathy Practice in Allahabad</h2>
+            <h2 className="text-2xl font-bold text-gray-900 mb-4">A Homeopathy Clinic in Allahabad That Listens</h2>
             <p className="text-gray-600 leading-relaxed mb-4">
-              Dr Adnan Ahmad is a homeopathic doctor at {siteConfig.clinicName} in Prayagraj (Allahabad). This page only lists details that have been checked. Credentials still being verified are marked as such.
+              Dr Adnan Ahmad is a homeopathic doctor at {siteConfig.clinicName} in Prayagraj (Allahabad). We only show facts that we have checked.
             </p>
             <p className="text-gray-600 leading-relaxed mb-6">
-              Every patient is different. The doctor first listens to your symptoms, health history, and daily habits. Your care plan is then made for your needs. Results can be different for each person, so regular follow-up is important.
+              Every patient is different. First, the doctor listens to your problem and asks about your daily life. Then he makes a plan for you. Results are not the same for everyone, so come back for check-ups.
             </p>
 
             <h3 className="font-bold text-gray-900 mb-3">Credentials</h3>
