@@ -5,7 +5,11 @@ import { Clock, ChevronRight, ArrowRight } from 'lucide-react';
 import { getBlogPostBySlug, getAllBlogSlugs, blogPosts } from '@/lib/blog-data';
 import { getDiseaseBySlug } from '@/lib/diseases';
 import { siteConfig } from '@/lib/site-config';
+import { telHref, waHref } from '@/lib/clinic';
 import CTASection from '@/components/CTASection';
+
+/** No blog post has a recorded medical review yet. Posts with serious-condition or cure framing are noindexed until rewritten and approved. */
+const NOINDEX_UNTIL_REVIEWED = new Set(['piles-ka-permanent-solution', 'pcos-natural-treatment-guide']);
 
 export async function generateStaticParams() {
   return getAllBlogSlugs().map((slug) => ({ slug }));
@@ -18,7 +22,7 @@ export async function generateMetadata({ params }: { params: { slug: string } })
   return {
     title: post.metaTitle,
     description: post.metaDescription,
-    keywords: post.tags,
+    robots: NOINDEX_UNTIL_REVIEWED.has(post.slug) ? { index: false, follow: true } : { index: true, follow: true },
     openGraph: {
       title: post.metaTitle,
       description: post.metaDescription,
@@ -35,7 +39,8 @@ function renderMarkdown(content: string) {
   return content
     .split('\n')
     .map((line, i) => {
-      if (line.startsWith('# ')) return <h1 key={i} className="text-2xl sm:text-3xl font-bold text-gray-900 mt-8 mb-4">{line.replace('# ', '')}</h1>;
+      // Body headings start at h2: the page already has one h1 (post title)
+      if (line.startsWith('# ')) return <h2 key={i} className="text-2xl sm:text-3xl font-bold text-gray-900 mt-8 mb-4">{line.replace('# ', '')}</h2>;
       if (line.startsWith('## ')) return <h2 key={i} className="text-xl sm:text-2xl font-bold text-gray-900 mt-6 mb-3">{line.replace('## ', '')}</h2>;
       if (line.startsWith('### ')) return <h3 key={i} className="text-lg font-bold text-gray-900 mt-5 mb-2">{line.replace('### ', '')}</h3>;
       if (line.startsWith('- **')) {
@@ -91,11 +96,11 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
             <p className="text-gray-600 text-base mb-6 leading-relaxed">{post.excerpt}</p>
             <div className="flex items-center gap-3 bg-gray-50 border border-gray-200 rounded-xl px-4 py-3 mb-8">
               <div className="h-10 w-10 bg-green-100 rounded-full flex items-center justify-center shrink-0">
-                <span className="font-bold text-green-700 text-sm">DA</span>
+                <span className="font-bold text-green-700 text-sm">GH</span>
               </div>
               <div>
-                <div className="font-semibold text-gray-900 text-sm">Dr Adnan Ahmad</div>
-                <div className="text-xs text-gray-500">{siteConfig.doctorDegree} | {siteConfig.experience} Experience</div>
+                <div className="font-semibold text-gray-900 text-sm">{siteConfig.clinicName} editorial team</div>
+                <div className="text-xs text-gray-500">Medical review pending · general information, not medical advice</div>
               </div>
             </div>
             <div className="prose max-w-none">
@@ -105,7 +110,7 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
             {/* Related disease links internal linking */}
             {relatedDiseasePages.length > 0 && (
               <div className="mt-8 bg-green-50 border border-green-200 rounded-xl p-5">
-                <h3 className="font-bold text-gray-900 mb-3">Related Treatment Pages</h3>
+                <h3 className="font-bold text-gray-900 mb-3">Related Health Topics</h3>
                 <div className="space-y-2">
                   {relatedDiseasePages.map((d) => d && (
                     <Link key={d.slug} href={`/${d.slug}`} className="flex items-center gap-2 text-green-700 hover:text-green-800 font-medium text-sm transition-colors">
@@ -133,7 +138,7 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
                 <Link href="/consultation" className="block text-center bg-white text-green-700 px-4 py-2.5 rounded-lg font-bold hover:bg-green-50 transition-colors text-sm mb-2">
                   Book Consultation
                 </Link>
-                <a href={`https://wa.me/${siteConfig.whatsapp.replace(/\D/g, '')}`} target="_blank" rel="noopener noreferrer" className="block text-center border border-white/50 text-white px-4 py-2.5 rounded-lg font-bold hover:bg-green-600 transition-colors text-sm">
+                <a href={waHref(siteConfig.whatsappMessage)} target="_blank" rel="noopener noreferrer" className="block text-center border border-white/50 text-white px-4 py-2.5 rounded-lg font-bold hover:bg-green-600 transition-colors text-sm">
                   WhatsApp
                 </a>
               </div>

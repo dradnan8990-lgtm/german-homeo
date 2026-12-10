@@ -1,0 +1,174 @@
+/**
+ * CENTRAL CLINIC & DOCTOR ENTITY SOURCE
+ * -------------------------------------
+ * Every phone number, address, timing, credential and branch shown on the
+ * website must come from this file. Do not hardcode these values elsewhere.
+ *
+ * Verification statuses:
+ *  - 'verified'  : confirmed by the clinic owner with evidence (see FACT_VERIFICATION_CHECKLIST.md)
+ *  - 'reported'  : supplied by the owner in the project brief, not yet confirmed with evidence
+ *  - 'pending'   : unknown / needs to be collected
+ *
+ * Only 'verified' facts are rendered publicly or placed in structured data.
+ * To publish a fact: confirm it, set status to 'verified', record the evidence.
+ */
+
+export type FactStatus = 'verified' | 'reported' | 'pending';
+
+export interface Fact<T> {
+  value: T;
+  status: FactStatus;
+  /** Where the value came from / how it was verified */
+  source: string;
+}
+
+export function isPublic<T>(fact: Fact<T>): boolean {
+  return fact.status === 'verified' && fact.value !== null && fact.value !== '' && fact.value !== undefined;
+}
+
+export function publicValue<T>(fact: Fact<T>): T | null {
+  return isPublic(fact) ? fact.value : null;
+}
+
+export interface Branch {
+  id: string;
+  label: string;
+  locality: string;
+  landmark: string;
+  address: Fact<string>;
+  phone: Fact<string>;
+  hours: Fact<string>;
+  mapUrl: Fact<string>;
+  /** Branch is open and staffed — must be 'verified' before a branch page is indexed */
+  active: Fact<boolean>;
+}
+
+export const SITE_URL = 'https://besthomeopathydoctorinallahabad.com';
+
+export const clinic = {
+  name: {
+    value: 'German Homoeopathic Clinic',
+    status: 'reported',
+    source: 'Owner brief 2026-12-09; matches Justdial and IDBF listing names. Bajaj Finserv Health lists "German homeopathic clinic".',
+  } as Fact<string>,
+  /** Accepted spelling variants: used for search-variant mapping only, never as alternative public names */
+  nameVariants: ['German Homeopathic Clinic', 'German Homoeo Clinic'],
+  city: 'Prayagraj',
+  cityFormer: 'Allahabad',
+  state: 'Uttar Pradesh',
+  country: 'IN',
+  phone: {
+    value: '+91-8808900768',
+    status: 'reported',
+    source: 'Owner brief 2026-12-09 ("Reported phone: 8808900768"). Awaiting owner confirmation.',
+  } as Fact<string>,
+  whatsapp: {
+    value: '+91-8808900768',
+    status: 'pending',
+    source: 'Not supplied separately. Confirm whether the reported phone also receives WhatsApp.',
+  } as Fact<string>,
+  email: { value: '', status: 'pending', source: 'Not supplied.' } as Fact<string>,
+  hours: { value: '', status: 'pending', source: 'Not supplied. Old site config said Mon–Sat 10–7 with no evidence.' } as Fact<string>,
+  consultationFee: {
+    value: '',
+    status: 'pending',
+    source: 'Not supplied. A third-party listing (Bajaj Finserv Health) shows "from ₹200" — not confirmed by clinic.',
+  } as Fact<string>,
+  onlineConsultation: {
+    value: true,
+    status: 'reported',
+    source: 'Brief: "offline and online, subject to actual availability and legal permissions". Telemedicine permitted for registered homoeopaths under CCH Telemedicine Practice Guidelines (2020) — confirm doctor follows them.',
+  } as Fact<boolean>,
+  instagram: [
+    { value: 'https://www.instagram.com/germanhomoeo579/', status: 'reported', source: 'Owner brief' },
+    { value: 'https://www.instagram.com/german_homeopath_clinic/', status: 'reported', source: 'Owner brief' },
+  ] as Fact<string>[],
+  listings: [
+    { value: 'https://www.justdial.com/Allahabad/German-Homeopathic-Clinic-Second-Branch-Ponghat-Pul-Mundera-Singh-Market/0532PX532-X532-180529181745-H2Q6_BZDET', status: 'reported', source: 'Owner brief' },
+    { value: 'https://prayagraj.idbf.in/4137124/german-homoeopathic-clinic', status: 'reported', source: 'Owner brief' },
+  ] as Fact<string>[],
+  branches: [
+    {
+      id: 'dhoomanganj',
+      label: 'Dhoomanganj (GR World, Kandhaipur Mod)',
+      locality: 'Dhoomanganj',
+      landmark: 'Kandhaipur Mod, GR World',
+      address: { value: 'GR World, Kandhaipur Mod, Dhoomanganj, Prayagraj', status: 'reported', source: 'Owner brief' },
+      phone: { value: '', status: 'pending', source: 'Not supplied per branch' },
+      hours: { value: '', status: 'pending', source: 'Not supplied' },
+      mapUrl: { value: '', status: 'pending', source: 'Need Google Maps place link' },
+      active: { value: true, status: 'reported', source: 'Owner brief lists as potential location' },
+    },
+    {
+      id: 'mundera',
+      label: 'Mundera (Ponghat Pul, Singh Market)',
+      locality: 'Mundera',
+      landmark: 'Ponghat Pul, Singh Market',
+      address: { value: 'Ponghat Pul, Mundera, Singh Market, Prayagraj', status: 'reported', source: 'Owner brief; Justdial "Second Branch" listing' },
+      phone: { value: '', status: 'pending', source: 'Not supplied per branch' },
+      hours: { value: '', status: 'pending', source: 'Not supplied' },
+      mapUrl: { value: '', status: 'pending', source: 'Need Google Maps place link' },
+      active: { value: true, status: 'reported', source: 'Owner brief lists as potential location' },
+    },
+    {
+      id: 'kareli',
+      label: 'Kareli (16 Market)',
+      locality: 'Kareli',
+      landmark: '16 Market',
+      address: { value: 'Kareli, 16 Market, Prayagraj', status: 'reported', source: 'Owner brief' },
+      phone: { value: '', status: 'pending', source: 'Not supplied per branch' },
+      hours: { value: '', status: 'pending', source: 'Not supplied' },
+      mapUrl: { value: '', status: 'pending', source: 'Need Google Maps place link' },
+      active: { value: true, status: 'reported', source: 'Owner brief lists as potential location' },
+    },
+  ] as Branch[],
+};
+
+export const doctor = {
+  name: { value: 'Dr. Adnan Ahmad', status: 'reported', source: 'Owner brief' } as Fact<string>,
+  qualification: {
+    value: 'BHMS',
+    status: 'reported',
+    source: 'Owner brief ("Qualification reported: BHMS"); Bajaj Finserv Health profile also says BHMS. Old site claimed "MD (Homeopathy)" — removed, no evidence.',
+  } as Fact<string>,
+  institution: { value: '', status: 'pending', source: 'Not supplied' } as Fact<string>,
+  registration: { value: '', status: 'pending', source: 'Need registration number and register (UP State Board / Central Register of Homoeopathy)' } as Fact<string>,
+  experienceYears: {
+    value: '',
+    status: 'pending',
+    source: 'CONFLICT: brief says ~12 years; Bajaj Finserv Health says 7 years; old site said 15+. Needs evidence (registration date).',
+  } as Fact<string>,
+  languages: { value: 'Hindi, Urdu, English', status: 'pending', source: 'Assumed; confirm' } as Fact<string>,
+};
+
+/** Public display name: shown even while 'reported', because it is the site's own identity (not a claim). */
+export const DISPLAY_CLINIC_NAME = clinic.name.value;
+export const DISPLAY_DOCTOR_NAME = doctor.name.value;
+
+/** Phone/WhatsApp links fall back to on-site forms until the number is verified. */
+export function telHref(): string {
+  const p = publicValue(clinic.phone);
+  return p ? `tel:${p.replace(/[^\d+]/g, '')}` : '/contact';
+}
+
+export function phoneLabel(): string {
+  return publicValue(clinic.phone) ?? 'Contact the clinic';
+}
+
+export function waHref(message: string): string {
+  const w = publicValue(clinic.whatsapp);
+  if (!w) return '/consultation';
+  return `https://wa.me/${w.replace(/\D/g, '')}?text=${encodeURIComponent(message)}`;
+}
+
+export function hasVerifiedPhone(): boolean {
+  return isPublic(clinic.phone);
+}
+
+export function hasVerifiedWhatsapp(): boolean {
+  return isPublic(clinic.whatsapp);
+}
+
+export function verifiedBranches(): Branch[] {
+  return clinic.branches.filter((b) => isPublic(b.active) && b.active.value && isPublic(b.address));
+}

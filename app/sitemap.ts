@@ -1,35 +1,39 @@
 import type { MetadataRoute } from 'next';
-import { diseases, getAllSlugs } from '@/lib/diseases';
+import { getAllSlugs } from '@/lib/diseases';
 import { blogPosts } from '@/lib/blog-data';
-import { siteConfig } from '@/lib/site-config';
+import { SITE_URL, verifiedBranches } from '@/lib/clinic';
+import { allContent, contentUrl, isIndexable } from '@/lib/content';
+import { getDiseaseReview } from '@/lib/content/disease-review';
 
 export const dynamic = 'force-static';
 
+/**
+ * Only canonical, indexable, published URLs (SITEMAP_INDEXING_PLAN.md).
+ * Excluded: drafts, noindexed legacy pages, /videos (no real videos yet),
+ * /clinic-locations until a branch is verified, API routes, thank-you states.
+ * lastModified uses real content dates where we have them, not "now" on every build.
+ */
+const BLOG_NOINDEX = new Set(['piles-ka-permanent-solution', 'pcos-natural-treatment-guide']);
+const LEGACY_REVIEWED = '2026-12-10';
+
 export default function sitemap(): MetadataRoute.Sitemap {
-  const staticPages = ['', '/diseases', '/blog', '/videos', '/about', '/contact', '/consultation', '/privacy-policy', '/terms'].map((path) => ({
-    url: `${siteConfig.url}${path}`,
-    lastModified: new Date(),
-    changeFrequency: 'weekly' as const,
-    priority: path === '' ? 1 : 0.8,
+  const core = ['', '/about', '/contact', '/consultation', '/diseases', '/blog', '/privacy-policy', '/terms'].map((path) => ({
+    url: `${SITE_URL}${path}`,
+    lastModified: LEGACY_REVIEWED,
   }));
 
-  const diseasePages = getAllSlugs().map((slug) => {
-    const disease = diseases.find((d) => d.slug === slug);
-    return {
-      url: `${siteConfig.url}/${slug}`,
-      lastModified: new Date(),
-      changeFrequency: 'monthly' as const,
-      priority: 0.9,
-      ...(disease?.category ? {} : {}),
-    };
-  });
+  const locations = verifiedBranches().length ? [{ url: `${SITE_URL}/clinic-locations`, lastModified: LEGACY_REVIEWED }] : [];
 
-  const blogPages = blogPosts.map((post) => ({
-    url: `${siteConfig.url}/blog/${post.slug}`,
-    lastModified: new Date(post.publishedAt),
-    changeFrequency: 'monthly' as const,
-    priority: 0.7,
-  }));
+  const diseasePages = getAllSlugs()
+    .filter((slug) => getDiseaseReview(slug).indexable)
+    .map((slug) => ({ url: `${SITE_URL}/${slug}`, lastModified: LEGACY_REVIEWED }));
 
-  return [...staticPages, ...diseasePages, ...blogPages];
+  const blogPages = blogPosts
+    .filter((p) => !BLOG_NOINDEX.has(p.slug))
+    .map((post) => ({ url: `${SITE_URL}/blog/${post.slug}`, lastModified: post.publishedAt }));
+
+  const content = allContent.filter(isIndexable).map((p) => ({ url: contentUrl(p), lastModified: p.updatedOn }));
+  const guidesHub = allContent.some((p) => isIndexable(p) && p.route !== 'policies') ? [{ url: `${SITE_URL}/guides`, lastModified: LEGACY_REVIEWED }] : [];
+
+  return [...core, ...locations, ...guidesHub, ...diseasePages, ...blogPages, ...content];
 }

@@ -3,6 +3,10 @@
 import { useState } from 'react';
 import { usePathname } from 'next/navigation';
 import { Send, CircleCheck as CheckCircle, Loader as Loader2 } from 'lucide-react';
+import ConsentCheckbox from '@/components/ConsentCheckbox';
+import { getAttribution } from '@/lib/attribution';
+import { track } from '@/lib/track';
+
 
 interface LeadFormProps {
   title?: string;
@@ -14,6 +18,7 @@ interface LeadFormProps {
 export default function LeadForm({ title = 'Request a Homeopathy Consultation', subtitle = 'Tell us about your concern. Dr Adnan Ahmad will reply as soon as possible.', compact = false, defaultProblem = '' }: LeadFormProps) {
   const pathname = usePathname();
   const [form, setForm] = useState({ name: '', phone: '', problem: defaultProblem });
+  const [consent, setConsent] = useState(false);
   const [loading, setLoading] = useState(false);
   const [success, setSuccess] = useState(false);
   const [error, setError] = useState('');
@@ -29,6 +34,8 @@ export default function LeadForm({ title = 'Request a Homeopathy Consultation', 
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
           ...form,
+          ...getAttribution(),
+          consent,
           source: document.referrer || 'direct',
           page_url: pathname,
           lead_type: 'form',
@@ -36,6 +43,7 @@ export default function LeadForm({ title = 'Request a Homeopathy Consultation', 
       });
 
       if (res.ok) {
+        track('lead_form_submit', { form: 'lead_form' });
         setSuccess(true);
       } else {
         setError('Kuch problem hui. Please call karein ya WhatsApp karein.');
@@ -94,13 +102,14 @@ export default function LeadForm({ title = 'Request a Homeopathy Consultation', 
           <label className="block text-xs font-medium text-gray-700 mb-1">What health concern can we help with?</label>
           <textarea
             rows={compact ? 2 : 3}
-            placeholder="Tell us briefly about your symptoms..."
+            placeholder="Optional: a few words about your concern"
             value={form.problem}
             onChange={(e) => setForm({ ...form, problem: e.target.value })}
             className="w-full px-3 py-2.5 border border-gray-300 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-green-500 focus:border-transparent resize-none"
           />
         </div>
-        {error && <p className="text-red-500 text-xs">{error}</p>}
+        <ConsentCheckbox id={`consent-${compact ? 'c' : 'f'}`} checked={consent} onChange={setConsent} />
+        {error && <p className="text-red-600 text-xs" role="alert">{error}</p>}
         <button
           type="submit"
           disabled={loading}

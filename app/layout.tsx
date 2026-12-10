@@ -5,67 +5,39 @@ import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import FloatingCTA from '@/components/FloatingCTA';
 import EnquirySlider from '@/components/EnquirySlider';
+import ConversionTracker from '@/components/ConversionTracker';
 import { MedicalBusinessSchema, PersonSchema } from '@/components/StructuredData';
 import { siteConfig } from '@/lib/site-config';
 
 const inter = Inter({ subsets: ['latin'] });
 
 export const metadata: Metadata = {
+  metadataBase: new URL(siteConfig.url),
   title: {
     default: siteConfig.title,
-    template: `%s | Dr Adnan Ahmad – Homeopathy Doctor Allahabad`
+    template: `%s | ${siteConfig.clinicName}, Prayagraj`,
   },
   description: siteConfig.description,
-  keywords: [
-    'best homeopathic doctor in Allahabad',
-    'homeopathy clinic in Prayagraj',
-    'homeopathic doctor near me Allahabad',
-    'online homeopathy consultation India',
-    'hair fall treatment in homeopathy',
-    'piles treatment without surgery',
-    'PCOS natural treatment India',
-    'kidney stone treatment without surgery',
-    'eczema and psoriasis homeopathy treatment',
-  ],
-  authors: [{ name: 'Dr Adnan Ahmad' }],
-  creator: 'Dr Adnan Ahmad',
-  publisher: 'Dr Adnan Ahmad Homeopathy Clinic',
+  applicationName: siteConfig.clinicName,
   robots: {
     index: true,
     follow: true,
-    googleBot: {
-      index: true,
-      follow: true,
-      'max-video-preview': -1,
-      'max-image-preview': 'large',
-      'max-snippet': -1,
-    },
+    googleBot: { index: true, follow: true, 'max-video-preview': -1, 'max-image-preview': 'large', 'max-snippet': -1 },
   },
   openGraph: {
     type: 'website',
     locale: 'en_IN',
-    url: siteConfig.url,
-    siteName: siteConfig.name,
+    siteName: siteConfig.clinicName,
     title: siteConfig.title,
     description: siteConfig.description,
-    images: [
-      {
-        url: `${siteConfig.url}/og-image.jpg`,
-        width: 1200,
-        height: 630,
-        alt: 'Dr Adnan Ahmad – Best Homeopathic Doctor in Allahabad',
-      },
-    ],
   },
   twitter: {
-    card: 'summary_large_image',
+    card: 'summary',
     title: siteConfig.title,
     description: siteConfig.description,
-    images: [`${siteConfig.url}/og-image.jpg`],
   },
-  alternates: {
-    canonical: siteConfig.url,
-  },
+  // Canonicals are set per page. A global canonical here would point every page without
+  // its own canonical at the homepage.
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
@@ -87,6 +59,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <Footer />
         <FloatingCTA />
         <EnquirySlider />
+        <ConversionTracker />
       </body>
     </html>
   );

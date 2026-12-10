@@ -4,11 +4,14 @@ import Link from 'next/link';
 import { CircleCheck as CheckCircle, CircleAlert as AlertCircle, Phone, MessageCircle, User, ChevronRight } from 'lucide-react';
 import { getDiseaseBySlug, getAllSlugs, getRelatedDiseases, diseases } from '@/lib/diseases';
 import { siteConfig } from '@/lib/site-config';
+import { telHref, waHref } from '@/lib/clinic';
 import { DISCLAIMER } from '@/lib/site-config';
 import CTASection from '@/components/CTASection';
 import LeadForm from '@/components/LeadForm';
 import FAQSection from '@/components/FAQSection';
 import { FAQSchema, BreadcrumbSchema } from '@/components/StructuredData';
+import { getDiseaseReview } from '@/lib/content/disease-review';
+import { STATUS_LABEL } from '@/lib/content';
 
 export async function generateStaticParams() {
   return getAllSlugs().map((slug) => ({ slug }));
@@ -18,20 +21,21 @@ export async function generateMetadata({ params }: { params: { slug: string } })
   const disease = getDiseaseBySlug(params.slug);
   if (!disease) return { title: 'Not Found' };
 
+  const review = getDiseaseReview(disease.slug);
   return {
     title: disease.metaTitle,
-    description: disease.metaDescription,
-    keywords: disease.keywords,
+    description: review.metaDescription || disease.metaDescription,
+    robots: review.indexable ? { index: true, follow: true } : { index: false, follow: true },
     openGraph: {
       title: disease.metaTitle,
-      description: disease.metaDescription,
+      description: review.metaDescription || disease.metaDescription,
       url: `${siteConfig.url}/${disease.slug}`,
       type: 'article',
     },
     twitter: {
       card: 'summary_large_image',
       title: disease.metaTitle,
-      description: disease.metaDescription,
+      description: review.metaDescription || disease.metaDescription,
     },
     alternates: {
       canonical: `${siteConfig.url}/${disease.slug}`,
@@ -44,7 +48,9 @@ export default function DiseasePage({ params }: { params: { slug: string } }) {
   if (!disease) notFound();
 
   const relatedDiseases = getRelatedDiseases(disease.relatedDiseases);
-  const waUrl = `https://wa.me/${siteConfig.whatsapp.replace(/\D/g, '')}?text=${encodeURIComponent(`Namaste Dr Adnan Ahmad ji, mujhe ${disease.name} ke liye homeopathic consultation chahiye.`)}`;
+  const review = getDiseaseReview(disease.slug);
+  const reviewed = review.status === 'published' || review.status === 'approved';
+  const waUrl = waHref(siteConfig.whatsappMessage);
 
   const breadcrumbs = [
     { name: 'Home', url: siteConfig.url },
@@ -54,7 +60,7 @@ export default function DiseasePage({ params }: { params: { slug: string } }) {
 
   return (
     <>
-      <FAQSchema faqs={disease.faqs} />
+      {reviewed && <FAQSchema faqs={disease.faqs} />}
       <BreadcrumbSchema items={breadcrumbs} />
 
       {/* Breadcrumb */}
@@ -69,6 +75,15 @@ export default function DiseasePage({ params }: { params: { slug: string } }) {
           </nav>
         </div>
       </div>
+
+      {!reviewed && (
+        <div className="bg-amber-50 border-b border-amber-200 text-amber-900 text-sm">
+          <div className="max-w-7xl mx-auto px-4 py-2.5">
+            {STATUS_LABEL[review.status]}: this page is being checked by a doctor for accuracy. It is general information only. Do not stop prescribed medicine, and seek urgent care for severe symptoms.{' '}
+            <Link href="/guides/when-to-seek-urgent-medical-care" className="underline font-medium">Warning signs</Link>
+          </div>
+        </div>
+      )}
 
       {/* Hero */}
       <section className="bg-gradient-to-br from-gray-900 to-green-900 text-white py-12 sm:py-16 px-4">
@@ -85,7 +100,7 @@ export default function DiseasePage({ params }: { params: { slug: string } }) {
                 <MessageCircle className="h-4 w-4" />
                 WhatsApp Consultation
               </a>
-              <a href={`tel:${siteConfig.phone}`} className="flex items-center gap-2 border-2 border-white/30 text-white px-5 py-3 rounded-xl font-bold hover:border-green-400 transition-colors">
+              <a href={telHref()} className="flex items-center gap-2 border-2 border-white/30 text-white px-5 py-3 rounded-xl font-bold hover:border-green-400 transition-colors">
                 <Phone className="h-4 w-4" />
                 Call Now
               </a>
@@ -165,26 +180,6 @@ export default function DiseasePage({ params }: { params: { slug: string } }) {
               </section>
             )}
 
-            {/* Patient Case */}
-            <section>
-              <h2 className="text-2xl font-bold text-gray-900 mb-4">Patient Success Story</h2>
-              <div className="bg-white border border-gray-200 rounded-xl p-6 shadow-sm">
-                <div className="flex items-center gap-3 mb-4">
-                  <div className="h-12 w-12 bg-green-100 rounded-full flex items-center justify-center">
-                    <User className="h-6 w-6 text-green-600" />
-                  </div>
-                  <div>
-                    <div className="font-bold text-gray-900">{disease.patientCase.name}</div>
-                    <div className="text-sm text-gray-500">Age {disease.patientCase.age} · {disease.patientCase.city}</div>
-                  </div>
-                </div>
-                <blockquote className="text-gray-700 leading-relaxed italic border-l-4 border-green-500 pl-4">
-                  "{disease.patientCase.story}"
-                </blockquote>
-                <p className="text-xs text-gray-400 mt-3">* Patient ka naam privacy ke liye partially changed hai. Results individual vary kar sakte hain.</p>
-              </div>
-            </section>
-
             {/* FAQ */}
             <FAQSection faqs={disease.faqs} title={`${disease.name} Frequently Asked Questions`} />
 
@@ -215,27 +210,16 @@ export default function DiseasePage({ params }: { params: { slug: string } }) {
                       <div className="text-xs text-green-200">Click to start chat</div>
                     </div>
                   </a>
-                  <a href={`tel:${siteConfig.phone}`} className="flex items-center gap-3 border border-gray-700 rounded-lg px-4 py-3 hover:border-green-600 transition-colors">
+                  <a href={telHref()} className="flex items-center gap-3 border border-gray-700 rounded-lg px-4 py-3 hover:border-green-600 transition-colors">
                     <Phone className="h-5 w-5" />
                     <div>
                       <div className="font-semibold text-sm">{siteConfig.phone}</div>
-                      <div className="text-xs text-gray-400">Mon–Sat: 10 AM–7 PM</div>
+                      <div className="text-xs text-gray-400">{siteConfig.openingHours || 'Call or message for timings'}</div>
                     </div>
                   </a>
                 </div>
               </div>
 
-              {/* Keywords / Long-tail */}
-              <div className="mt-4 bg-gray-50 border border-gray-200 rounded-xl p-4">
-                <h3 className="font-bold text-gray-900 text-sm mb-3">Related Searches</h3>
-                <div className="flex flex-wrap gap-1.5">
-                  {disease.keywords.map((kw) => (
-                    <span key={kw} className="text-xs bg-white border border-gray-200 text-gray-600 px-2 py-1 rounded">
-                      {kw}
-                    </span>
-                  ))}
-                </div>
-              </div>
             </div>
           </div>
         </div>
@@ -260,8 +244,8 @@ export default function DiseasePage({ params }: { params: { slug: string } }) {
       {/* CTA Banner */}
       <CTASection
         variant="banner"
-        title={`$Book a {disease.name} Consultation`}
-        subtitle="Dr Adnan Ahmad se personalized homeopathic consultation lein. Online + Offline available."
+        title={`Ask About a ${disease.name} Consultation`}
+        subtitle="Appointment availability ke liye clinic se sampark karein. Apni reports aur dawaiyon ki list saath layein."
       />
     </>
   );

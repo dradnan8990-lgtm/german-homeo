@@ -5,6 +5,7 @@ import { usePathname } from 'next/navigation';
 import { useEffect, useRef, useState } from 'react';
 import { Phone, Menu, X, MessageCircle, ChevronDown, ArrowRight } from 'lucide-react';
 import { siteConfig } from '@/lib/site-config';
+import { telHref, waHref, hasVerifiedWhatsapp } from '@/lib/clinic';
 import { cn } from '@/lib/utils';
 
 const navLinks = [
@@ -16,13 +17,13 @@ const navLinks = [
       { label: 'Hair Fall', href: '/hair-fall-homeopathy-treatment-allahabad' },
       { label: 'Piles', href: '/piles-treatment-homeopathy-allahabad' },
       { label: 'Skin Disease', href: '/skin-disease-eczema-psoriasis-homeopathy-treatment' },
-      { label: 'Kidney Stone', href: '/kidney-stone-homeopathy-treatment' },
-      { label: 'PCOS & Thyroid', href: '/pcos-thyroid-homeopathy-treatment' },
-      { label: 'All Diseases', href: '/diseases' },
+      { label: 'Acne', href: '/acne-homeopathy-treatment' },
+      { label: 'Migraine', href: '/migraine-headache-homeopathy-treatment' },
+      { label: 'All Health Topics', href: '/diseases' },
     ],
   },
+  { label: 'Guides', href: '/guides' },
   { label: 'Blog', href: '/blog' },
-  { label: 'Videos', href: '/videos' },
   { label: 'About', href: '/about' },
   { label: 'Contact', href: '/contact' },
 ];
@@ -63,13 +64,13 @@ export default function Header() {
     });
   }
 
-  const whatsappUrl = `https://wa.me/${siteConfig.whatsapp.replace(/\D/g, '')}?text=${encodeURIComponent(siteConfig.whatsappMessage)}`;
+  const whatsappUrl = waHref(siteConfig.whatsappMessage);
 
   return (
     <header className="sticky top-0 z-50 border-b border-gray-200 bg-white/95 shadow-sm backdrop-blur">
       <div className="bg-green-700 px-4 py-1.5 text-xs text-white">
         <div className="mx-auto flex max-w-7xl items-center justify-between gap-4">
-          <span className="hidden sm:inline">Online + Offline Consultation Available | India & International</span>
+          <span className="hidden sm:inline">German Homoeopathic Clinic · Prayagraj (Allahabad)</span>
           <div className="ml-auto flex items-center gap-4">
             <a
               href={whatsappUrl}
@@ -78,10 +79,10 @@ export default function Header() {
               rel="noopener noreferrer"
             >
               <MessageCircle className="h-3 w-3" aria-hidden="true" />
-              WhatsApp Now
+              {hasVerifiedWhatsapp() ? 'WhatsApp Now' : 'Send Enquiry'}
             </a>
             <a
-              href={`tel:${siteConfig.phone}`}
+              href={telHref()}
               className="flex items-center gap-1 transition-colors hover:text-green-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-green-700"
             >
               <Phone className="h-3 w-3" aria-hidden="true" />
@@ -97,7 +98,7 @@ export default function Header() {
           className="flex flex-col leading-tight rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-green-600 focus-visible:ring-offset-2"
         >
           <span className="text-lg font-bold text-gray-900">Dr Adnan Ahmad</span>
-          <span className="text-xs font-medium text-green-700">{siteConfig.doctorDegree} | Allahabad</span>
+          <span className="text-xs font-medium text-green-700">{siteConfig.doctorDegree ? `${siteConfig.doctorDegree} · ` : ''}{siteConfig.clinicName}</span>
         </Link>
 
         <nav aria-label="Primary navigation" className="hidden items-center gap-1 lg:flex">

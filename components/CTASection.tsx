@@ -3,6 +3,7 @@
 import Link from 'next/link';
 import { Phone, MessageCircle, Calendar } from 'lucide-react';
 import { siteConfig } from '@/lib/site-config';
+import { telHref, waHref } from '@/lib/clinic';
 
 interface CTASectionProps {
   title?: string;
@@ -12,10 +13,10 @@ interface CTASectionProps {
 
 export default function CTASection({
   title = 'Aaj Hi Consultation Lein',
-  subtitle = 'Online + Offline available. India aur International patients ke liye. Free first consultation ke liye call karein.',
+  subtitle = 'Appointment availability ke liye clinic se sampark karein. Apni reports aur dawaiyon ki list saath layein.',
   variant = 'default',
 }: CTASectionProps) {
-  const waUrl = `https://wa.me/${siteConfig.whatsapp.replace(/\D/g, '')}?text=${encodeURIComponent(siteConfig.whatsappMessage)}`;
+  const waUrl = waHref(siteConfig.whatsappMessage);
 
   if (variant === 'compact') {
     return (
@@ -33,7 +34,7 @@ export default function CTASection({
             WhatsApp
           </a>
           <a
-            href={`tel:${siteConfig.phone}`}
+            href={telHref()}
             className="flex items-center gap-2 bg-gray-900 text-white px-4 py-2 rounded-lg text-sm font-medium hover:bg-gray-800 transition-colors"
           >
             <Phone className="h-4 w-4" />
@@ -68,7 +69,7 @@ export default function CTASection({
               WhatsApp Consultation
             </a>
             <a
-              href={`tel:${siteConfig.phone}`}
+              href={telHref()}
               className="flex items-center gap-2 border-2 border-white text-white px-6 py-3 rounded-lg font-bold hover:bg-white hover:text-green-700 transition-colors"
             >
               <Phone className="h-5 w-5" />
@@ -95,7 +96,7 @@ export default function CTASection({
           WhatsApp Pe Message Karein
         </a>
         <a
-          href={`tel:${siteConfig.phone}`}
+          href={telHref()}
           className="flex items-center justify-center gap-2 border-2 border-white text-white px-6 py-3.5 rounded-xl font-bold text-base hover:bg-green-600 transition-colors"
         >
           <Phone className="h-5 w-5" />
@@ -110,7 +111,7 @@ export default function CTASection({
         </Link>
       </div>
       <p className="text-green-200 text-xs mt-4">
-        Mon–Sat: 10 AM – 7 PM | Online consultation available 24x7 via form
+        {siteConfig.openingHours || 'Clinic timings will be updated after verification'} | Form requests are answered during clinic hours
       </p>
     </section>
   );

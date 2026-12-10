@@ -1,6 +1,7 @@
 import Link from 'next/link';
-import { Phone, MessageCircle, MapPin, Clock, Instagram, Youtube, Facebook } from 'lucide-react';
+import { Phone, MessageCircle, MapPin, Clock, Instagram } from 'lucide-react';
 import { siteConfig, DISCLAIMER } from '@/lib/site-config';
+import { telHref, waHref } from '@/lib/clinic';
 import { diseases } from '@/lib/diseases';
 
 export default function Footer() {
@@ -14,9 +15,8 @@ export default function Footer() {
         <div>
           <h3 className="text-white font-bold text-lg mb-4">Dr Adnan Ahmad</h3>
           <p className="text-sm leading-relaxed mb-4">
-            {siteConfig.doctorDegree}<br />
-            {siteConfig.experience} Experience<br />
-            {siteConfig.patientsServed} Patients Treated
+            {siteConfig.clinicName}<br />
+            Homeopathic consultation in Prayagraj (Allahabad)
           </p>
           <div className="space-y-2 text-sm">
             <div className="flex items-start gap-2">
@@ -25,31 +25,27 @@ export default function Footer() {
             </div>
             <div className="flex items-center gap-2">
               <Clock className="h-4 w-4 text-green-400 shrink-0" />
-              <span>{siteConfig.openingHours}</span>
+              <span>{siteConfig.openingHours || 'Timings: please call or message the clinic'}</span>
             </div>
             <div className="flex items-center gap-2">
               <Phone className="h-4 w-4 text-green-400 shrink-0" />
-              <a href={`tel:${siteConfig.phone}`} className="hover:text-green-400 transition-colors">
+              <a href={telHref()} className="hover:text-green-400 transition-colors">
                 {siteConfig.phone}
               </a>
             </div>
           </div>
-          <div className="flex gap-3 mt-4">
-            <a href={siteConfig.socialLinks.instagram} target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-green-400 transition-colors">
-              <Instagram className="h-5 w-5" />
-            </a>
-            <a href={siteConfig.socialLinks.youtube} target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-green-400 transition-colors">
-              <Youtube className="h-5 w-5" />
-            </a>
-            <a href={siteConfig.socialLinks.facebook} target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-green-400 transition-colors">
-              <Facebook className="h-5 w-5" />
-            </a>
-          </div>
+          {siteConfig.socialLinks.instagram && (
+            <div className="flex gap-3 mt-4">
+              <a href={siteConfig.socialLinks.instagram} target="_blank" rel="noopener noreferrer" aria-label="Instagram" className="text-gray-400 hover:text-green-400 transition-colors">
+                <Instagram className="h-5 w-5" />
+              </a>
+            </div>
+          )}
         </div>
 
         {/* Conditions */}
         <div>
-          <h3 className="text-white font-bold mb-4">Conditions Treated</h3>
+          <h3 className="text-white font-bold mb-4">Health Topics</h3>
           <ul className="space-y-1.5 text-sm">
             {featuredDiseases.map((d) => (
               <li key={d.slug}>
@@ -79,16 +75,20 @@ export default function Footer() {
             <li><Link href="/contact" className="hover:text-green-400 transition-colors">Contact Us</Link></li>
             <li><Link href="/privacy-policy" className="hover:text-green-400 transition-colors">Privacy Policy</Link></li>
             <li><Link href="/terms" className="hover:text-green-400 transition-colors">Terms of Use</Link></li>
+            <li><Link href="/guides" className="hover:text-green-400 transition-colors">Patient Guides</Link></li>
+            <li><Link href="/clinic-locations" className="hover:text-green-400 transition-colors">Clinic Locations</Link></li>
+            <li><Link href="/policies/medical-disclaimer" className="hover:text-green-400 transition-colors">Medical Disclaimer</Link></li>
+            <li><Link href="/policies/editorial-policy" className="hover:text-green-400 transition-colors">Editorial Policy</Link></li>
           </ul>
         </div>
 
         {/* Contact CTA */}
         <div>
           <h3 className="text-white font-bold mb-4">Consultation Book Karein</h3>
-          <p className="text-sm mb-4">Online + Offline dono available hai. India + International patients ke liye.</p>
+          <p className="text-sm mb-4">Appointment availability ke liye call, WhatsApp ya form ka use karein.</p>
           <div className="space-y-3">
             <a
-              href={`https://wa.me/${siteConfig.whatsapp.replace(/\D/g, '')}?text=${encodeURIComponent(siteConfig.whatsappMessage)}`}
+              href={waHref(siteConfig.whatsappMessage)}
               className="flex items-center gap-2 bg-green-600 text-white px-4 py-3 rounded-lg text-sm font-medium hover:bg-green-700 transition-colors w-full justify-center"
               target="_blank"
               rel="noopener noreferrer"
@@ -97,7 +97,7 @@ export default function Footer() {
               WhatsApp Consultation
             </a>
             <a
-              href={`tel:${siteConfig.phone}`}
+              href={telHref()}
               className="flex items-center gap-2 border border-gray-600 text-white px-4 py-3 rounded-lg text-sm font-medium hover:border-green-500 hover:text-green-400 transition-colors w-full justify-center"
             >
               <Phone className="h-4 w-4" />
@@ -123,7 +123,7 @@ export default function Footer() {
       {/* Copyright */}
       <div className="border-t border-gray-800">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 py-3 flex flex-col sm:flex-row items-center justify-between gap-2">
-          <p className="text-xs text-gray-600">© {new Date().getFullYear()} Dr Adnan Ahmad. All rights reserved.</p>
+          <p className="text-xs text-gray-600">© {new Date().getFullYear()} {siteConfig.clinicName}. All rights reserved.</p>
           <p className="text-xs text-gray-600">Allahabad (Prayagraj), Uttar Pradesh, India</p>
         </div>
       </div>

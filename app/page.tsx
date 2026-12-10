@@ -3,37 +3,36 @@ import { CheckCircle, Star, Phone, MessageCircle, ArrowRight, Shield, Award, Use
 import { diseases } from '@/lib/diseases';
 import { blogPosts } from '@/lib/blog-data';
 import { siteConfig } from '@/lib/site-config';
+import { telHref, waHref } from '@/lib/clinic';
 import CTASection from '@/components/CTASection';
 import Orbit3D from '@/components/Orbit3D';
 import { EnquirySliderButton } from '@/components/EnquirySliderButton';
+import type { Metadata } from 'next';
+
+export const metadata: Metadata = {
+  alternates: { canonical: siteConfig.url },
+};
 
 const stats = [
-  { icon: Users, label: 'Patients Treated', value: siteConfig.patientsServed },
-  { icon: Award, label: 'Years Experience', value: siteConfig.experience },
-  { icon: Star, label: 'Google Rating', value: siteConfig.googleRating },
-  { icon: Clock, label: 'Avg Wait Time', value: '< 30 min' },
+  { icon: Users, label: 'Clinic', value: 'Prayagraj' },
+  { icon: Award, label: 'Consultation', value: 'Personal' },
+  { icon: Shield, label: 'Your details', value: 'Private' },
+  { icon: Clock, label: 'Visit type', value: 'In clinic' },
 ];
 
 const conditions = diseases.slice(0, 12).map((d) => ({ name: d.name, slug: d.slug }));
 
-const testimonials = [
-  { name: 'Priya Sharma', city: 'Allahabad', rating: 5, text: 'I asked Dr Adnan Ahmad about hair fall four months ago. He listened to my concerns and explained the care plan clearly.', condition: 'Hair Fall' },
-  { name: 'Ramesh Kumar', city: 'Prayagraj', rating: 5, text: 'I was worried about piles and surgery. The consultation helped me understand my options and the next steps.', condition: 'Piles' },
-  { name: 'Anjali Singh', city: 'Allahabad', rating: 5, text: 'I had questions about PCOS and irregular periods. Dr Adnan Ahmad gave me time to explain my health history.', condition: 'PCOS' },
-  { name: 'Suresh Pandey', city: 'Lucknow', rating: 5, text: 'The online consultation was easy to attend from Lucknow. I received clear guidance for my kidney stone concern.', condition: 'Kidney Stone' },
-];
-
 const whyChoose = [
   { title: 'Personal Care Plan', desc: 'We listen to your symptoms, history, and daily life before suggesting a care plan.' },
   { title: 'Guided and Careful Support', desc: 'Your doctor explains the care plan clearly and helps you understand the next step.' },
-  { title: 'Online and Clinic Visits', desc: 'Patients in India and other countries can ask about online consultation or clinic visits.' },
+  { title: 'Clinic Visits in Prayagraj', desc: 'Ask the clinic about appointment availability. Online consultation details will be shared once confirmed.' },
   { title: 'Care for Your Needs', desc: 'Every patient is different. Your questions and health history guide the consultation.' },
-  { title: 'Trusted by Patients', desc: `${siteConfig.patientsServed} patients cared for and a ${siteConfig.googleRating}-star Google rating.` },
+  { title: 'Honest Information', desc: 'We explain what homeopathy can and cannot do, and when you should see another doctor or go to hospital.' },
   { title: 'Clear Treatment Information', desc: 'Ask about the consultation process, expected follow-up, and available care options.' },
 ];
 
 export default function HomePage() {
-  const waUrl = `https://wa.me/${siteConfig.whatsapp.replace(/\D/g, '')}?text=${encodeURIComponent(siteConfig.whatsappMessage)}`;
+  const waUrl = waHref(siteConfig.whatsappMessage);
 
   return (
     <>
@@ -43,18 +42,18 @@ export default function HomePage() {
           <div>
             <div className="inline-flex items-center gap-2 bg-green-700/40 border border-green-600/40 rounded-full px-4 py-1.5 text-sm text-green-300 mb-6">
               <Star className="h-4 w-4 fill-green-400 text-green-400" />
-              {siteConfig.googleRating} Star Rating | {siteConfig.reviewCount} Reviews
+              {siteConfig.clinicName} · Prayagraj (Allahabad)
             </div>
             <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold leading-tight mb-4">
-              Best Homeopathic Doctor in{' '}
-              <span className="text-green-400">Allahabad</span>
+              Homeopathic Doctor in{' '}
+              <span className="text-green-400">Prayagraj (Allahabad)</span>
             </h1>
-            <p className="text-xl text-gray-300 mb-2 font-medium">Dr Adnan Ahmad – {siteConfig.doctorDegree}</p>
+            <p className="text-xl text-gray-300 mb-2 font-medium">Dr Adnan Ahmad{siteConfig.doctorDegree ? ` – ${siteConfig.doctorDegree}` : ''}</p>
             <p className="text-gray-400 mb-6 leading-relaxed">
-              With {siteConfig.experience} of experience, Dr Adnan Ahmad offers homeopathy care for 50+ health conditions. Online homeopathy consultation is available across India and for international patients.
+              Dr Adnan Ahmad sees patients at {siteConfig.clinicName} in Prayagraj. A consultation starts with listening to your symptoms, health history and current medicines. We also tell you clearly when you need a medical test, a specialist or urgent hospital care.
             </p>
             <div className="flex flex-wrap gap-2 mb-8">
-              {['Hair Fall', 'Piles', 'Skin Disease', 'PCOS', 'Kidney Stone', '+45 more'].map((tag) => (
+              {['Skin & Hair', 'Digestive Health', 'Allergies', "Women's Health", 'Child Health'].map((tag) => (
                 <span key={tag} className="bg-white/10 border border-white/20 rounded-full px-3 py-1 text-sm text-gray-300">
                   {tag}
                 </span>
@@ -66,7 +65,7 @@ export default function HomePage() {
                 WhatsApp Consultation
               </a>
               <EnquirySliderButton />
-              <a href={`tel:${siteConfig.phone}`} className="flex items-center justify-center gap-2 border-2 border-white/30 text-white px-6 py-4 rounded-xl font-bold hover:border-green-400 hover:text-green-400 transition-colors">
+              <a href={telHref()} className="flex items-center justify-center gap-2 border-2 border-white/30 text-white px-6 py-4 rounded-xl font-bold hover:border-green-400 hover:text-green-400 transition-colors">
                 <Phone className="h-5 w-5" />
                 {siteConfig.phone}
               </a>
@@ -95,7 +94,7 @@ export default function HomePage() {
       <section className="py-16 px-4 bg-gray-50">
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-10">
-            <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-3">Homeopathy Care for 50+ Health Conditions</h2>
+            <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-3">Health Topics and Conditions</h2>
             <p className="text-gray-600 max-w-2xl mx-auto">Learn about symptoms, common causes, homeopathy care, and questions for each condition. Choose the right page for your health concern.</p>
           </div>
           <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3">
@@ -113,7 +112,7 @@ export default function HomePage() {
           </div>
           <div className="text-center mt-8">
             <Link href="/diseases" className="inline-flex items-center gap-2 bg-gray-900 text-white px-6 py-3 rounded-xl font-semibold hover:bg-gray-800 transition-colors">
-              View All 50+ Conditions
+              View All Health Topics
               <ArrowRight className="h-4 w-4" />
             </Link>
           </div>
@@ -126,21 +125,21 @@ export default function HomePage() {
           <div>
             <img
               src="https://images.pexels.com/photos/4989166/pexels-photo-4989166.jpeg?auto=compress&cs=tinysrgb&w=800"
-              alt="Dr Adnan Ahmad – Homeopathic Doctor Allahabad"
+              alt="Illustrative stock photo of a doctor consultation (not a photo of Dr Adnan Ahmad)"
               className="rounded-2xl w-full object-cover aspect-[4/3]"
             />
           </div>
           <div>
             <div className="text-sm font-semibold text-green-700 uppercase tracking-wide mb-2">About the Doctor</div>
-            <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-4">Dr Adnan Ahmad – {siteConfig.doctorDegree}</h2>
+            <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-4">Dr Adnan Ahmad{siteConfig.doctorDegree ? ` – ${siteConfig.doctorDegree}` : ''}</h2>
             <p className="text-gray-600 leading-relaxed mb-4">
-              Dr Adnan Ahmad is a homeopathic doctor in Allahabad (Prayagraj) with {siteConfig.experience} of clinical experience. He has cared for more than {siteConfig.patientsServed} patients.
+              Dr Adnan Ahmad is a homeopathic doctor at {siteConfig.clinicName} in Prayagraj (Allahabad). His qualification and registration details are shown on the About page once verified.
             </p>
             <p className="text-gray-600 leading-relaxed mb-6">
-              He meets patients with chronic health concerns, hormonal concerns, autoimmune conditions, and child health questions. His approach is calm, personal, and easy to understand.
+              Homeopathy is not a substitute for emergency care or for treatment of serious illness. Keep taking any medicine prescribed by your doctor, and bring your reports and prescriptions to the consultation.
             </p>
             <ul className="space-y-2 mb-6">
-              {[`${siteConfig.experience} Clinical Experience`, 'Online + Offline Consultation', 'India + International Patients', 'Child-friendly Treatment', 'Confidential Consultation'].map((item) => (
+              {['Detailed first consultation', 'Bring your reports and medicine list', 'Clear advice on when to see another doctor', 'Confidential consultation'].map((item) => (
                 <li key={item} className="flex items-center gap-2 text-sm text-gray-700">
                   <CheckCircle className="h-4 w-4 text-green-600 shrink-0" />
                   {item}
@@ -173,32 +172,6 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Testimonials */}
-      <section className="py-16 px-4">
-        <div className="max-w-7xl mx-auto">
-          <div className="text-center mb-10">
-            <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-3">What Our Patients Say</h2>
-            <p className="text-gray-600">Stories from patients who chose personal homeopathy care</p>
-          </div>
-          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
-            {testimonials.map((t) => (
-              <div key={t.name} className="bg-white border border-gray-200 rounded-xl p-5 shadow-sm">
-                <div className="flex gap-0.5 mb-3">
-                  {Array(t.rating).fill(0).map((_, i) => (
-                    <Star key={i} className="h-4 w-4 fill-amber-400 text-amber-400" />
-                  ))}
-                </div>
-                <p className="text-gray-700 text-sm leading-relaxed mb-4 italic">"{t.text}"</p>
-                <div className="border-t border-gray-100 pt-3">
-                  <div className="font-semibold text-gray-900 text-sm">{t.name}</div>
-                  <div className="text-xs text-gray-500">{t.city} · {t.condition}</div>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
       {/* How it works */}
       <section className="py-16 px-4 bg-gray-50">
         <div className="max-w-4xl mx-auto text-center">
@@ -208,7 +181,7 @@ export default function HomePage() {
             {[
               { step: '01', title: 'Tell Us Your Concern', desc: 'Send a message, call, or fill in the form. Tell us what health problem you need help with.' },
               { step: '02', title: 'Talk to the Doctor', desc: 'Dr Adnan Ahmad will ask about your symptoms, health history, and daily routine.' },
-              { step: '03', title: 'Follow Your Care Plan', desc: 'Get personal guidance, medicine advice, and follow-up support based on your case.' },
+              { step: '03', title: 'Follow Your Care Plan', desc: 'Get personal guidance and follow-up. Keep your regular doctor informed about any treatment you take.' },
             ].map((item) => (
               <div key={item.step} className="bg-white border border-gray-200 rounded-xl p-6 relative overflow-hidden">
                 <div className="text-5xl font-bold text-green-50 absolute top-2 right-3 select-none">{item.step}</div>

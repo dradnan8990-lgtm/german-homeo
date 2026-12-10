@@ -2,6 +2,10 @@
 
 import { useState } from 'react';
 import { Send, CircleCheck as CheckCircle, Loader as Loader2 } from 'lucide-react';
+import ConsentCheckbox from '@/components/ConsentCheckbox';
+import { getAttribution } from '@/lib/attribution';
+import { track } from '@/lib/track';
+import { clinic } from '@/lib/clinic';
 
 const problems = [
   'Hair Fall',
@@ -23,8 +27,11 @@ export default function ConsultationForm() {
     problem: problems[0],
     message: '',
     preferred_date: '',
-    consultation_type: 'online',
+    consultation_type: 'offline',
+    preferred_branch: '',
+    preferred_language: 'hi',
   });
+  const [consent, setConsent] = useState(false);
   const [loading, setLoading] = useState(false);
   const [success, setSuccess] = useState(false);
   const [error, setError] = useState('');
@@ -38,10 +45,11 @@ export default function ConsultationForm() {
       const res = await fetch('/api/consultation', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(form),
+        body: JSON.stringify({ ...form, ...getAttribution(), consent, page_url: window.location.pathname }),
       });
 
       if (res.ok) {
+        track('appointment_request_submit', { consultation_type: form.consultation_type });
         setSuccess(true);
       } else {
         setError('Kuch problem hui. Please call karein ya WhatsApp karein.');
@@ -109,8 +117,8 @@ export default function ConsultationForm() {
           <label className="block text-sm font-medium text-gray-700 mb-1">Consultation Type *</label>
           <div className="flex gap-4">
             {[
-              { value: 'online', label: 'Online (Video/Phone)' },
-              { value: 'offline', label: 'Offline (Clinic Visit)' },
+              { value: 'offline', label: 'Clinic Visit' },
+              { value: 'online', label: 'Online (if available)' },
             ].map((opt) => (
               <label key={opt.value} className="flex items-center gap-2 text-sm text-gray-700 cursor-pointer">
                 <input
@@ -161,7 +169,38 @@ export default function ConsultationForm() {
           />
         </div>
 
-        {error && <p className="text-red-500 text-sm">{error}</p>}
+        <div className="grid sm:grid-cols-2 gap-4">
+          <div>
+            <label htmlFor="preferred_branch" className="block text-sm font-medium text-gray-700 mb-1">Preferred clinic</label>
+            <select
+              id="preferred_branch"
+              value={form.preferred_branch}
+              onChange={(e) => { setForm({ ...form, preferred_branch: e.target.value }); track('branch_select'); }}
+              className="w-full px-3 py-2.5 border border-gray-300 rounded-lg text-sm bg-white focus:outline-none focus:ring-2 focus:ring-green-500"
+            >
+              <option value="">No preference / please advise</option>
+              {clinic.branches.map((b) => (
+                <option key={b.id} value={b.id}>{b.locality}</option>
+              ))}
+            </select>
+          </div>
+          <div>
+            <label htmlFor="preferred_language" className="block text-sm font-medium text-gray-700 mb-1">Preferred language</label>
+            <select
+              id="preferred_language"
+              value={form.preferred_language}
+              onChange={(e) => setForm({ ...form, preferred_language: e.target.value })}
+              className="w-full px-3 py-2.5 border border-gray-300 rounded-lg text-sm bg-white focus:outline-none focus:ring-2 focus:ring-green-500"
+            >
+              <option value="hi">Hindi</option>
+              <option value="en">English</option>
+              <option value="ur">Urdu</option>
+            </select>
+          </div>
+        </div>
+
+        <ConsentCheckbox id="consent-consultation" checked={consent} onChange={setConsent} />
+        {error && <p className="text-red-600 text-sm" role="alert">{error}</p>}
 
         <button
           type="submit"
@@ -181,7 +220,7 @@ export default function ConsultationForm() {
           )}
         </button>
         <p className="text-xs text-gray-400 text-center">
-          Aapki information completely confidential rahegi.
+          Aapki jaankari sirf appointment ke liye use hogi.
         </p>
       </form>
     </div>

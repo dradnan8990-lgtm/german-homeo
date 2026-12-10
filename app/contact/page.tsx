@@ -1,6 +1,8 @@
+import Link from 'next/link';
 import type { Metadata } from 'next';
 import { Phone, MessageCircle, MapPin, Clock, Mail } from 'lucide-react';
 import { siteConfig } from '@/lib/site-config';
+import { telHref, waHref } from '@/lib/clinic';
 import LeadForm from '@/components/LeadForm';
 import CTASection from '@/components/CTASection';
 
@@ -12,7 +14,7 @@ export const metadata: Metadata = {
 };
 
 export default function ContactPage() {
-  const waUrl = `https://wa.me/${siteConfig.whatsapp.replace(/\D/g, '')}?text=${encodeURIComponent(siteConfig.whatsappMessage)}`;
+  const waUrl = waHref(siteConfig.whatsappMessage);
 
   return (
     <>
@@ -30,7 +32,7 @@ export default function ContactPage() {
           {/* Contact details */}
           <div className="space-y-4">
             <a
-              href={`tel:${siteConfig.phone}`}
+              href={telHref()}
               className="flex items-start gap-4 bg-white border border-gray-200 rounded-xl p-5 hover:border-green-400 transition-colors"
             >
               <div className="h-11 w-11 bg-green-100 rounded-full flex items-center justify-center shrink-0">
@@ -39,7 +41,7 @@ export default function ContactPage() {
               <div>
                 <div className="font-bold text-gray-900">Call the Clinic</div>
                 <div className="text-gray-600 text-sm">{siteConfig.phone}</div>
-                <div className="text-xs text-gray-400 mt-1">{siteConfig.openingHours}</div>
+                <div className="text-xs text-gray-400 mt-1">{siteConfig.openingHours || 'Timings will be listed after verification'}</div>
               </div>
             </a>
 
@@ -54,8 +56,8 @@ export default function ContactPage() {
               </div>
               <div>
                 <div className="font-bold text-gray-900">WhatsApp Consultation</div>
-                <div className="text-gray-600 text-sm">Instant chat – fastest reply</div>
-                <div className="text-xs text-gray-400 mt-1">Available 24x7 for messages</div>
+                <div className="text-gray-600 text-sm">Send a message to the clinic</div>
+                <div className="text-xs text-gray-400 mt-1">Replies during clinic hours</div>
               </div>
             </a>
 
@@ -66,10 +68,11 @@ export default function ContactPage() {
               <div>
                 <div className="font-bold text-gray-900">Clinic Address</div>
                 <div className="text-gray-600 text-sm">{siteConfig.clinicName}</div>
-                <div className="text-xs text-gray-400 mt-1">{siteConfig.address} – {siteConfig.pincode}</div>
+                <div className="text-xs text-gray-400 mt-1">{siteConfig.address} · <Link href="/clinic-locations" className="underline">Branch locations</Link></div>
               </div>
             </div>
 
+            {siteConfig.email && (
             <div className="flex items-start gap-4 bg-white border border-gray-200 rounded-xl p-5">
               <div className="h-11 w-11 bg-green-100 rounded-full flex items-center justify-center shrink-0">
                 <Mail className="h-5 w-5 text-green-600" />
@@ -79,6 +82,7 @@ export default function ContactPage() {
                 <div className="text-gray-600 text-sm">{siteConfig.email}</div>
               </div>
             </div>
+            )}
 
             <div className="flex items-start gap-4 bg-gray-50 border border-gray-200 rounded-xl p-5">
               <div className="h-11 w-11 bg-white border border-gray-200 rounded-full flex items-center justify-center shrink-0">
@@ -86,8 +90,8 @@ export default function ContactPage() {
               </div>
               <div>
                 <div className="font-bold text-gray-900">Timing</div>
-                <div className="text-gray-600 text-sm">{siteConfig.openingHours}</div>
-                <div className="text-xs text-gray-400 mt-1">Online form submissions – 24x7</div>
+                <div className="text-gray-600 text-sm">{siteConfig.openingHours || 'Please call or message the clinic for current timings'}</div>
+                <div className="text-xs text-gray-400 mt-1">Answered during clinic hours</div>
               </div>
             </div>
           </div>
@@ -96,7 +100,7 @@ export default function ContactPage() {
           <div>
             <LeadForm
               title="Online Contact Form"
-              subtitle="Tell us about your health concern. Dr Adnan Ahmad will contact you."
+              subtitle="Leave your name and number. The clinic will call you back during clinic hours."
             />
           </div>
         </div>

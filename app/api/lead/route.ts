@@ -1,5 +1,6 @@
 import { NextResponse } from 'next/server';
 import { supabase } from '@/lib/supabase';
+import { attributionFields, isMissingColumnError } from '@/lib/lead-fields';
 
 export async function POST(req: Request) {
   try {
@@ -15,15 +16,15 @@ export async function POST(req: Request) {
     if (!name || !phone) {
       return NextResponse.json({ error: 'Name and phone are required.' }, { status: 400 });
     }
+    if (body.consent !== true) {
+      return NextResponse.json({ error: 'Please tick the consent box so the clinic can contact you.' }, { status: 400 });
+    }
 
-    const { error } = await supabase.from('leads').insert({
-      name,
-      phone,
-      problem,
-      source,
-      page_url: pageUrl,
-      lead_type: leadType,
-    });
+    const legacy = { name, phone, problem, source, page_url: pageUrl, lead_type: leadType };
+    let { error } = await supabase.from('leads').insert({ ...legacy, ...attributionFields(body), status: 'new' });
+    if (isMissingColumnError(error)) {
+      ({ error } = await supabase.from('leads').insert(legacy));
+    }
 
     if (error) {
       return NextResponse.json({ error: 'Failed to save lead.' }, { status: 500 });

@@ -1,5 +1,6 @@
 import { NextResponse } from 'next/server';
 import { supabase } from '@/lib/supabase';
+import { attributionFields, isMissingColumnError } from '@/lib/lead-fields';
 
 export async function POST(req: Request) {
   try {
@@ -17,15 +18,21 @@ export async function POST(req: Request) {
       return NextResponse.json({ error: 'Name and phone are required.' }, { status: 400 });
     }
 
-    const { error } = await supabase.from('consultations').insert({
-      name,
-      phone,
-      email,
-      problem,
-      preferred_date: preferredDate,
-      consultation_type: consultationType,
-      message,
-    });
+    if (body.consent !== true) {
+      return NextResponse.json({ error: 'Please tick the consent box so the clinic can contact you.' }, { status: 400 });
+    }
+
+    const legacy = { name, phone, email, problem, preferred_date: preferredDate, consultation_type: consultationType, message };
+    const extra = {
+      ...attributionFields(body),
+      preferred_branch: typeof body.preferred_branch === 'string' ? body.preferred_branch.slice(0, 40) : '',
+      preferred_language: typeof body.preferred_language === 'string' ? body.preferred_language.slice(0, 10) : '',
+      page_url: typeof body.page_url === 'string' ? body.page_url.slice(0, 300) : '',
+    };
+    let { error } = await supabase.from('consultations').insert({ ...legacy, ...extra });
+    if (isMissingColumnError(error)) {
+      ({ error } = await supabase.from('consultations').insert(legacy));
+    }
 
     if (error) {
       return NextResponse.json({ error: 'Failed to save booking.' }, { status: 500 });

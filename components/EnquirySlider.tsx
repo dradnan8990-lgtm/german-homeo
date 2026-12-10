@@ -3,13 +3,18 @@
 import { useState, useEffect, useRef } from 'react';
 import { usePathname } from 'next/navigation';
 import { siteConfig } from '@/lib/site-config';
+import { telHref, waHref } from '@/lib/clinic';
+import ConsentCheckbox from '@/components/ConsentCheckbox';
+import { getAttribution } from '@/lib/attribution';
+import { track } from '@/lib/track';
 import { Send, CircleCheck as CheckCircle, Loader as Loader2, X, ChevronLeft, Video, MessageCircle, CalendarCheck } from 'lucide-react';
 
 export default function EnquirySlider() {
   const pathname = usePathname();
-  const whatsappUrl = `https://wa.me/${siteConfig.whatsapp.replace(/\D/g, '')}?text=${encodeURIComponent(siteConfig.whatsappMessage)}`;
+  const whatsappUrl = waHref(siteConfig.whatsappMessage);
   const [open, setOpen] = useState(false);
   const [form, setForm] = useState({ name: '', phone: '', problem: '' });
+  const [consent, setConsent] = useState(false);
   const [loading, setLoading] = useState(false);
   const [success, setSuccess] = useState(false);
   const [error, setError] = useState('');
@@ -93,6 +98,8 @@ export default function EnquirySlider() {
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
           ...form,
+          ...getAttribution(),
+          consent,
           source: document.referrer || 'direct',
           page_url: pathname,
           lead_type: 'form',
@@ -100,6 +107,7 @@ export default function EnquirySlider() {
       });
 
       if (res.ok) {
+        track('lead_form_submit', { form: 'enquiry_slider' });
         setSuccess(true);
       } else {
         setError('Kuch problem hui. Please call karein ya WhatsApp karein.');
@@ -136,9 +144,9 @@ export default function EnquirySlider() {
           <span className="flex flex-col leading-tight">
             <span className="flex items-center gap-1 text-[10px] font-bold uppercase tracking-[0.14em] text-green-100">
               <span className="h-1.5 w-1.5 rounded-full bg-lime-300 shadow-[0_0_8px_rgba(190,242,100,0.9)]" />
-              Online Now
+              Enquiry
             </span>
-            <span className="mt-0.5 whitespace-nowrap text-xs font-bold text-white">Free Consultation</span>
+            <span className="mt-0.5 whitespace-nowrap text-xs font-bold text-white">Ask the Clinic</span>
           </span>
           <ChevronLeft className="h-4 w-4 shrink-0 text-green-100 transition-transform duration-200 group-hover:-translate-x-1 group-hover:text-white" />
         </span>
@@ -154,7 +162,7 @@ export default function EnquirySlider() {
               </span>
               Online now
             </div>
-            <p className="truncate text-xs font-semibold text-gray-900">Free consultation available</p>
+            <p className="truncate text-xs font-semibold text-gray-900">Ask about appointment availability</p>
           </div>
           <a
             href={whatsappUrl}
@@ -201,7 +209,7 @@ export default function EnquirySlider() {
         <div className="flex h-full flex-col">
           <div className="flex items-center justify-between bg-gradient-to-r from-green-700 to-green-600 px-6 py-4">
             <div>
-              <h3 id="enquiry-title" className="font-bold text-white text-lg">Free Consultation Request</h3>
+              <h3 id="enquiry-title" className="font-bold text-white text-lg">Consultation Enquiry</h3>
               <p id="enquiry-subtitle" className="text-green-100 text-xs mt-0.5">Dr Adnan Ahmad jald contact karenge</p>
             </div>
             <button
@@ -275,6 +283,7 @@ export default function EnquirySlider() {
                   />
                 </div>
                 {error && <p role="alert" className="text-red-500 text-xs">{error}</p>}
+                <ConsentCheckbox id="consent-slider" checked={consent} onChange={setConsent} />
                 <button
                   type="submit"
                   disabled={loading}

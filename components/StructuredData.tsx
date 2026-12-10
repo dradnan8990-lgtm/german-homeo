@@ -1,82 +1,87 @@
 import { siteConfig } from '@/lib/site-config';
+import { clinic, doctor, isPublic, publicValue, verifiedBranches, SITE_URL } from '@/lib/clinic';
+import type { ContentPage } from '@/lib/content/types';
+import { contentUrl } from '@/lib/content';
+
+/**
+ * Structured data rules (SCHEMA_AUDIT.md):
+ *  - only verified facts from lib/clinic.ts are emitted;
+ *  - no AggregateRating / Review markup (no verified review data on the site);
+ *  - markup must match visible page content.
+ */
 
 export function MedicalBusinessSchema() {
-  const schema = {
+  const phone = publicValue(clinic.phone);
+  const hours = publicValue(clinic.hours);
+  const branches = verifiedBranches();
+  const schema: Record<string, unknown> = {
     '@context': 'https://schema.org',
-    '@type': 'MedicalBusiness',
-    '@id': `${siteConfig.url}/#organization`,
+    '@type': 'MedicalClinic',
+    '@id': `${SITE_URL}/#organization`,
     name: siteConfig.clinicName,
-    url: siteConfig.url,
-    telephone: siteConfig.phone,
-    email: siteConfig.email,
+    url: SITE_URL,
+    medicalSpecialty: 'Homeopathic',
+    areaServed: { '@type': 'City', name: 'Prayagraj', alternateName: 'Allahabad' },
     address: {
       '@type': 'PostalAddress',
-      addressLocality: siteConfig.city,
-      addressRegion: siteConfig.state,
-      addressCountry: siteConfig.country,
-      postalCode: siteConfig.pincode,
-    },
-    geo: {
-      '@type': 'GeoCoordinates',
-      latitude: 25.4358,
-      longitude: 81.8464,
-    },
-    openingHoursSpecification: [
-      {
-        '@type': 'OpeningHoursSpecification',
-        dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'],
-        opens: '10:00',
-        closes: '19:00',
-      },
-    ],
-    medicalSpecialty: 'Homeopathy',
-    priceRange: '$$',
-    aggregateRating: {
-      '@type': 'AggregateRating',
-      ratingValue: siteConfig.googleRating,
-      reviewCount: siteConfig.reviewCount.replace('+', ''),
-      bestRating: '5',
+      addressLocality: clinic.city,
+      addressRegion: clinic.state,
+      addressCountry: clinic.country,
     },
   };
+  if (phone) schema.telephone = phone;
+  if (hours) schema.openingHours = hours;
+  if (isPublic(doctor.name)) schema.employee = { '@id': `${SITE_URL}/#person` };
+  const sameAs = [...clinic.instagram, ...clinic.listings].filter(isPublic).map((f) => f.value);
+  if (sameAs.length) schema.sameAs = sameAs;
+  if (branches.length) {
+    schema.department = branches.map((b) => ({
+      '@type': 'MedicalClinic',
+      name: `${siteConfig.clinicName} – ${b.locality}`,
+      address: { '@type': 'PostalAddress', streetAddress: b.address.value, addressLocality: clinic.city, addressRegion: clinic.state, addressCountry: clinic.country },
+      ...(isPublic(b.phone) ? { telephone: b.phone.value } : {}),
+      ...(isPublic(b.hours) ? { openingHours: b.hours.value } : {}),
+    }));
+  }
 
-  return (
-    <script
-      type="application/ld+json"
-      dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
-    />
-  );
+  return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />;
 }
 
 export function PersonSchema() {
-  const schema = {
+  const schema: Record<string, unknown> = {
     '@context': 'https://schema.org',
     '@type': 'Person',
-    '@id': `${siteConfig.url}/#person`,
-    name: siteConfig.name,
+    '@id': `${SITE_URL}/#person`,
+    name: doctor.name.value,
     jobTitle: 'Homeopathic Doctor',
-    description: `Dr Adnan Ahmad is an experienced homeopathic doctor based in Allahabad (Prayagraj) with ${siteConfig.experience} of practice.`,
-    url: siteConfig.url,
-    telephone: siteConfig.phone,
-    address: {
-      '@type': 'PostalAddress',
-      addressLocality: siteConfig.city,
-      addressRegion: siteConfig.state,
-      addressCountry: siteConfig.country,
-    },
-    alumniOf: {
-      '@type': 'CollegeOrUniversity',
-      name: 'Homeopathic Medical College',
-    },
-    knowsAbout: ['Homeopathy', 'Hair Loss Treatment', 'Skin Diseases', 'Piles Treatment', 'Kidney Stone', 'PCOS', 'Thyroid'],
-    sameAs: [siteConfig.socialLinks.instagram, siteConfig.socialLinks.youtube, siteConfig.socialLinks.facebook],
+    worksFor: { '@id': `${SITE_URL}/#organization` },
+    url: `${SITE_URL}/about`,
   };
+  const qual = publicValue(doctor.qualification);
+  if (qual) schema.hasCredential = { '@type': 'EducationalOccupationalCredential', credentialCategory: 'degree', name: qual };
+  const inst = publicValue(doctor.institution);
+  if (inst) schema.alumniOf = { '@type': 'CollegeOrUniversity', name: inst };
 
-  return (
-    <script
-      type="application/ld+json"
-      dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
-    />
-  );
+  return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />;
+}
+
+export function ArticleSchema({ page }: { page: ContentPage }) {
+  const schema: Record<string, unknown> = {
+    '@context': 'https://schema.org',
+    '@type': 'MedicalWebPage',
+    headline: page.h1,
+    description: page.metaDescription,
+    url: contentUrl(page),
+    inLanguage: page.language,
+    dateModified: page.updatedOn,
+    ...(page.publishedOn ? { datePublished: page.publishedOn } : {}),
+    ...(page.reviewedOn ? { lastReviewed: page.reviewedOn } : {}),
+    ...(page.medicalReviewer ? { reviewedBy: { '@type': 'Person', name: page.medicalReviewer } } : {}),
+    author: { '@type': 'Organization', name: page.author },
+    publisher: { '@id': `${SITE_URL}/#organization` },
+    citation: page.sources.map((s) => s.url),
+  };
+  return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />;
 }
 
 export function FAQSchema({ faqs }: { faqs: Array<{ question: string; answer: string }> }) {
