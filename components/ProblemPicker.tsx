@@ -9,8 +9,8 @@ import { diseases } from '@/lib/diseases';
 /**
  * Home page "What problem are you facing?" picker.
  * Cards use the words patients actually type into Google and WhatsApp, not textbook titles.
- * Tapping a card opens the booking dialog with that problem already chosen.
- * The health guides stay linked below the cards for people who want to read first.
+ * Each card links to its condition page (internal linking kept as before) and has a Book button
+ * that opens the booking dialog with that problem already chosen.
  * No cure or result claims: the cards only name the problem.
  */
 type Problem = { slug: string; ask: string; hi: string; concern: string; Icon: LucideIcon };
@@ -33,7 +33,6 @@ const PROBLEMS: Problem[] = [
 export default function ProblemPicker() {
   const live = new Set(diseases.map((d) => d.slug));
   const items = PROBLEMS.filter((p) => live.has(p.slug));
-  const nameOf = (slug: string) => diseases.find((d) => d.slug === slug)?.name ?? '';
 
   return (
     <section className="py-14 px-4 bg-gray-50" aria-labelledby="problem-picker-title">
@@ -41,29 +40,37 @@ export default function ProblemPicker() {
         <div className="text-center mb-8">
           <p className="text-sm font-semibold text-green-700 mb-2">आपको क्या परेशानी है?</p>
           <h2 id="problem-picker-title" className="text-2xl sm:text-3xl font-bold text-gray-900 mb-2">What problem are you facing?</h2>
-          <p className="text-gray-600 max-w-xl mx-auto">Tap your problem to book a visit with Dr Adnan Ahmad. It takes 20 seconds.</p>
+          <p className="text-gray-600 max-w-xl mx-auto">Tap your problem to read about it, or press Book to see Dr Adnan Ahmad. Booking takes 20 seconds.</p>
         </div>
 
         <ul className="grid grid-cols-1 gap-2.5 sm:grid-cols-2 sm:gap-3 md:grid-cols-3 lg:grid-cols-4">
           {items.map(({ slug, ask, hi, concern, Icon }) => (
-            <li key={slug}>
+            <li
+              key={slug}
+              className="group relative flex h-full items-center gap-3 rounded-2xl border border-gray-200 bg-white p-3 shadow-sm transition-all hover:-translate-y-0.5 hover:border-green-500 hover:shadow-md focus-within:border-green-500 sm:min-h-[150px] sm:flex-col sm:items-start sm:gap-0 sm:p-4"
+            >
+              <span className="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-green-50 text-green-700 transition-colors group-hover:bg-green-700 group-hover:text-white sm:mb-3">
+                <Icon className="h-5 w-5" aria-hidden="true" />
+              </span>
+              <span className="min-w-0 flex-1">
+                {/* The whole card links to the condition page (stretched link), as before */}
+                <Link
+                  href={`/${slug}`}
+                  className="block text-[15px] font-semibold leading-snug text-gray-900 after:absolute after:inset-0 after:rounded-2xl after:content-[''] hover:text-green-800 focus-visible:outline-none focus-visible:after:ring-2 focus-visible:after:ring-green-600 focus-visible:after:ring-offset-2"
+                >
+                  {ask}
+                </Link>
+                <span lang="hi" className="mt-0.5 block text-xs text-gray-500">{hi}</span>
+                <span className="mt-1 block text-xs font-medium text-green-700" aria-hidden="true">Learn more</span>
+              </span>
               <BookButton
                 concern={concern}
                 from="home_problem_picker"
-                className="group flex h-full items-center gap-3 rounded-2xl border border-gray-200 bg-white p-3 text-left shadow-sm transition-all hover:-translate-y-0.5 hover:border-green-500 hover:shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-green-600 focus-visible:ring-offset-2 active:scale-[0.98] sm:min-h-[140px] sm:flex-col sm:items-start sm:gap-0 sm:p-4"
+                className="relative z-10 flex shrink-0 items-center gap-1 rounded-lg bg-gray-900 px-3 py-2 text-sm font-semibold text-white transition-colors hover:bg-green-800 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gray-900 focus-visible:ring-offset-2 sm:mt-3 sm:w-full sm:justify-center sm:py-2.5"
               >
-                <span className="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-green-50 text-green-700 transition-colors group-hover:bg-green-700 group-hover:text-white sm:mb-3">
-                  <Icon className="h-5 w-5" aria-hidden="true" />
-                </span>
-                <span className="min-w-0 flex-1">
-                  <span className="block text-[15px] font-semibold leading-snug text-gray-900">{ask}</span>
-                  <span lang="hi" className="mt-0.5 block text-xs text-gray-500">{hi}</span>
-                </span>
-                <span className="flex shrink-0 items-center gap-1 rounded-lg bg-green-50 px-3 py-2 text-sm font-semibold text-green-800 transition-colors group-hover:bg-green-700 group-hover:text-white sm:mt-3 sm:bg-transparent sm:p-0 sm:text-green-700 sm:group-hover:bg-transparent sm:group-hover:text-green-800">
-                  <span className="sm:hidden">Book</span>
-                  <span className="hidden sm:inline">Book visit</span>
-                  <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" aria-hidden="true" />
-                </span>
+                <span className="sm:hidden">Book</span>
+                <span className="hidden sm:inline">Book visit</span>
+                <ArrowRight className="h-4 w-4" aria-hidden="true" />
               </BookButton>
             </li>
           ))}
@@ -87,17 +94,11 @@ export default function ProblemPicker() {
           </li>
         </ul>
 
-        <nav aria-label="Health guides" className="mt-8 text-center text-sm text-gray-600">
-          <span className="font-medium text-gray-800">Want to read first? </span>
-          {items.map((p, i) => (
-            <span key={p.slug}>
-              <Link href={`/${p.slug}`} className="text-green-700 underline-offset-2 hover:underline">{nameOf(p.slug)}</Link>
-              {i < items.length - 1 ? ' · ' : ''}
-            </span>
-          ))}
-          {' · '}
-          <Link href="/diseases" className="font-semibold text-gray-900 underline-offset-2 hover:underline">All health guides</Link>
-        </nav>
+        <div className="text-center mt-8">
+          <Link href="/diseases" className="inline-flex items-center gap-2 rounded-xl border border-gray-300 bg-white px-6 py-3 font-semibold text-gray-900 transition-colors hover:border-gray-900">
+            View All Health Topics <ArrowRight className="h-4 w-4" aria-hidden="true" />
+          </Link>
+        </div>
       </div>
     </section>
   );
