@@ -46,7 +46,7 @@ export default function ClinicLocationsPage() {
                   <div className="flex gap-2"><MapPin className="h-4 w-4 text-green-600 mt-0.5" aria-hidden="true" />{b.address.value}</div>
                   <div className="flex gap-2"><Clock className="h-4 w-4 text-green-600 mt-0.5" aria-hidden="true" />{isPublic(b.hours) ? b.hours.value : 'Timings: please contact the clinic'}</div>
                   <div className="flex gap-2"><Phone className="h-4 w-4 text-green-600 mt-0.5" aria-hidden="true" />
-                    <a href={isPublic(b.phone) ? `tel:${b.phone.value}` : telHref()} className="text-green-700 underline">{isPublic(b.phone) ? b.phone.value : phoneLabel()}</a>
+                    <a href={isPublic(b.phone) ? `tel:${b.phone.value.replace(/[^\d+]/g, '')}` : telHref()} className="text-green-700 underline">{isPublic(b.phone) ? b.phone.value : phoneLabel()}</a>
                   </div>
                   {isPublic(b.mapUrl) && (
                     <a href={b.mapUrl.value} target="_blank" rel="noopener noreferrer" className="inline-block mt-2 text-green-700 underline">Get directions on Google Maps</a>
