@@ -2,7 +2,7 @@ import Link from 'next/link';
 import type { Metadata } from 'next';
 import { Phone, MessageCircle, MapPin, Clock, Mail } from 'lucide-react';
 import { siteConfig } from '@/lib/site-config';
-import { telHref, waHref } from '@/lib/clinic';
+import { telHref, waHref, verifiedBranches, isPublic } from '@/lib/clinic';
 import LeadForm from '@/components/LeadForm';
 import CTASection from '@/components/CTASection';
 
@@ -15,6 +15,7 @@ export const metadata: Metadata = {
 
 export default function ContactPage() {
   const waUrl = waHref(siteConfig.whatsappMessage);
+  const branches = verifiedBranches();
 
   return (
     <>
@@ -66,9 +67,26 @@ export default function ContactPage() {
                 <MapPin className="h-5 w-5 text-green-600" />
               </div>
               <div>
-                <div className="font-bold text-gray-900">Clinic Address</div>
+                <div className="font-bold text-gray-900">{branches.length > 1 ? 'Clinic Addresses' : 'Clinic Address'}</div>
                 <div className="text-gray-600 text-sm">{siteConfig.clinicName}</div>
-                <div className="text-xs text-gray-400 mt-1">{siteConfig.address} · <Link href="/clinic-locations" className="underline">Branch locations</Link></div>
+                {branches.length > 0 ? (
+                  <ul className="mt-2 space-y-2">
+                    {branches.map((b) => (
+                      <li key={b.id} className="text-sm text-gray-600">
+                        <span className="font-semibold text-gray-900">{b.locality}:</span> {b.address.value.replace(new RegExp(`^${b.locality},\\s*`), '')}
+                        {isPublic(b.mapUrl) && (
+                          <>
+                            {' · '}
+                            <a href={b.mapUrl.value} target="_blank" rel="noopener noreferrer" className="text-green-700 underline">Directions</a>
+                          </>
+                        )}
+                      </li>
+                    ))}
+                  </ul>
+                ) : (
+                  <div className="text-xs text-gray-400 mt-1">{siteConfig.address}</div>
+                )}
+                <div className="text-xs text-gray-400 mt-2"><Link href="/clinic-locations" className="underline">Branch locations</Link></div>
               </div>
             </div>
 
