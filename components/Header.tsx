@@ -1,6 +1,7 @@
 'use client';
 
 import Link from 'next/link';
+import Image from 'next/image';
 import BookButton from '@/components/booking/BookButton';
 import { usePathname } from 'next/navigation';
 import { useEffect, useRef, useState } from 'react';
@@ -97,10 +98,20 @@ export default function Header() {
       <div className="mx-auto flex h-14 max-w-7xl items-center justify-between gap-3 px-4 sm:h-16 sm:px-6">
         <Link
           href="/"
-          className="flex flex-col leading-tight rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-green-600 focus-visible:ring-offset-2"
+          className="flex min-w-0 items-center gap-2.5 rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-green-600 focus-visible:ring-offset-2"
         >
-          <span className="text-base font-bold text-gray-900 sm:text-lg">Dr Adnan Ahmad</span>
-          <span className="text-xs font-medium text-green-700">{siteConfig.doctorDegree ? `${siteConfig.doctorDegree} · ` : ''}{siteConfig.clinicName}</span>
+          <Image
+            src="/images/dr-adnan-ahmad-headshot.jpg"
+            alt=""
+            width={44}
+            height={44}
+            priority
+            className="h-9 w-9 shrink-0 rounded-full object-cover ring-2 ring-green-600/20 sm:h-11 sm:w-11"
+          />
+          <span className="flex min-w-0 flex-col leading-tight">
+            <span className="text-base font-bold text-gray-900 sm:text-lg">Dr Adnan Ahmad</span>
+            <span className="truncate text-xs font-medium text-green-700">{siteConfig.doctorDegree ? `${siteConfig.doctorDegree} · ` : ''}{siteConfig.clinicName}</span>
+          </span>
         </Link>
 
         <nav aria-label="Primary navigation" className="hidden items-center gap-1 lg:flex">
