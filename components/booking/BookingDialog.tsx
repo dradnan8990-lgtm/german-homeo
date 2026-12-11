@@ -21,6 +21,8 @@ export default function BookingDialog() {
   const [formKey, setFormKey] = useState(0);
   const panelRef = useRef<HTMLDivElement>(null);
   const lastFocus = useRef<HTMLElement | null>(null);
+  // Visible area above the phone keyboard (visualViewport). The popup is sized to it, so it moves up when the keyboard opens.
+  const [vv, setVv] = useState<{ h: number; top: number } | null>(null);
 
   const close = useCallback(() => {
     setOpen(false);
@@ -46,7 +48,35 @@ export default function BookingDialog() {
     if (!open) return;
     const prev = document.body.style.overflow;
     document.body.style.overflow = 'hidden';
-    const frame = requestAnimationFrame(() => panelRef.current?.querySelector<HTMLElement>('#bk-name')?.focus({ preventScroll: true }));
+    // Phones: do not pop the keyboard open straight away, so WhatsApp / Call stay in view. Desktop: start in the name field.
+    const touch = window.matchMedia('(pointer: coarse)').matches;
+    const frame = requestAnimationFrame(() => {
+      const target = touch ? panelRef.current : panelRef.current?.querySelector<HTMLElement>('#bk-name');
+      target?.focus({ preventScroll: true });
+    });
+    const view = window.visualViewport;
+    const syncViewport = () => {
+      if (!view) return;
+      setVv({ h: view.height, top: view.offsetTop });
+      // Keyboard opened or changed size: keep the field being typed in on screen
+      const active = document.activeElement as HTMLElement | null;
+      if (active && panelRef.current?.contains(active) && active.matches('input, textarea, select')) {
+        requestAnimationFrame(() => active.scrollIntoView({ block: 'center' }));
+      }
+    };
+    syncViewport();
+    view?.addEventListener('resize', syncViewport);
+    view?.addEventListener('scroll', syncViewport);
+    // When a field gets focus, keep it in sight once the keyboard has opened
+    let focusTimer = 0;
+    function onFocusIn(e: FocusEvent) {
+      const el = e.target as HTMLElement;
+      if (!el.matches('input, textarea, select')) return;
+      window.clearTimeout(focusTimer);
+      focusTimer = window.setTimeout(() => el.scrollIntoView({ block: 'center', behavior: 'smooth' }), 320);
+    }
+    const panel = panelRef.current;
+    panel?.addEventListener('focusin', onFocusIn);
     function onKey(e: KeyboardEvent) {
       if (e.key === 'Escape') close();
       if (e.key !== 'Tab' || !panelRef.current) return;
@@ -62,6 +92,10 @@ export default function BookingDialog() {
     document.addEventListener('keydown', onKey);
     return () => {
       cancelAnimationFrame(frame);
+      window.clearTimeout(focusTimer);
+      view?.removeEventListener('resize', syncViewport);
+      view?.removeEventListener('scroll', syncViewport);
+      panel?.removeEventListener('focusin', onFocusIn);
       document.removeEventListener('keydown', onKey);
       document.body.style.overflow = prev;
     };
@@ -72,7 +106,10 @@ export default function BookingDialog() {
   const waText = `Namaste Dr Adnan Ahmad ji, I want to book a homeopathy consultation${detail.concern ? ` (${detail.concern})` : ''}.`;
 
   return (
-    <div className="fixed inset-0 z-[60] flex items-end justify-center sm:items-center sm:p-6">
+    <div
+      className="fixed inset-x-0 top-0 bottom-0 z-[60] flex items-end justify-center sm:items-center sm:p-6"
+      style={vv ? { top: vv.top, height: vv.h, bottom: 'auto' } : undefined}
+    >
       <div className="absolute inset-0 bg-gray-950/60 backdrop-blur-sm animate-[bkFade_.2s_ease-out]" onClick={close} aria-hidden="true" />
       <div
         ref={panelRef}
@@ -80,7 +117,8 @@ export default function BookingDialog() {
         aria-modal="true"
         aria-labelledby="bk-title"
         aria-describedby="bk-sub"
-        className="relative grid w-full max-h-[96dvh] overflow-y-auto overscroll-contain rounded-t-3xl bg-white shadow-2xl [scrollbar-width:none] [&::-webkit-scrollbar]:hidden sm:max-w-xl sm:rounded-3xl md:max-w-4xl md:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] md:overflow-hidden animate-[bkUp_.25s_ease-out] motion-reduce:animate-none"
+        tabIndex={-1}
+        className="relative grid w-full max-h-[calc(100%-0.75rem)] outline-none sm:max-h-full overflow-y-auto overscroll-contain rounded-t-3xl bg-white shadow-2xl [scrollbar-width:none] [&::-webkit-scrollbar]:hidden sm:max-w-xl sm:rounded-3xl md:max-w-4xl md:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] md:overflow-hidden animate-[bkUp_.25s_ease-out] motion-reduce:animate-none"
       >
         <button
           type="button"

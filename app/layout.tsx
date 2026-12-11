@@ -14,6 +14,8 @@ import { ogImage } from '@/lib/og';
 const inter = Inter({ subsets: ['latin'] });
 
 export const metadata: Metadata = {
+  // Chrome on Android: shrink the page when the keyboard opens, so fixed popups move up above it
+  viewport: { width: 'device-width', initialScale: 1, interactiveWidget: 'resizes-content' },
   metadataBase: new URL(siteConfig.url),
   verification: { google: 'sayYnVBZoviHRTyQgV6rIJQ6Bj_hgmAQweg5pTtwHXs' },
   title: {
