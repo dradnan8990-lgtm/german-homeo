@@ -1,4 +1,5 @@
 import './globals.css';
+import BookingDialog from '@/components/booking/BookingDialog';
 import type { Metadata } from 'next';
 import { Inter } from 'next/font/google';
 import Header from '@/components/Header';
@@ -63,6 +64,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <Footer />
         <FloatingCTA />
         <EnquirySlider />
+        <BookingDialog />
         <ConversionTracker />
       </body>
     </html>

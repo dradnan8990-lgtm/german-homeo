@@ -137,3 +137,13 @@
     animation: none !important;
   }
 }
+
+/* Booking dialog (components/booking/BookingDialog.tsx) */
+@keyframes bkFade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes bkUp {
+  from { opacity: 0; transform: translateY(24px); }
+  to { opacity: 1; transform: translateY(0); }
+}

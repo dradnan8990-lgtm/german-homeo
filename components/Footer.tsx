@@ -3,6 +3,7 @@ import { Phone, MessageCircle, MapPin, Clock, Instagram } from 'lucide-react';
 import { siteConfig, DISCLAIMER } from '@/lib/site-config';
 import { telHref, waHref } from '@/lib/clinic';
 import { diseases } from '@/lib/diseases';
+import BookButton from '@/components/booking/BookButton';
 
 export default function Footer() {
   const featuredDiseases = diseases.slice(0, 12);
@@ -103,12 +104,11 @@ export default function Footer() {
               <Phone className="h-4 w-4" />
               Call Now
             </a>
-            <Link
-              href="/consultation"
+            <BookButton from="footer"
               className="flex items-center gap-2 bg-gray-700 text-white px-4 py-3 rounded-lg text-sm font-medium hover:bg-gray-600 transition-colors w-full justify-center"
             >
-              Online Form
-            </Link>
+              Book Consultation
+            </BookButton>
           </div>
         </div>
       </div>

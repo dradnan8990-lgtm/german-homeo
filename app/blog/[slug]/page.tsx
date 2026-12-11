@@ -12,6 +12,7 @@ import FAQSection from '@/components/FAQSection';
 import { FAQSchema } from '@/components/StructuredData';
 import BlogClips, { type BlogClip } from '@/components/BlogClips';
 import { videos, isVideoVisible } from '@/lib/content/videos';
+import BookButton from '@/components/booking/BookButton';
 
 /** No blog post has a recorded medical review yet. Posts with serious-condition or cure framing are noindexed until rewritten and approved. */
 const NOINDEX_UNTIL_REVIEWED = new Set(['piles-ka-permanent-solution', 'pcos-natural-treatment-guide']);
@@ -206,9 +207,9 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
               <div className="bg-green-700 text-white rounded-xl p-5">
                 <h3 className="font-bold text-lg mb-2">Have a question about this?</h3>
                 <p className="text-green-100 text-sm mb-4">Talk to Dr Adnan Ahmad at German Homoeopathic Clinic, Prayagraj. Bring your reports for an honest opinion.</p>
-                <Link href="/consultation" className="block text-center bg-white text-green-700 px-4 py-2.5 rounded-lg font-bold hover:bg-green-50 transition-colors text-sm mb-2">
+                <BookButton from="blog" className="block text-center bg-white text-green-700 px-4 py-2.5 rounded-lg font-bold hover:bg-green-50 transition-colors text-sm mb-2">
                   Request a consultation
-                </Link>
+                </BookButton>
                 <Link href="/consultation-checklist" className="block text-center text-green-100 hover:text-white text-xs font-medium mb-3 underline underline-offset-2">
                   Free printable first-visit checklist
                 </Link>

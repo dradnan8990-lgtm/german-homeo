@@ -4,6 +4,7 @@ import { CheckCircle, MessageCircle } from 'lucide-react';
 import { siteConfig } from '@/lib/site-config';
 import { waHref, doctor } from '@/lib/clinic';
 import CTASection from '@/components/CTASection';
+import BookButton from '@/components/booking/BookButton';
 
 export const metadata: Metadata = {
   title: 'About Dr Adnan Ahmad – Homeopathic Doctor Allahabad (Prayagraj)',
@@ -91,12 +92,11 @@ export default function AboutPage() {
                 <MessageCircle className="h-4 w-4" />
                 Message on WhatsApp
               </a>
-              <Link
-                href="/consultation"
+              <BookButton from="about"
                 className="flex items-center gap-2 bg-gray-900 text-white px-5 py-3 rounded-xl font-semibold hover:bg-gray-800 transition-colors"
               >
                 Book Consultation
-              </Link>
+              </BookButton>
             </div>
           </div>
         </div>

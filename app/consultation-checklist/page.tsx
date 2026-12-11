@@ -4,6 +4,7 @@ import { ClipboardList, MessageCircle } from 'lucide-react';
 import { siteConfig } from '@/lib/site-config';
 import { waHref } from '@/lib/clinic';
 import PrintButton from './PrintButton';
+import BookButton from '@/components/booking/BookButton';
 
 /**
  * Free lead magnet: a practical, printable checklist. It contains no medical claims or
@@ -79,7 +80,7 @@ export default function ChecklistPage() {
         <section className="rounded-2xl bg-green-50 border border-green-200 p-6 text-center print:hidden">
           <h2 className="text-xl font-bold mb-2">Ready to book?</h2>
           <p className="text-gray-600 mb-4">Send a WhatsApp message or request a callback. Bring this checklist to your visit.</p>
-          <Link href="/consultation" className="inline-flex items-center gap-2 rounded-xl bg-green-600 px-6 py-3 font-semibold text-white hover:bg-green-700">Request a consultation</Link>
+          <BookButton from="consultation-checklist" className="inline-flex items-center gap-2 rounded-xl bg-green-600 px-6 py-3 font-semibold text-white hover:bg-green-700">Request a consultation</BookButton>
         </section>
       </article>
     </>

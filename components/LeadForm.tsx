@@ -1,136 +1,68 @@
 'use client';
 
-import { useState } from 'react';
-import { usePathname } from 'next/navigation';
-import { Send, CircleCheck as CheckCircle, Loader as Loader2 } from 'lucide-react';
-import ConsentCheckbox from '@/components/ConsentCheckbox';
-import { getAttribution } from '@/lib/attribution';
+import { CalendarCheck, MessageCircle, Phone } from 'lucide-react';
+import { telHref, waHref, hasVerifiedPhone, hasVerifiedWhatsapp } from '@/lib/clinic';
+import { siteConfig } from '@/lib/site-config';
 import { track } from '@/lib/track';
-
+import BookButton from '@/components/booking/BookButton';
 
 interface LeadFormProps {
   title?: string;
   subtitle?: string;
   compact?: boolean;
+  /** Pre-selects the topic in the booking form, e.g. the condition of the page */
   defaultProblem?: string;
 }
 
-export default function LeadForm({ title = 'Request a Callback', subtitle = 'Leave your name and number. The clinic will call you back during clinic hours to arrange your consultation.', compact = false, defaultProblem = '' }: LeadFormProps) {
-  const pathname = usePathname();
-  const [form, setForm] = useState({ name: '', phone: '', problem: defaultProblem });
-  const [consent, setConsent] = useState(false);
-  const [loading, setLoading] = useState(false);
-  const [success, setSuccess] = useState(false);
-  const [error, setError] = useState('');
-
-  async function handleSubmit(e: React.FormEvent) {
-    e.preventDefault();
-    setLoading(true);
-    setError('');
-
-    try {
-      const res = await fetch('/api/lead', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
-          ...form,
-          ...getAttribution(),
-          consent,
-          source: document.referrer || 'direct',
-          page_url: pathname,
-          lead_type: 'form',
-        }),
-      });
-
-      if (res.ok) {
-        track('lead_form_submit', { form: 'lead_form' });
-        setSuccess(true);
-      } else {
-        setError('Sorry, that did not send. Please call or WhatsApp the clinic instead.');
-      }
-    } catch {
-      setError('Network error. Please try again.');
-    } finally {
-      setLoading(false);
-    }
-  }
-
-  if (success) {
-    return (
-      <div className={`${compact ? 'p-4' : 'p-6 sm:p-8'} bg-green-50 border border-green-200 rounded-xl text-center`}>
-        <CheckCircle className="h-12 w-12 text-green-600 mx-auto mb-3" />
-        <h3 className="font-bold text-gray-900 text-lg mb-2">Your Request Was Sent</h3>
-        <p className="text-gray-600 text-sm">
-          Dr Adnan Ahmad or the clinic team will contact you soon. For urgent help, please call the clinic.
-        </p>
-      </div>
-    );
-  }
-
+/**
+ * Booking card shown inside pages. Every form on the site opens the same booking dialog
+ * (components/booking/BookingDialog.tsx), so there is only one form to fill in.
+ */
+export default function LeadForm({
+  title = 'Book a Homeopathy Consultation',
+  subtitle = 'Tap a button. It takes 20 seconds, no long forms.',
+  compact = false,
+  defaultProblem = '',
+}: LeadFormProps) {
   return (
     <div className={`${compact ? 'p-4' : 'p-6 sm:p-8'} bg-white border border-gray-200 rounded-xl shadow-sm`}>
-      {!compact && (
+      {!compact && title && (
         <>
           <h3 className="font-bold text-gray-900 text-xl mb-1">{title}</h3>
-          <p className="text-gray-500 text-sm mb-5">{subtitle}</p>
+          {subtitle && <p className="text-gray-500 text-sm mb-5">{subtitle}</p>}
         </>
       )}
-      <form onSubmit={handleSubmit} className="space-y-3">
-        <div>
-          <label className="block text-xs font-medium text-gray-700 mb-1">Your Name *</label>
-          <input
-            type="text"
-            required
-            placeholder="Enter your full name"
-            value={form.name}
-            onChange={(e) => setForm({ ...form, name: e.target.value })}
-            className="w-full px-3 py-2.5 border border-gray-300 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-green-500 focus:border-transparent"
-          />
-        </div>
-        <div>
-          <label className="block text-xs font-medium text-gray-700 mb-1">Phone Number *</label>
-          <input
-            type="tel"
-            required
-            placeholder="+91 XXXXXXXXXX"
-            value={form.phone}
-            onChange={(e) => setForm({ ...form, phone: e.target.value })}
-            className="w-full px-3 py-2.5 border border-gray-300 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-green-500 focus:border-transparent"
-          />
-        </div>
-        <div>
-          <label className="block text-xs font-medium text-gray-700 mb-1">What health concern can we help with?</label>
-          <textarea
-            rows={compact ? 2 : 3}
-            placeholder="Optional: a few words about your concern"
-            value={form.problem}
-            onChange={(e) => setForm({ ...form, problem: e.target.value })}
-            className="w-full px-3 py-2.5 border border-gray-300 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-green-500 focus:border-transparent resize-none"
-          />
-        </div>
-        <ConsentCheckbox id={`consent-${compact ? 'c' : 'f'}`} checked={consent} onChange={setConsent} />
-        {error && <p className="text-red-600 text-xs" role="alert">{error}</p>}
-        <button
-          type="submit"
-          disabled={loading}
-          className="w-full flex items-center justify-center gap-2 bg-green-600 text-white py-3 px-4 rounded-lg font-semibold text-sm hover:bg-green-700 transition-colors disabled:opacity-60 disabled:cursor-not-allowed"
+      <div className="space-y-2.5">
+        <BookButton
+          concern={defaultProblem}
+          from="page_card"
+          className="flex min-h-[52px] w-full items-center justify-center gap-2 rounded-xl bg-gray-900 px-4 font-semibold text-white hover:bg-gray-800 transition-colors"
         >
-          {loading ? (
-            <>
-              <Loader2 className="h-4 w-4 animate-spin" />
-              Sending...
-            </>
-          ) : (
-            <>
-              <Send className="h-4 w-4" />
-              Request My Callback
-            </>
+          <CalendarCheck className="h-5 w-5" aria-hidden="true" /> Book a consultation
+        </BookButton>
+        <div className="grid grid-cols-2 gap-2.5">
+          {hasVerifiedWhatsapp() && (
+            <a
+              href={waHref(siteConfig.whatsappMessage)}
+              target="_blank"
+              rel="noopener noreferrer"
+              onClick={() => track('whatsapp_click', { placement: 'page_card' })}
+              className="flex min-h-[48px] items-center justify-center gap-2 rounded-xl bg-green-700 px-3 font-semibold text-white hover:bg-green-800 transition-colors"
+            >
+              <MessageCircle className="h-5 w-5" aria-hidden="true" /> WhatsApp
+            </a>
           )}
-        </button>
-        <p className="text-xs text-gray-400 text-center">
-          We keep your details private.
-        </p>
-      </form>
+          {hasVerifiedPhone() && (
+            <a
+              href={telHref()}
+              onClick={() => track('phone_click', { placement: 'page_card' })}
+              className="flex min-h-[48px] items-center justify-center gap-2 rounded-xl border-2 border-gray-900 px-3 font-semibold text-gray-900 hover:bg-gray-900 hover:text-white transition-colors"
+            >
+              <Phone className="h-5 w-5" aria-hidden="true" /> Call now
+            </a>
+          )}
+        </div>
+      </div>
     </div>
   );
 }

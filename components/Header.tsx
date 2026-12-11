@@ -1,6 +1,7 @@
 'use client';
 
 import Link from 'next/link';
+import BookButton from '@/components/booking/BookButton';
 import { usePathname } from 'next/navigation';
 import { useEffect, useRef, useState } from 'react';
 import { Phone, Menu, X, MessageCircle, ChevronDown, ArrowRight } from 'lucide-react';
@@ -195,12 +196,12 @@ export default function Header() {
             <MessageCircle className="h-4 w-4" aria-hidden="true" />
             WhatsApp
           </a>
-          <Link
-            href="/consultation"
+          <BookButton
+            from="header"
             className="flex items-center gap-2 rounded-lg bg-gray-900 px-4 py-2 text-sm font-medium text-white transition-colors hover:bg-gray-800 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gray-900 focus-visible:ring-offset-2"
           >
             Book Consultation
-          </Link>
+          </BookButton>
         </div>
 
         <div className="flex items-center gap-1.5 lg:hidden">
@@ -302,13 +303,13 @@ export default function Header() {
                 <MessageCircle className="h-4 w-4" aria-hidden="true" />
                 WhatsApp Consultation
               </a>
-              <Link
-                href="/consultation"
+              <BookButton
+                from="mobile_menu"
                 className="flex items-center justify-center gap-2 rounded-xl bg-gray-900 px-4 py-3 text-sm font-semibold text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gray-900 focus-visible:ring-offset-2"
-                onClick={() => setMobileOpen(false)}
+                onOpen={() => setMobileOpen(false)}
               >
                 Book Consultation
-              </Link>
+              </BookButton>
             </div>
           </nav>
         </div>

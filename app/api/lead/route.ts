@@ -6,6 +6,12 @@ export async function POST(req: Request) {
   try {
     const body = await req.json();
 
+    // Honeypot: people never see the 'website' field. If it is filled in, a bot sent this:
+    // answer "ok" so it does not retry, and save nothing.
+    if (typeof body.website === 'string' && body.website.trim() !== '') {
+      return NextResponse.json({ ok: true });
+    }
+
     const name = typeof body.name === 'string' ? body.name.trim().slice(0, 200) : '';
     const phone = typeof body.phone === 'string' ? body.phone.trim().slice(0, 20) : '';
     const problem = typeof body.problem === 'string' ? body.problem.trim().slice(0, 2000) : '';
