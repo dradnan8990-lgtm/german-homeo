@@ -51,14 +51,14 @@ export default function HomePage() {
         <div aria-hidden="true" className="pointer-events-none absolute -top-40 -right-40 h-96 w-96 rounded-full bg-green-500/10 blur-3xl" />
         <div className="relative max-w-7xl mx-auto grid lg:grid-cols-[1.05fr_1fr] gap-10 lg:gap-14 items-center">
           <div>
-            <p className="inline-flex items-center gap-2 rounded-full border border-green-500/30 bg-green-500/10 px-3 py-1 text-xs sm:text-sm font-medium text-green-200 mb-5">
+            <p className="inline-flex items-center gap-2 rounded-full border border-green-500/30 bg-green-500/10 px-3 py-1 text-sm font-medium text-green-200 mb-5">
               <MapPin className="h-3.5 w-3.5" aria-hidden="true" />
               {siteConfig.clinicName}
             </p>
-            <h1 id="hero-title" className="text-[2rem] leading-[1.1] sm:text-5xl lg:text-[3.4rem] font-extrabold tracking-tight mb-4">
+            <h1 id="hero-title" className="text-[2.6rem] max-[359px]:text-[2.25rem] leading-[1.08] sm:text-5xl lg:text-[3.4rem] font-extrabold tracking-tight mb-4">
               Homeopathic Doctor in <span className="text-green-400">Prayagraj (Allahabad)</span>
             </h1>
-            <p className="text-[15px] sm:text-lg text-gray-300 leading-relaxed mb-6 max-w-xl">
+            <p className="text-[17.5px] sm:text-lg text-gray-300 leading-relaxed mb-6 max-w-xl">
               Meet <strong className="text-white font-semibold">Dr Adnan Ahmad</strong>. He listens to your problem, checks your reports and tells you the truth about what homeopathy can do for you.
             </p>
             <div className="grid grid-cols-2 sm:flex sm:flex-wrap gap-3 mb-6">
