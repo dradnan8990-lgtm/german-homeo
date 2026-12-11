@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import { CheckCircle, Star, MapPin, Phone, MessageCircle, ArrowRight, Shield, Award, Users, Clock } from 'lucide-react';
+import { diseases } from '@/lib/diseases';
 import { blogPosts } from '@/lib/blog-data';
 import { siteConfig } from '@/lib/site-config';
 import { telHref, waHref } from '@/lib/clinic';
@@ -7,7 +8,6 @@ import CTASection from '@/components/CTASection';
 import { EnquirySliderButton } from '@/components/EnquirySliderButton';
 import type { Metadata } from 'next';
 import ShortsRail from '@/components/ShortsRail';
-import ProblemPicker from '@/components/ProblemPicker';
 import HeroVideoShowcase, { type ShowcaseVideo } from '@/components/HeroVideoShowcase';
 import { videos as allVideos, isVideoVisible, formatDuration } from '@/lib/content/videos';
 
@@ -22,6 +22,7 @@ const stats = [
   { icon: Clock, label: 'Visit type', value: 'In clinic' },
 ];
 
+const conditions = diseases.slice(0, 12).map((d) => ({ name: d.name, slug: d.slug }));
 
 const whyChoose = [
   { title: 'Personal Care Plan', desc: 'We listen to your problem and ask about your daily life first. Then we make a plan just for you.' },
@@ -121,8 +122,34 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* What problem are you facing? (books directly) */}
-      <ProblemPicker />
+      {/* Conditions Treated */}
+      <section className="py-16 px-4 bg-gray-50">
+        <div className="max-w-7xl mx-auto">
+          <div className="text-center mb-10">
+            <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-3">Health Topics and Conditions</h2>
+            <p className="text-gray-600 max-w-2xl mx-auto">Pick your health problem. Read about signs, causes and care in simple words.</p>
+          </div>
+          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3">
+            {conditions.map((cond) => (
+              <Link key={cond.slug} href={`/${cond.slug}`} className="flex items-center gap-3 bg-white border border-gray-200 rounded-xl p-4 hover:border-green-400 hover:shadow-md transition-all group">
+                <div className="h-8 w-8 bg-green-100 rounded-full flex items-center justify-center shrink-0">
+                  <span className="text-green-700 font-bold text-xs">{cond.name.charAt(0)}</span>
+                </div>
+                <div>
+                  <span className="font-semibold text-gray-900 text-sm group-hover:text-green-700 transition-colors">{cond.name}</span>
+                  <div className="text-xs text-green-600 font-medium">Learn More</div>
+                </div>
+              </Link>
+            ))}
+          </div>
+          <div className="text-center mt-8">
+            <Link href="/diseases" className="inline-flex items-center gap-2 bg-gray-900 text-white px-6 py-3 rounded-xl font-semibold hover:bg-gray-800 transition-colors">
+              View All Health Topics
+              <ArrowRight className="h-4 w-4" />
+            </Link>
+          </div>
+        </div>
+      </section>
 
       {/* About */}
       <section className="py-16 px-4">
