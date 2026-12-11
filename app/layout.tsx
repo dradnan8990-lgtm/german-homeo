@@ -52,7 +52,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <MedicalBusinessSchema />
         <PersonSchema />
       </head>
-      <body className={inter.className}>
+      <body className={`${inter.className} pb-[calc(4.5rem+env(safe-area-inset-bottom))] lg:pb-0`}>
         <a
           href="#main-content"
           className="sr-only z-[100] rounded-md bg-gray-900 px-4 py-2 text-sm font-semibold text-white focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:outline-none focus:ring-2 focus:ring-green-400"
@@ -60,7 +60,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           Skip to main content
         </a>
         <Header />
-        <main id="main-content" className="pb-20 lg:pb-0">{children}</main>
+        <main id="main-content">{children}</main>
         <Footer />
         <FloatingCTA />
         <EnquirySlider />
