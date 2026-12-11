@@ -49,25 +49,40 @@ export async function generateMetadata({ params }: { params: { slug: string } })
 }
 
 function renderMarkdown(content: string) {
-  return content
-    .split('\n')
-    .map((line, i) => {
+  // Group consecutive "- " lines into one <ul> so bullets sit inside the text column (and the HTML is valid)
+  const out: React.ReactNode[] = [];
+  let items: React.ReactNode[] = [];
+  const flush = (key: number) => {
+    if (items.length) out.push(<ul key={`ul-${key}`} className="list-disc pl-5 space-y-1 my-3 marker:text-green-700">{items}</ul>);
+    items = [];
+  };
+  content.split('\n').forEach((line, i) => {
+    const node = renderLine(line, i);
+    if (line.startsWith('- ')) items.push(node);
+    else { flush(i); out.push(node); }
+  });
+  flush(-1);
+  return out;
+}
+
+function renderLine(line: string, i: number) {
+  return (() => {
       // Body headings start at h2: the page already has one h1 (post title)
       if (line.startsWith('# ')) return <h2 key={i} className="text-2xl sm:text-3xl font-bold text-gray-900 mt-8 mb-4">{line.replace('# ', '')}</h2>;
       if (line.startsWith('## ')) return <h2 key={i} className="text-xl sm:text-2xl font-bold text-gray-900 mt-6 mb-3">{line.replace('## ', '')}</h2>;
       if (line.startsWith('### ')) return <h3 key={i} className="text-lg font-bold text-gray-900 mt-5 mb-2">{line.replace('### ', '')}</h3>;
       if (line.startsWith('- **')) {
         const match = line.match(/- \*\*(.*?)\*\*: (.*)/);
-        if (match) return <li key={i} className="mb-1"><strong>{match[1]}</strong>: {match[2]}</li>;
+        if (match) return <li key={i} className="pl-1 text-gray-700"><strong>{match[1]}</strong>: {match[2]}</li>;
       }
-      if (line.startsWith('- ')) return <li key={i} className="mb-1 text-gray-700">{line.replace('- ', '')}</li>;
+      if (line.startsWith('- ')) return <li key={i} className="pl-1 text-gray-700">{line.replace('- ', '')}</li>;
       if (line.startsWith('**')) {
         const text = line.replace(/\*\*/g, '');
         return <p key={i} className="font-semibold text-gray-900 mt-2">{text}</p>;
       }
       if (line.trim() === '') return <div key={i} className="h-2" />;
       return <p key={i} className="text-gray-700 leading-relaxed mb-2">{line}</p>;
-    });
+  })();
 }
 
 export default function BlogPostPage({ params }: { params: { slug: string } }) {
