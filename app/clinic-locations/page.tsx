@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import LocationVideo from '@/components/LocationVideo';
 import type { Metadata } from 'next';
 import { MapPin, Phone, Clock, AlertCircle } from 'lucide-react';
 import { clinic, isPublic, verifiedBranches, telHref, phoneLabel, SITE_URL } from '@/lib/clinic';
@@ -52,6 +53,7 @@ export default function ClinicLocationsPage() {
                     <a href={b.mapUrl.value} target="_blank" rel="noopener noreferrer" className="inline-block mt-2 text-green-700 underline">Get directions on Google Maps</a>
                   )}
                 </div>
+                {verified && b.video && <LocationVideo {...b.video} />}
               </li>
             );
           })}

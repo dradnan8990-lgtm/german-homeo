@@ -39,6 +39,8 @@ export interface Branch {
   phone: Fact<string>;
   hours: Fact<string>;
   mapUrl: Fact<string>;
+  /** A public video about this location (shown as a click-to-load player). Label it as what it is. */
+  video?: { url: string; title: string; credit: string; durationLabel: string; source: string };
   /** Branch is open and staffed — must be 'verified' before a branch page is indexed */
   active: Fact<boolean>;
 }
@@ -132,6 +134,13 @@ export const clinic = {
       hours: { value: '', status: 'pending', source: 'Not supplied' },
       mapUrl: { value: '', status: 'pending', source: 'Need the Google Maps link for the Kareli listing itself' },
       active: { value: true, status: 'verified', source: 'Owner brief 2026-12-10 names Kareli as Location 2; confirmed 2026-12-11' },
+      video: {
+        url: 'https://www.facebook.com/61590094641482/videos/best-homeopathic-doctor-in-prayagraj-location-kareli-prayagraj-fahad-allahabadi/1646808956959885/',
+        title: 'Kareli clinic location video',
+        credit: 'Video by Fahad Allahabadi, a local Prayagraj creator, on Facebook',
+        durationLabel: '0:58',
+        source: 'Exact URL from the master brief (Part 7). Checked 2026-12-11: public Facebook reel by Fahad Allahabadi, posted 16 October, titled "Best Homeopathic Doctor In Prayagraj, Location - Kareli Prayagraj". A location/promo video, not a patient testimonial. Owner approved adding it 2026-12-11.',
+      },
     },
   ] as Branch[],
 };

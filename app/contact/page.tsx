@@ -4,6 +4,7 @@ import { Phone, MessageCircle, MapPin, Clock, Mail } from 'lucide-react';
 import { siteConfig } from '@/lib/site-config';
 import { telHref, waHref, verifiedBranches, isPublic } from '@/lib/clinic';
 import LeadForm from '@/components/LeadForm';
+import LocationVideo from '@/components/LocationVideo';
 import CTASection from '@/components/CTASection';
 
 export const metadata: Metadata = {
@@ -80,6 +81,7 @@ export default function ContactPage() {
                             <a href={b.mapUrl.value} target="_blank" rel="noopener noreferrer" className="text-green-700 underline">Directions</a>
                           </>
                         )}
+                        {b.video && <LocationVideo {...b.video} />}
                       </li>
                     ))}
                   </ul>
