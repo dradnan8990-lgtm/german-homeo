@@ -7,7 +7,7 @@ import Footer from '@/components/Footer';
 import FloatingCTA from '@/components/FloatingCTA';
 import EnquirySlider from '@/components/EnquirySlider';
 import ConversionTracker from '@/components/ConversionTracker';
-import { MedicalBusinessSchema, PersonSchema } from '@/components/StructuredData';
+import { MedicalBusinessSchema, PersonSchema, WebSiteSchema } from '@/components/StructuredData';
 import { siteConfig } from '@/lib/site-config';
 import { ogImage } from '@/lib/og';
 
@@ -56,6 +56,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <head>
         <MedicalBusinessSchema />
         <PersonSchema />
+        <WebSiteSchema />
       </head>
       <body className={`${inter.className} pb-[calc(4.5rem+env(safe-area-inset-bottom))] lg:pb-0`}>
         <a

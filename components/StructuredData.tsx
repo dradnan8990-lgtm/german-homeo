@@ -48,6 +48,34 @@ export function MedicalBusinessSchema() {
   return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />;
 }
 
+export function WebSiteSchema() {
+  const schema: Record<string, unknown> = {
+    '@context': 'https://schema.org',
+    '@type': 'WebSite',
+    '@id': `${SITE_URL}/#website`,
+    url: SITE_URL,
+    name: siteConfig.clinicName,
+    inLanguage: ['en-IN', 'hi-IN'],
+    publisher: { '@id': `${SITE_URL}/#organization` },
+    about: [{ '@id': `${SITE_URL}/#organization` }, { '@id': `${SITE_URL}/#person` }],
+  };
+
+  return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />;
+}
+
+export function ProfilePageSchema() {
+  const schema: Record<string, unknown> = {
+    '@context': 'https://schema.org',
+    '@type': 'ProfilePage',
+    '@id': `${SITE_URL}/about#webpage`,
+    url: `${SITE_URL}/about`,
+    isPartOf: { '@id': `${SITE_URL}/#website` },
+    mainEntity: { '@id': `${SITE_URL}/#person` },
+  };
+
+  return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />;
+}
+
 export function PersonSchema() {
   const schema: Record<string, unknown> = {
     '@context': 'https://schema.org',
@@ -81,6 +109,7 @@ export function ArticleSchema({ page }: { page: ContentPage }) {
     ...(page.medicalReviewer ? { reviewedBy: { '@type': 'Person', name: page.medicalReviewer } } : {}),
     author: { '@type': 'Organization', name: page.author },
     publisher: { '@id': `${SITE_URL}/#organization` },
+    isPartOf: { '@id': `${SITE_URL}/#website` },
     citation: page.sources.map((s) => s.url),
   };
   return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />;

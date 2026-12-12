@@ -161,8 +161,9 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
                   inLanguage: post.lang === 'hi' ? 'hi-IN' : 'en-IN',
                   mainEntityOfPage: `${siteConfig.url}/blog/${post.slug}`,
                   image: `${siteConfig.url}/images/og-dr-adnan-ahmad.jpg`,
-                  author: { '@type': 'Organization', name: siteConfig.clinicName, url: siteConfig.url },
-                  publisher: { '@type': 'Organization', name: siteConfig.clinicName, url: siteConfig.url },
+                  author: { '@type': 'Organization', name: `${siteConfig.clinicName} editorial team`, url: siteConfig.url },
+                  publisher: { '@id': `${siteConfig.url}/#organization` },
+                  isPartOf: { '@id': `${siteConfig.url}/#website` },
                   ...(clips.length ? { video: clips.map((c) => ({ '@type': 'VideoObject', name: c.label, embedUrl: `https://www.youtube.com/embed/${c.id}`, thumbnailUrl: `https://i.ytimg.com/vi/${c.id}/hqdefault.jpg`, uploadDate: post.publishedAt })) } : {}),
                 }),
               }}

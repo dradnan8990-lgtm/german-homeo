@@ -38,7 +38,7 @@ export default function ChecklistPage() {
       </section>
 
       <article className="max-w-3xl mx-auto px-4 py-10 space-y-10 text-gray-800 print:py-0">
-        <h1 className="hidden print:block text-2xl font-bold">First-Visit Checklist · {siteConfig.clinicName}</h1>
+        <p className="hidden print:block text-2xl font-bold">First-Visit Checklist · {siteConfig.clinicName}</p>
 
         <section>
           <h2 className="text-xl font-bold mb-3">1. What to bring</h2>
