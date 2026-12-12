@@ -1,0 +1,505 @@
+{
+ "/blog": [
+  {
+   "type": "avoid surgery claim",
+   "match": "Without Surgery",
+   "context": "bout hair fall treatment in homeopathy. Read the answer Health Conditions Piles Treatment Without Surgery: A Simple Patient Guide Learn about piles symptoms, food and lifestyle changes, and when "
+  },
+  {
+   "type": "avoid surgery claim",
+   "match": "without surgery",
+   "context": "oms, food and lifestyle changes, and when to ask a qualified doctor about piles treatment without surgery. Read the answer Homeopathy Basics Homeopathy vs Allopathy: How Patients Can Choose Safel"
+  }
+ ],
+ "/fissure-fistula-homeopathy-treatment": [
+  {
+   "type": "avoid surgery claim",
+   "match": "Without Surgery",
+   "context": "r stop any medicine on your own. Fissure & Fistula : articles and answers Piles Treatment Without Surgery: A Simple Patient Guide Learn about piles symptoms, food and lifestyle changes, and when "
+  },
+  {
+   "type": "avoid surgery claim",
+   "match": "without surgery",
+   "context": "oms, food and lifestyle changes, and when to ask a qualified doctor about piles treatment without surgery. Anal Fissure and Homeopathy: How Long Does Healing Take? Most new fissures heal in a few"
+  }
+ ],
+ "/": [
+  {
+   "type": "avoid surgery claim",
+   "match": "Without Surgery",
+   "context": "ith a doctor about hair fall treatment in homeopathy. Read More digestive Piles Treatment Without Surgery: A Simple Patient Guide Learn about piles symptoms, food and lifestyle changes, and when "
+  },
+  {
+   "type": "avoid surgery claim",
+   "match": "without surgery",
+   "context": "oms, food and lifestyle changes, and when to ask a qualified doctor about piles treatment without surgery. Read More German Homoeopathic Clinic · Prayagraj Get Clear, Honest Help for Your Health "
+  }
+ ],
+ "/digestive-issues-homeopathy-treatment": [
+  {
+   "type": "avoid surgery claim",
+   "match": "Without Surgery",
+   "context": " on your own. Digestive Issues (Gas, Acidity, IBS) : articles and answers Piles Treatment Without Surgery: A Simple Patient Guide Learn about piles symptoms, food and lifestyle changes, and when "
+  },
+  {
+   "type": "avoid surgery claim",
+   "match": "without surgery",
+   "context": "oms, food and lifestyle changes, and when to ask a qualified doctor about piles treatment without surgery. Heartburn and Constipation in Pregnancy: Safe Steps and Homeopathy Chest burning and har"
+  }
+ ],
+ "/guides": [
+  {
+   "type": "cure / permanent cure",
+   "match": "100% cure",
+   "context": "u see online, on YouTube or WhatsApp: who says it, what evidence, and warning words like \"100% cure\". Draft: Awaiting medical review What Is the Placebo Effect? What the placebo effect is, "
+  },
+  {
+   "type": "cure / permanent cure",
+   "match": "cures from the root",
+   "context": "hs and the Facts Common beliefs about homeopathy, such as \"it has no side effects\" or \"it cures from the root\", checked against what health agencies and research say. Draft: Awaiting medical review H"
+  },
+  {
+   "type": "no side effects / risk-free",
+   "match": "no side effects",
+   "context": "w Homeopathy: Common Myths and the Facts Common beliefs about homeopathy, such as \"it has no side effects\" or \"it cures from the root\", checked against what health agencies and research say. Draf"
+  }
+ ],
+ "/diabetes-support-homeopathy-treatment": [
+  {
+   "type": "serious disease treatment",
+   "match": "cure diabetes",
+   "context": "I need eye, kidney and foot checks? Diabetes Support Often Asked Questions Can homeopathy cure diabetes? No. Diabetes needs care from a doctor. Never stop diabetes medicines or insulin. Sources"
+  }
+ ],
+ "/terms": [
+  {
+   "type": "guarantee",
+   "match": "Guarantee",
+   "context": "l situation mein turant apne doctor ya nearest emergency service ko contact karein. 3. No Guarantee of Results Homeopathic treatment ke results individual vary karte hain. Hum kisi bhi spec"
+  },
+  {
+   "type": "guarantee",
+   "match": "guarantee",
+   "context": "eopathic treatment ke results individual vary karte hain. Hum kisi bhi specific result ki guarantee nahi dete. Patient success stories website par sirf real experiences ko share karne ke li"
+  }
+ ],
+ "/piles-treatment-homeopathy-allahabad": [
+  {
+   "type": "avoid surgery claim",
+   "match": "Without Surgery",
+   "context": "should ask, and why a qualified doctor should guide every treatment plan. Piles Treatment Without Surgery: A Simple Patient Guide Learn about piles symptoms, food and lifestyle changes, and when "
+  },
+  {
+   "type": "avoid surgery claim",
+   "match": "without surgery",
+   "context": "oms, food and lifestyle changes, and when to ask a qualified doctor about piles treatment without surgery. Homeopathy for Constipation: What Helps and When to Get Checked Hard stools (constipatio"
+  }
+ ],
+ "/pcos-thyroid-homeopathy-treatment": [
+  {
+   "type": "serious disease treatment",
+   "match": "cure thyroid",
+   "context": "different, and which test to ask for. PCOS & Thyroid Often Asked Questions Can homeopathy cure thyroid problems? No. A slow thyroid usually needs a thyroid tablet for life. Never stop it witho"
+  }
+ ],
+ "/videos/diabetes-control-reel-hindi": [
+  {
+   "type": "serious disease treatment",
+   "match": "reverse diabetes",
+   "context": "ources , needs-edit ). Visible only on localhost. Review note: Caption and thumbnail use \"reverse diabetes naturally\". Needs careful review before any use. Compliance item L6: Schedule disease und"
+  }
+ ],
+ "/blog/homeopathy-myths-facts": [
+  {
+   "type": "success numbers",
+   "match": "thousands of patients",
+   "context": "homeopathy ne placebo se better results dikhaye hain. Meri 15 saal ki practice mein maine thousands of patients ko improve hote dekha hai. Myth 2: Homeopathy Bahut Slow Hai Sach: Acute conditions (UTI,"
+  }
+ ],
+ "/blog/homeopathy-during-chemotherapy": [
+  {
+   "type": "serious disease treatment",
+   "match": "cure cancer",
+   "context": "ion, not a diagnosis or prescription The most important fact Homeopathy does not treat or cure cancer. Putting off or stopping cancer treatment can cost lives. Stay away from any clinic that "
+  },
+  {
+   "type": "serious disease treatment",
+   "match": "cure cancer",
+   "context": "f or stopping cancer treatment can cost lives. Stay away from any clinic that says it can cure cancer. Help with side effects Some patients ask about homeopathy for side effects, like feeling"
+  },
+  {
+   "type": "serious disease treatment",
+   "match": "cure cancer",
+   "context": "eneral information, not a diagnosis or prescription. Often Asked Questions Can homeopathy cure cancer? No. Homeopathy does not treat or cure cancer. Putting off cancer treatment can cost a li"
+  },
+  {
+   "type": "serious disease treatment",
+   "match": "cure cancer",
+   "context": "ption. Often Asked Questions Can homeopathy cure cancer? No. Homeopathy does not treat or cure cancer. Putting off cancer treatment can cost a life. Can homeopathy help with chemo side effect"
+  }
+ ],
+ "/blog/homeopathy-for-constipation-adults": [
+  {
+   "type": "avoid surgery claim",
+   "match": "Without Surgery",
+   "context": "ids) : symptoms, care and when to see a doctor Keep reading on this topic Piles Treatment Without Surgery: A Simple Patient Guide Homeopathy for Acidity and Acid Reflux: Causes, Care and Warning "
+  },
+  {
+   "type": "avoid surgery claim",
+   "match": "Without Surgery",
+   "context": "on Free printable first-visit checklist Chat on WhatsApp Related Articles Piles Treatment Without Surgery: A Simple Patient Guide digestive Homeopathy for Acidity and Acid Reflux: Causes, Care an"
+  }
+ ],
+ "/blog/piles-ka-permanent-solution": [
+  {
+   "type": "cure / permanent cure",
+   "match": "Permanent Solution",
+   "context": "linic editorial team General health information, not a diagnosis or prescription Piles Ka Permanent Solution Bawaseer (Hemorrhoids) ek aise problem hai jisme log aksar embarrassment ki wajah se der "
+  },
+  {
+   "type": "avoid surgery claim",
+   "match": "Without Surgery",
+   "context": " Home Blog Piles Treatment Without Surgery: A Simple Patient Guide digestive 15 February 2024 Piles Treatment Without Surgery: A Sim"
+  },
+  {
+   "type": "avoid surgery claim",
+   "match": "Without Surgery",
+   "context": "atment Without Surgery: A Simple Patient Guide digestive 15 February 2024 Piles Treatment Without Surgery: A Simple Patient Guide Learn about piles symptoms, food and lifestyle changes, and when "
+  },
+  {
+   "type": "avoid surgery claim",
+   "match": "without surgery",
+   "context": "oms, food and lifestyle changes, and when to ask a qualified doctor about piles treatment without surgery. GH German Homoeopathic Clinic editorial team General health information, not a diagnosis"
+  },
+  {
+   "type": "avoid surgery claim",
+   "match": "surgery ki zarurat nahi",
+   "context": "karta hai. Kya Surgery Zaruri Hai? Nahi, necessarily nahi. Grade 1 aur Grade 2 piles mein surgery ki zarurat nahi hoti. Grade 3 mein bhi conservative treatment se improvement possible hai. Surgery Ki Lim"
+  }
+ ],
+ "/blog/kya-homeopathy-effective-hai": [
+  {
+   "type": "cure / permanent cure",
+   "match": "theek hue",
+   "context": "omeopathy se improve hue Piles ke patients jo surgery se bachna chahte the, homeopathy se theek hue Chronic skin conditions jo steroids se bas suppress ho rahi thi, homeopathy se permanentl"
+  },
+  {
+   "type": "cure / permanent cure",
+   "match": "permanently theek",
+   "context": " theek hue Chronic skin conditions jo steroids se bas suppress ho rahi thi, homeopathy se permanently theek hui Conclusion Homeopathy har condition mein perfect nahi hai aur koi bhi responsible doc"
+  },
+  {
+   "type": "avoid surgery claim",
+   "match": "Without Surgery",
+   "context": "his topic How to Stop Hair Fall Naturally: Homeopathy and Doctor Guidance Piles Treatment Without Surgery: A Simple Patient Guide PCOS Natural Treatment: Homeopathy, Lifestyle, and Medical Care D"
+  },
+  {
+   "type": "avoid surgery claim",
+   "match": "Without Surgery",
+   "context": "cles How to Stop Hair Fall Naturally: Homeopathy and Doctor Guidance hair Piles Treatment Without Surgery: A Simple Patient Guide digestive PCOS Natural Treatment: Homeopathy, Lifestyle, and Medi"
+  },
+  {
+   "type": "success numbers",
+   "match": "millions of patients",
+   "context": " bahut saare myths aur misconceptions hain. Kuch log isko \"just placebo\" kehte hain jabke millions of patients worldwide isse benefit lete hain. Aao hum objectively dekhen. Homeopathy Kya Hai? Homeopa"
+  }
+ ],
+ "/blog/homeopathy-for-allergic-rhinitis": [
+  {
+   "type": "cure / permanent cure",
+   "match": "Cured forever",
+   "context": "n, mould or pet hair. You sneeze, and your nose runs and itches. Your eyes may itch too. \"Cured forever\" promises Be careful of anyone who promises to cure it forever. Allergy often changes ove"
+  },
+  {
+   "type": "cure / permanent cure",
+   "match": "cured forever",
+   "context": "l information, not a diagnosis or prescription. Often Asked Questions Can nose allergy be cured forever? No treatment can honestly promise that. Allergy can be kept well under control. Allergy "
+  }
+ ],
+ "/blog/homeopathy-for-fissure-how-long": [
+  {
+   "type": "avoid surgery claim",
+   "match": "Without Surgery",
+   "context": "g on this topic Internal and External Piles Difference: Symptoms and Care Piles Treatment Without Surgery: A Simple Patient Guide Homeopathy for Constipation: What Helps and When to Get Checked I"
+  },
+  {
+   "type": "avoid surgery claim",
+   "match": "Without Surgery",
+   "context": "ternal and External Piles Difference: Symptoms and Care Health Conditions Piles Treatment Without Surgery: A Simple Patient Guide digestive Homeopathy for Constipation: What Helps and When to Get"
+  }
+ ],
+ "/blog/bhms-full-form-and-course-details": [
+  {
+   "type": "WHO endorsement",
+   "match": "Who approves",
+   "context": "full form of BHMS? Bachelor of Homoeopathic Medicine and Surgery. How many years is BHMS? Who approves BHMS colleges? Keep reading on this topic Can You Study Homeopathy (BHMS) Without NEET? b"
+  }
+ ],
+ "/blog/homeopathy-pregnancy-heartburn-and-constipation": [
+  {
+   "type": "avoid surgery claim",
+   "match": "Without Surgery",
+   "context": "IBS) : symptoms, care and when to see a doctor Keep reading on this topic Piles Treatment Without Surgery: A Simple Patient Guide Constipation in Children: Home Care and the Role of Homeopathy Ho"
+  },
+  {
+   "type": "avoid surgery claim",
+   "match": "Without Surgery",
+   "context": "on Free printable first-visit checklist Chat on WhatsApp Related Articles Piles Treatment Without Surgery: A Simple Patient Guide digestive Constipation in Children: Home Care and the Role of Hom"
+  }
+ ],
+ "/blog/acidity-and-gas-difference": [
+  {
+   "type": "avoid surgery claim",
+   "match": "Without Surgery",
+   "context": "d When to Get Checked Stomach Ache After a Party or Oily Food: What to Do Piles Treatment Without Surgery: A Simple Patient Guide difference between acidity and gas Have a question about this? Ta"
+  },
+  {
+   "type": "avoid surgery claim",
+   "match": "Without Surgery",
+   "context": "ons Stomach Ache After a Party or Oily Food: What to Do Health Conditions Piles Treatment Without Surgery: A Simple Patient Guide digestive Heartburn and Constipation in Pregnancy: Safe Steps and"
+  }
+ ],
+ "/blog/internal-and-external-piles-difference": [
+  {
+   "type": "avoid surgery claim",
+   "match": "Without Surgery",
+   "context": "ng on this topic Anal Fissure and Homeopathy: How Long Does Healing Take? Piles Treatment Without Surgery: A Simple Patient Guide Homeopathy for Constipation: What Helps and When to Get Checked I"
+  },
+  {
+   "type": "avoid surgery claim",
+   "match": "Without Surgery",
+   "context": "nal Fissure and Homeopathy: How Long Does Healing Take? Health Conditions Piles Treatment Without Surgery: A Simple Patient Guide digestive Homeopathy for Constipation: What Helps and When to Get"
+  }
+ ],
+ "/blog/homeopathy-for-acidity-and-acid-reflux": [
+  {
+   "type": "avoid surgery claim",
+   "match": "Without Surgery",
+   "context": "ms, Causes and Relief Stomach Ache After a Party or Oily Food: What to Do Piles Treatment Without Surgery: A Simple Patient Guide homeopathic medicine for acidity Have a question about this? Talk"
+  },
+  {
+   "type": "avoid surgery claim",
+   "match": "Without Surgery",
+   "context": "ons Stomach Ache After a Party or Oily Food: What to Do Health Conditions Piles Treatment Without Surgery: A Simple Patient Guide digestive Heartburn and Constipation in Pregnancy: Safe Steps and"
+  }
+ ],
+ "/blog/buying-homeopathic-medicine-online": [
+  {
+   "type": "serious disease treatment",
+   "match": "cure diabetes",
+   "context": "y heat. For example, it is not leaking or melted. Stay away from Products that promise to cure diabetes, cancer, not being able to have children, sex problems, weight problems or other serious "
+  }
+ ],
+ "/blog/pcos-natural-treatment-guide": [
+  {
+   "type": "guarantee",
+   "match": "guarantee",
+   "context": "tural pregnancy achieve hui hai many patients ne Results individual vary karte hain – koi guarantee nahi di jaati. PCOS se pareshan hain? Dr Adnan Ahmad se consultation lein. Related Health"
+  },
+  {
+   "type": "serious disease treatment",
+   "match": "cysts reduce",
+   "context": "xis (HPO axis) ko normalize karta hai 2. Insulin sensitivity improve karta hai 3. Ovarian cysts reduce karne mein help karta hai 4. Menstrual cycle restore karta hai 5. Associated symptoms (ha"
+  }
+ ],
+ "/blog/stomach-ache-after-party-oily-food": [
+  {
+   "type": "avoid surgery claim",
+   "match": "Without Surgery",
+   "context": "en to Get Checked Acidity and Gas Difference: Symptoms, Causes and Relief Piles Treatment Without Surgery: A Simple Patient Guide stomach ache after party Have a question about this? Talk to Dr A"
+  },
+  {
+   "type": "avoid surgery claim",
+   "match": "Without Surgery",
+   "context": "Acidity and Gas Difference: Symptoms, Causes and Relief Health Conditions Piles Treatment Without Surgery: A Simple Patient Guide digestive Heartburn and Constipation in Pregnancy: Safe Steps and"
+  }
+ ],
+ "/policies/medical-review-policy": [
+  {
+   "type": "no side effects / risk-free",
+   "match": "no side effects",
+   "context": "wer checks The facts match the sources we list. No promises of a cure, a sure result, or \"no side effects\". Danger signs, and when to get help fast, are listed where needed. Readers are told not "
+  }
+ ],
+ "/guides/when-we-refer-you": [
+  {
+   "type": "guarantee",
+   "match": "guaranteed",
+   "context": "or go to the nearest hospital emergency department. What we will not do Promise a cure or guaranteed result. Tell you to stop prescribed medicine. Discourage you from seeing other doctors. S"
+  }
+ ],
+ "/guides/homeopathy-doctor-kaise-chune": [
+  {
+   "type": "cure / permanent cure",
+   "match": "permanent cure",
+   "context": "in jo registered ho, apni degree aur registration number bataye, fees pehle saaf bataye, \"permanent cure\" jaisa vaada na kare, aapki reports aur dawaiyon ke baare mein poochhe, aur zaroorat ho t"
+  },
+  {
+   "type": "cure / permanent cure",
+   "match": "100% cure",
+   "context": "erious problem mein doosre doctor ya hospital ke paas bhejne ki baat karte hain ya nahi. \"100% cure\" ya \"permanent ilaaj\" jaise vaade nahi karte. Khatre ke signal Insulin, thyroid ya BP ki "
+  },
+  {
+   "type": "ranking / superlative",
+   "match": "Top 10",
+   "context": "Lambe package ka poora paisa pehle maangna. Degree ya registration batane se mana karna. \"Top 10 doctor\" lists ke baare mein Bahut si \"top 10\" lists paid directories hoti hain. Inse naam"
+  },
+  {
+   "type": "ranking / superlative",
+   "match": "top 10",
+   "context": "egree ya registration batane se mana karna. \"Top 10 doctor\" lists ke baare mein Bahut si \"top 10\" lists paid directories hoti hain. Inse naam milte hain, lekin registration aur independe"
+  }
+ ],
+ "/guides/how-to-tell-if-health-information-is-trustworthy": [
+  {
+   "type": "cure / permanent cure",
+   "match": "100% cure",
+   "context": "hat treatment cannot do. Clear address, phone and registration details you can check. No \"100% cure\", \"guaranteed\" or \"no side effects\" claims. No anonymous or unverifiable testimonials. Pr"
+  },
+  {
+   "type": "guarantee",
+   "match": "guaranteed",
+   "context": " cannot do. Clear address, phone and registration details you can check. No \"100% cure\", \"guaranteed\" or \"no side effects\" claims. No anonymous or unverifiable testimonials. Privacy policy a"
+  },
+  {
+   "type": "no side effects / risk-free",
+   "match": "no side effects",
+   "context": "r address, phone and registration details you can check. No \"100% cure\", \"guaranteed\" or \"no side effects\" claims. No anonymous or unverifiable testimonials. Privacy policy and medical disclaimer"
+  }
+ ],
+ "/guides/how-to-evaluate-health-claims": [
+  {
+   "type": "cure / permanent cure",
+   "match": "100% cure",
+   "context": "e supports it, and whether trusted health agencies agree. Be very cautious of words like \"100% cure\", \"miracle\", \"secret\" or \"doctors don't want you to know\". Five questions Who is behind i"
+  },
+  {
+   "type": "cure / permanent cure",
+   "match": "100% cure",
+   "context": "ews agree? When was it written? Is it up to date? Warning words Phrase Why to be careful \"100% cure\" / \"permanent cure\" Very few treatments cure everyone \"No side effects\" Anything that wor"
+  },
+  {
+   "type": "cure / permanent cure",
+   "match": "permanent cure",
+   "context": "n was it written? Is it up to date? Warning words Phrase Why to be careful \"100% cure\" / \"permanent cure\" Very few treatments cure everyone \"No side effects\" Anything that works can have side ef"
+  },
+  {
+   "type": "no side effects / risk-free",
+   "match": "No side effects",
+   "context": "hrase Why to be careful \"100% cure\" / \"permanent cure\" Very few treatments cure everyone \"No side effects\" Anything that works can have side effects \"Avoid surgery\" / \"no need for medicine\" Can d"
+  }
+ ],
+ "/guides/how-to-choose-a-homeopathic-doctor": [
+  {
+   "type": "cure / permanent cure",
+   "match": "permanent cure",
+   "context": "who is registered, shows a real qualification, explains fees clearly, avoids promises of \"permanent cure\", asks for your reports and medicines, and tells you when you need another doctor. Use on"
+  },
+  {
+   "type": "cure / permanent cure",
+   "match": "100% cure",
+   "context": "hould be something the doctor can show, not just a number on a banner. Honest claims: no \"100% cure\", \"permanent cure\", \"no side effects\" or \"no surgery ever\". Asks about everything you tak"
+  },
+  {
+   "type": "cure / permanent cure",
+   "match": "permanent cure",
+   "context": "thing the doctor can show, not just a number on a banner. Honest claims: no \"100% cure\", \"permanent cure\", \"no side effects\" or \"no surgery ever\". Asks about everything you take: prescriptions, "
+  },
+  {
+   "type": "cure / permanent cure",
+   "match": "permanent cure",
+   "context": "ree Certificate displayed in clinic or on request Honest claims Promises of guaranteed or permanent cure are a red flag Read the website and listen to how options are explained Asks about your m"
+  },
+  {
+   "type": "cure / permanent cure",
+   "match": "100% cure",
+   "context": " Clear fees Avoids surprises Ask for consultation and medicine charges upfront Red flags \"100% cure\", \"permanent cure\" or \"no side effects ever\" claims. Advice to stop insulin, thyroid, blo"
+  },
+  {
+   "type": "cure / permanent cure",
+   "match": "permanent cure",
+   "context": "voids surprises Ask for consultation and medicine charges upfront Red flags \"100% cure\", \"permanent cure\" or \"no side effects ever\" claims. Advice to stop insulin, thyroid, blood pressure or oth"
+  },
+  {
+   "type": "guarantee",
+   "match": "guaranteed",
+   "context": "e standard degree Certificate displayed in clinic or on request Honest claims Promises of guaranteed or permanent cure are a red flag Read the website and listen to how options are explained"
+  },
+  {
+   "type": "no side effects / risk-free",
+   "match": "no side effects",
+   "context": "an show, not just a number on a banner. Honest claims: no \"100% cure\", \"permanent cure\", \"no side effects\" or \"no surgery ever\". Asks about everything you take: prescriptions, supplements and rep"
+  },
+  {
+   "type": "no side effects / risk-free",
+   "match": "no side effects",
+   "context": "for consultation and medicine charges upfront Red flags \"100% cure\", \"permanent cure\" or \"no side effects ever\" claims. Advice to stop insulin, thyroid, blood pressure or other prescribed medicin"
+  },
+  {
+   "type": "ranking / superlative",
+   "match": "top 10",
+   "context": ": Pending Updated: 2026-12-10 Short answer There is no official ranking of the \"best\" or \"top 10\" homeopathic doctors in Prayagraj (Allahabad). The best doctor for you is one who is regi"
+  },
+  {
+   "type": "ranking / superlative",
+   "match": "best doctor",
+   "context": "icial ranking of the \"best\" or \"top 10\" homeopathic doctors in Prayagraj (Allahabad). The best doctor for you is one who is registered, shows a real qualification, explains fees clearly, avoi"
+  },
+  {
+   "type": "ranking / superlative",
+   "match": "top 3",
+   "context": "homeopathy doctor in Allahabad\" list? No. Government bodies do not rank doctors. \"Best\", \"top 3\", \"top 5\" or \"top 10\" lists online are made by directories, advertisers or individual web"
+  },
+  {
+   "type": "ranking / superlative",
+   "match": "top 5",
+   "context": "y doctor in Allahabad\" list? No. Government bodies do not rank doctors. \"Best\", \"top 3\", \"top 5\" or \"top 10\" lists online are made by directories, advertisers or individual websites usi"
+  },
+  {
+   "type": "ranking / superlative",
+   "match": "top 10",
+   "context": " Allahabad\" list? No. Government bodies do not rank doctors. \"Best\", \"top 3\", \"top 5\" or \"top 10\" lists online are made by directories, advertisers or individual websites using their own"
+  },
+  {
+   "type": "ranking / superlative",
+   "match": "best doctor",
+   "context": "for long packages upfront. Refusal to share qualification or registration details. About \"best doctor\" and \"top 10\" lists Many \"top 10\" lists are paid directories or ranked by their own rules"
+  },
+  {
+   "type": "ranking / superlative",
+   "match": "top 10",
+   "context": "upfront. Refusal to share qualification or registration details. About \"best doctor\" and \"top 10\" lists Many \"top 10\" lists are paid directories or ranked by their own rules. Use them to"
+  },
+  {
+   "type": "ranking / superlative",
+   "match": "top 10",
+   "context": "share qualification or registration details. About \"best doctor\" and \"top 10\" lists Many \"top 10\" lists are paid directories or ranked by their own rules. Use them to find names, then ch"
+  },
+  {
+   "type": "ranking / superlative",
+   "match": "top 10",
+   "context": "r medicines and reports, and refers you when needed. Use the 10 checks on this page. Are \"top 10 homeopathy doctors in Prayagraj\" lists reliable? They can help you find names, but they a"
+  }
+ ],
+ "/guides/homeopathy-myths-and-facts": [
+  {
+   "type": "no side effects / risk-free",
+   "match": "no side effects",
+   "context": "e evidence shows homeopathy cures any disease (NHMRC 2015 review of 176 studies). \"It has no side effects, so it is always safe.\" Highly diluted remedies are unlikely to cause direct harm, but so"
+  }
+ ],
+ "/guides/homeopathy-evidence-kaise-samjhein": [
+  {
+   "type": "cure / permanent cure",
+   "match": "100% cure",
+   "context": "t kya hai: research ya sirf kisi ki kahani? Kya sarkari health agencies sahmat hain? Kya \"100% cure\" ya \"15 minute mein aaram\" jaise shabd hain? Zaroori baat Insulin, thyroid, BP ya asthma "
+  }
+ ],
+ "/guides/homeopathy-evidence-and-limitations": [
+  {
+   "type": "guarantee",
+   "match": "guarantee",
+   "context": "be due to natural recovery or the placebo effect. No treatment, including homeopathy, can guarantee results. How to use homeopathy more safely Get a proper diagnosis first, especially for n"
+  }
+ ]
+}

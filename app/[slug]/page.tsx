@@ -17,6 +17,7 @@ import { FAQSchema, BreadcrumbSchema } from '@/components/StructuredData';
 import { getDiseaseReview } from '@/lib/content/disease-review';
 import { STATUS_LABEL } from '@/lib/content';
 import { getConditionGuide } from '@/lib/content/condition-guides';
+import { withSeo } from '@/lib/seo/metadata';
 
 export async function generateStaticParams() {
   return getAllSlugs().map((slug) => ({ slug }));
@@ -27,7 +28,7 @@ export async function generateMetadata({ params }: { params: { slug: string } })
   if (!disease) return { title: 'Not Found' };
 
   const review = getDiseaseReview(disease.slug);
-  return {
+  return withSeo(`/${disease.slug}`, {
     title: disease.metaTitle,
     description: review.metaDescription || disease.metaDescription,
     robots: review.indexable ? { index: true, follow: true } : { index: false, follow: true },
@@ -47,7 +48,7 @@ export async function generateMetadata({ params }: { params: { slug: string } })
     alternates: {
       canonical: `${siteConfig.url}/${disease.slug}`,
     },
-  };
+  });
 }
 
 export default function DiseasePage({ params }: { params: { slug: string } }) {

@@ -7,7 +7,9 @@
     "build": "next build",
     "start": "next start",
     "lint": "next lint",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "seo:qa": "node scripts/seo-metadata-qa.mjs",
+    "seo:reports": "python3 -I scripts/seo/build_reports.py"
   },
   "dependencies": {
     "@hookform/resolvers": "^3.9.0",

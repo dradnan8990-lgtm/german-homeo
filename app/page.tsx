@@ -10,10 +10,11 @@ import type { Metadata } from 'next';
 import ShortsRail from '@/components/ShortsRail';
 import HeroVideoShowcase, { type ShowcaseVideo } from '@/components/HeroVideoShowcase';
 import { videos as allVideos, isVideoVisible, formatDuration } from '@/lib/content/videos';
+import { withSeo } from '@/lib/seo/metadata';
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withSeo('/', {
   alternates: { canonical: siteConfig.url },
-};
+});
 
 const stats = [
   { icon: Users, label: 'Clinic', value: 'Prayagraj' },

@@ -4,16 +4,17 @@ import type { Metadata } from 'next';
 import { MapPin, Phone, Clock, AlertCircle } from 'lucide-react';
 import { clinic, isPublic, verifiedBranches, telHref, phoneLabel, SITE_URL } from '@/lib/clinic';
 import { PREVIEW } from '@/lib/content';
+import { withSeo } from '@/lib/seo/metadata';
 
 const live = verifiedBranches();
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withSeo('/clinic-locations', {
   title: 'Clinic Locations in Prayagraj (Allahabad) – German Homoeopathic Clinic',
   description: 'Addresses, directions and contact details for German Homoeopathic Clinic branches in Prayagraj (Allahabad).',
   alternates: { canonical: `${SITE_URL}/clinic-locations` },
   // Branch hub is indexable only once at least one branch address is verified (no doorway pages)
   robots: live.length ? { index: true, follow: true } : { index: false, follow: true },
-};
+});
 
 export default function ClinicLocationsPage() {
   // Unverified branches are shown only in development/preview, clearly labelled.

@@ -1,0 +1,10 @@
+{
+  "title": { "min": 30, "max": 60, "targetMin": 45, "targetMax": 58, "maxPixels": 580 },
+  "description": { "min": 70, "max": 160, "targetMin": 120, "targetMax": 155, "maxPixels": 920 },
+  "bannedPhrases": [
+    "permanent cure", "permanently cure", "guaranteed", "guarantee", "100% cure", "100% safe",
+    "no side effects", "risk-free", "number one", "no. 1 ", "number 1", "#1", "top 1", "top 3", "top 10",
+    "best doctor", "best homeopathic doctor in", "award-winning", "highly rated", "cures cancer",
+    "without surgery guaranteed", "cyst reduction", "reduce cysts", "fertility improvement"
+  ]
+}

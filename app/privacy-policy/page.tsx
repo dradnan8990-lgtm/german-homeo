@@ -1,11 +1,12 @@
 import type { Metadata } from 'next';
 import { siteConfig } from '@/lib/site-config';
+import { withSeo } from '@/lib/seo/metadata';
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withSeo('/privacy-policy', {
   title: 'Privacy Policy | Dr Adnan Ahmad Homeopathy',
   description: 'Privacy policy – aapki personal information kaise collect aur use ki jaati hai.',
   alternates: { canonical: `${siteConfig.url}/privacy-policy` },
-};
+});
 
 export default function PrivacyPolicyPage() {
   return (

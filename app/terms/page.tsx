@@ -1,11 +1,12 @@
 import type { Metadata } from 'next';
 import { siteConfig, DISCLAIMER } from '@/lib/site-config';
+import { withSeo } from '@/lib/seo/metadata';
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withSeo('/terms', {
   title: 'Terms of Use | Dr Adnan Ahmad Homeopathy',
   description: 'Website use ki terms and conditions, medical disclaimer aur liability information.',
   alternates: { canonical: `${siteConfig.url}/terms` },
-};
+});
 
 export default function TermsPage() {
   return (

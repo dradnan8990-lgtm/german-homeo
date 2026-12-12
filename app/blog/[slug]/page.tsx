@@ -13,6 +13,7 @@ import { FAQSchema } from '@/components/StructuredData';
 import BlogClips, { type BlogClip } from '@/components/BlogClips';
 import { videos, isVideoVisible } from '@/lib/content/videos';
 import BookButton from '@/components/booking/BookButton';
+import { withSeo } from '@/lib/seo/metadata';
 
 /** No blog post has a recorded medical review yet. Posts with serious-condition or cure framing are noindexed until rewritten and approved. */
 const NOINDEX_UNTIL_REVIEWED = new Set(['piles-ka-permanent-solution', 'pcos-natural-treatment-guide']);
@@ -25,8 +26,8 @@ export async function generateMetadata({ params }: { params: { slug: string } })
   const post = getBlogPostBySlug(params.slug);
   if (!post) return { title: 'Not Found' };
 
-  return {
-    title: post.query ? { absolute: post.metaTitle } : post.metaTitle,
+  return withSeo(`/blog/${post.slug}`, {
+    title: { absolute: post.metaTitle },
     description: post.metaDescription,
     robots: post.draft || NOINDEX_UNTIL_REVIEWED.has(post.slug) ? { index: false, follow: true } : { index: true, follow: true },
     openGraph: {
@@ -45,7 +46,7 @@ export async function generateMetadata({ params }: { params: { slug: string } })
     alternates: {
       canonical: `${siteConfig.url}/blog/${post.slug}`,
     },
-  };
+  });
 }
 
 function renderMarkdown(content: string) {

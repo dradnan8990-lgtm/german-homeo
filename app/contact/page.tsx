@@ -6,13 +6,14 @@ import { telHref, waHref, verifiedBranches, isPublic } from '@/lib/clinic';
 import LeadForm from '@/components/LeadForm';
 import LocationVideo from '@/components/LocationVideo';
 import CTASection from '@/components/CTASection';
+import { withSeo } from '@/lib/seo/metadata';
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withSeo('/contact', {
   title: 'Contact Dr Adnan Ahmad – Homeopathy Clinic Allahabad',
   description:
     'Contact Dr Adnan Ahmad, homeopathic doctor in Allahabad (Prayagraj). Call, WhatsApp, or send an online enquiry for homeopathy visit across India.',
   alternates: { canonical: `${siteConfig.url}/contact` },
-};
+});
 
 export default function ContactPage() {
   const waUrl = waHref(siteConfig.whatsappMessage);

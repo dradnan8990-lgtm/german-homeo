@@ -29,6 +29,7 @@ function resolveOtherRefs(refs: string[]): Array<{ href: string; label: string }
 import { BreadcrumbSchema, ArticleSchema } from '@/components/StructuredData';
 import CTASection from '@/components/CTASection';
 import { SITE_URL } from '@/lib/clinic';
+import { withSeo } from '@/lib/seo/metadata';
 
 const PILLAR_LABEL: Record<ContentPage['pillar'], { name: string; href: string }> = {
   'clinic-doctor': { name: 'Patient Guides', href: '/guides' },
@@ -56,14 +57,14 @@ export function contentMetadata(p: ContentPage): Metadata {
       alt.forEach((a) => (languages[HREFLANG[a.language]] = contentUrl(a)));
     }
   }
-  return {
+  return withSeo(contentPath(p), {
     title: p.title,
     description: p.metaDescription,
     alternates: { canonical: url, ...(Object.keys(languages).length ? { languages } : {}) },
     robots: isIndexable(p) ? { index: true, follow: true } : { index: false, follow: true },
     openGraph: { title: p.title, description: p.metaDescription, url, type: 'article', locale: p.language === 'hi' ? 'hi_IN' : 'en_IN', images: [ogImage(p.h1 || p.title)] },
     twitter: { card: 'summary_large_image', title: p.title, description: p.metaDescription, images: [ogImage(p.h1 || p.title).url] },
-  };
+  });
 }
 
 function BlockView({ b }: { b: Block }) {

@@ -5,13 +5,14 @@ import { siteConfig } from '@/lib/site-config';
 import { waHref, doctor } from '@/lib/clinic';
 import CTASection from '@/components/CTASection';
 import BookButton from '@/components/booking/BookButton';
+import { withSeo } from '@/lib/seo/metadata';
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withSeo('/about', {
   title: 'About Dr Adnan Ahmad – Homeopathic Doctor Allahabad (Prayagraj)',
   description:
     'About Dr Adnan Ahmad, homeopathic doctor at German Homoeopathic Clinic, Prayagraj (Allahabad): visit approach, verified credentials and how to contact the clinic.',
   alternates: { canonical: `${siteConfig.url}/about` },
-};
+});
 
 const credentials = [
   doctor.qualification.status === 'verified' ? `Qualification: ${doctor.qualification.value}` : 'Qualification: being verified',

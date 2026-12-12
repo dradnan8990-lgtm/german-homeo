@@ -6,16 +6,17 @@ import CTASection from '@/components/CTASection';
 import { BreadcrumbSchema } from '@/components/StructuredData';
 import { videos, visibleVideos, isVideoLive, formatDuration } from '@/lib/content/videos';
 import { PREVIEW, STATUS_LABEL } from '@/lib/content';
+import { withSeo } from '@/lib/seo/metadata';
 
 const anyLive = videos.some(isVideoLive);
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withSeo('/videos', {
   title: 'Health Videos in Hindi by Dr Adnan Ahmad',
   description:
     'Hindi health education videos by Dr Adnan Ahmad, German Homoeopathic Clinic, Prayagraj: arthritis, kidney stones, fatty liver, piles, hair fall, cough, fever and child health, with summaries, transcripts and safety notes.',
   alternates: { canonical: `${siteConfig.url}/videos` },
   robots: anyLive ? { index: true, follow: true } : { index: false, follow: true },
-};
+});
 
 const thumb = (v: { platform: string; platformId: string }) =>
   v.platform === 'youtube' ? `https://i.ytimg.com/vi/${v.platformId}/hqdefault.jpg` : null;

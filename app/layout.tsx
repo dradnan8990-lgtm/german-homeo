@@ -18,9 +18,12 @@ export const metadata: Metadata = {
   viewport: { width: 'device-width', initialScale: 1, interactiveWidget: 'resizes-content' },
   metadataBase: new URL(siteConfig.url),
   verification: { google: 'sayYnVBZoviHRTyQgV6rIJQ6Bj_hgmAQweg5pTtwHXs' },
+  // No site-wide suffix: the old template added " | German Homoeopathic Clinic, Prayagraj" to
+  // every page, which pushed most titles past 60 characters and repeated the city and brand.
+  // Each page's title now comes from lib/seo/page-metadata.json (see lib/seo/metadata.ts).
   title: {
     default: siteConfig.title,
-    template: `%s | ${siteConfig.clinicName}, Prayagraj`,
+    template: '%s',
   },
   description: siteConfig.description,
   applicationName: siteConfig.clinicName,

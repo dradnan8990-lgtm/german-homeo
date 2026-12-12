@@ -1,0 +1,1614 @@
+{
+ "summary": {
+  "pages": 159,
+  "sitemapUrls": 145,
+  "noindex": 14,
+  "fails": [],
+  "warnings": [
+   [
+    "claim phrase (human check)",
+    1
+   ]
+  ]
+ },
+ "fails": [],
+ "warns": [
+  {
+   "url": "/terms",
+   "check": "claim phrase (human check)",
+   "detail": "guarantee"
+  }
+ ],
+ "pages": [
+  {
+   "url": "/about",
+   "title": "Dr. Adnan Ahmad | Homeopathic Doctor in Prayagraj",
+   "desc": "Meet Dr. Adnan Ahmad of German Homoeopathic Clinic, Prayagraj (Allahabad). See how the doctor works, which facts are verified, and how to book.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/about",
+   "ogTitle": "Dr. Adnan Ahmad | Homeopathic Doctor in Prayagraj",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/acne-homeopathy-treatment",
+   "title": "Acne and Pimples: Causes, Skin Care and Homeopathy",
+   "desc": "Learn what causes pimples, simple daily skin care, signs that need a skin doctor, and how a homeopathy visit works in Prayagraj.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/acne-homeopathy-treatment",
+   "ogTitle": "Acne and Pimples: Causes, Skin Care and Homeopathy",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/alopecia-areata-homeopathy-treatment",
+   "title": "Alopecia Areata: Round Bald Patches and Homeopathy",
+   "desc": "Round bald patches can grow back on their own. Learn the causes, helpful tests, when to see a skin doctor, and what a homeopathy visit involves.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/alopecia-areata-homeopathy-treatment",
+   "ogTitle": "Alopecia Areata: Round Bald Patches and Homeopathy",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/asthma-allergy-homeopathy-treatment",
+   "title": "Asthma and Allergy: Triggers and Emergency Signs",
+   "desc": "Know common asthma and allergy triggers, why inhalers matter, and the breathing danger signs that need a hospital right away.",
+   "robots": "noindex, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/asthma-allergy-homeopathy-treatment",
+   "ogTitle": "Asthma and Allergy: Triggers and Emergency Signs",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/blog/acidity-and-gas-difference",
+   "title": "Acidity and Gas Difference: Symptoms, Causes, Relief",
+   "desc": "Acidity burns, gas makes you feel full. Learn how to tell them apart, what helps at home, and the warning signs to watch for.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/acidity-and-gas-difference",
+   "ogTitle": "Acidity and Gas Difference: Symptoms, Causes, Relief",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/blog/arnica-during-pregnancy-and-birth",
+   "title": "Arnica During Pregnancy and Birth: Is It Safe?",
+   "desc": "Homeopathic arnica vs the arnica plant vs arnica cream in pregnancy and after birth, and what to ask your doctor.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/arnica-during-pregnancy-and-birth",
+   "ogTitle": "Arnica During Pregnancy and Birth: Is It Safe?",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/blog/asthma-dama-me-homeopathy",
+   "title": "दमा (अस्थमा) में होम्योपैथी: ज़रूरी जानकारी",
+   "desc": "दमे में इनहेलर क्यों ज़रूरी है, ट्रिगर से कैसे बचें, होम्योपैथी की भूमिका और खतरे के लक्षण।",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/asthma-dama-me-homeopathy",
+   "ogTitle": "दमा (अस्थमा) में होम्योपैथी: ज़रूरी जानकारी",
+   "articleLang": "hi",
+   "hasDevanagariTitle": true
+  },
+  {
+   "url": "/blog/bhms-full-form-and-course-details",
+   "title": "BHMS Full Form, Course Length and Subjects",
+   "desc": "BHMS full form, how long the course is, what students learn, who approves colleges, and how to check a college in India.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/bhms-full-form-and-course-details",
+   "ogTitle": "BHMS Full Form, Course Length and Subjects",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/blog/buying-homeopathic-medicine-online",
+   "title": "Buying Homeopathic Medicine Online: How to Avoid Fakes",
+   "desc": "A checklist for buying homeopathic medicines online safely, and \"cure\" promises that are against the law in India.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/buying-homeopathic-medicine-online",
+   "ogTitle": "Buying Homeopathic Medicine Online: How to Avoid Fakes",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/blog/can-homeopathy-and-ayurvedic-be-taken-together",
+   "title": "Homeopathy and Ayurvedic Medicine Together: Is It Safe?",
+   "desc": "Can you take homeopathic and Ayurvedic medicines together? Why Ayurvedic herbs need care, and tips to stay safe.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/can-homeopathy-and-ayurvedic-be-taken-together",
+   "ogTitle": "Homeopathy and Ayurvedic Medicine Together: Is It Safe?",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/blog/can-homeopathy-cure-arthritis",
+   "title": "Can Homeopathy Cure Arthritis? An Honest Answer",
+   "desc": "Types of joint pain, why early diagnosis matters, treatments with good proof, and an honest look at what homeopathy can and cannot do.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/can-homeopathy-cure-arthritis",
+   "ogTitle": "Can Homeopathy Cure Arthritis? An Honest Answer",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/blog/can-homeopathy-cure-sinus",
+   "title": "Can Homeopathy Cure Sinusitis? An Honest Answer",
+   "desc": "Short and long-term sinus problems, what helps, an honest look at homeopathy, and the warning signs that need a doctor.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/can-homeopathy-cure-sinus",
+   "ogTitle": "Can Homeopathy Cure Sinusitis? An Honest Answer",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/blog/can-homeopathy-doctor-practice-allopathy",
+   "title": "Can a Homeopathy Doctor Give Allopathy or Do Surgery?",
+   "desc": "What Indian rules say about homeopathy doctors giving modern medicines or doing operations, and what it means for you.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/can-homeopathy-doctor-practice-allopathy",
+   "ogTitle": "Can a Homeopathy Doctor Give Allopathy or Do Surgery?",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/blog/can-i-take-homeopathy-with-allopathic-medicine",
+   "title": "Homeopathy and Allopathic Medicine Together: Is It Safe?",
+   "desc": "Rules for taking homeopathic and allopathic medicines together, which medicines you must never stop, and when to be careful.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/can-i-take-homeopathy-with-allopathic-medicine",
+   "ogTitle": "Homeopathy and Allopathic Medicine Together: Is It Safe?",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/blog/can-kidney-stone-pass-on-its-own",
+   "title": "Can a Kidney Stone Pass on Its Own? Size and Time",
+   "desc": "Which stone sizes pass on their own, how long it takes, signs, tests and emergency signs. Video from a Prayagraj doctor.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/can-kidney-stone-pass-on-its-own",
+   "ogTitle": "Can a Kidney Stone Pass on Its Own? Size and Time",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/blog/can-you-study-homeopathy-without-neet",
+   "title": "Can You Study BHMS Without NEET? Admission Facts",
+   "desc": "To join BHMS in India, you must pass NEET-UG. How counselling works and why to stay away from \"no NEET\" offers.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/can-you-study-homeopathy-without-neet",
+   "ogTitle": "Can You Study BHMS Without NEET? Admission Facts",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/blog/child-stomach-pain-when-to-worry",
+   "title": "Child Stomach Pain: Causes, Home Care, When to Worry",
+   "desc": "Common causes of stomach pain in children, pain around the belly button, home care and danger signs. Short video from a Prayagraj doctor.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/child-stomach-pain-when-to-worry",
+   "ogTitle": "Child Stomach Pain: Causes, Home Care, When to Worry",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/blog/coffee-and-homeopathic-medicine",
+   "title": "Coffee and Homeopathic Medicine: Can You Drink It?",
+   "desc": "Can you drink coffee while taking homeopathic medicine? Where this rule comes from, what the proof says, and simple advice.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/coffee-and-homeopathic-medicine",
+   "ogTitle": "Coffee and Homeopathic Medicine: Can You Drink It?",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/blog/does-homeopathic-medicine-expire",
+   "title": "Does Homeopathic Medicine Expire? Shelf Life Guide",
+   "desc": "Homeopathic medicines can go bad. How to read the label, keep them well, and know when to throw a bottle away.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/does-homeopathic-medicine-expire",
+   "ogTitle": "Does Homeopathic Medicine Expire? Shelf Life Guide",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/blog/does-homeopathy-contain-alcohol",
+   "title": "Does Homeopathic Medicine Contain Alcohol?",
+   "desc": "Which homeopathic medicines have alcohol, who should be careful, and alcohol-free choices to ask for.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/does-homeopathy-contain-alcohol",
+   "ogTitle": "Does Homeopathic Medicine Contain Alcohol?",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/blog/does-homeopathy-have-side-effects",
+   "title": "Does Homeopathy Have Side Effects? An Honest Answer",
+   "desc": "Watered-down homeopathic medicines rarely cause side effects, but there are real risks. What they are and how to avoid them.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/does-homeopathy-have-side-effects",
+   "ogTitle": "Does Homeopathy Have Side Effects? An Honest Answer",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/blog/does-homeopathy-work-for-acne",
+   "title": "Does Homeopathy Work for Acne? Causes, Care, Proof",
+   "desc": "What causes pimples, a simple skin routine, treatments that work, and an honest look at homeopathy for acne.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/does-homeopathy-work-for-acne",
+   "ogTitle": "Does Homeopathy Work for Acne? Causes, Care, Proof",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/blog/does-homeopathy-work-for-hair-regrowth",
+   "title": "Does Homeopathy Work for Hair Regrowth?",
+   "desc": "Common causes of hair fall, tests that help, treatments with good proof, and an honest look at homeopathy for hair regrowth.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/does-homeopathy-work-for-hair-regrowth",
+   "ogTitle": "Does Homeopathy Work for Hair Regrowth?",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/blog/ear-discharge-causes-and-treatment",
+   "title": "Ear Discharge Causes and Hearing Loss: When to Worry",
+   "desc": "Why fluid comes out of the ear, what not to put in it, hearing loss in children, and when to see an ENT doctor. With a short video.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/ear-discharge-causes-and-treatment",
+   "ogTitle": "Ear Discharge Causes and Hearing Loss: When to Worry",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/blog/eggs-and-homeopathic-medicine",
+   "title": "Eggs, Meat, Fish During Homeopathic Medicine: Allowed?",
+   "desc": "You do not need to be vegetarian for homeopathy. When food changes do matter, based on your health problem.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/eggs-and-homeopathic-medicine",
+   "ogTitle": "Eggs, Meat, Fish During Homeopathic Medicine: Allowed?",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/blog/fatty-liver-symptoms-and-grades",
+   "title": "Fatty Liver Symptoms and Grades 1, 2, 3 Explained",
+   "desc": "What fatty liver grades 1, 2 and 3 on an ultrasound mean, signs in men and women, tests, and the habits that help most.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/fatty-liver-symptoms-and-grades",
+   "ogTitle": "Fatty Liver Symptoms and Grades 1, 2, 3 Explained",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/blog/gathiya-rheumatoid-arthritis-homeopathy",
+   "title": "गठिया (रूमेटाइड आर्थराइटिस) में होम्योपैथी: पहले यह जानें",
+   "desc": "रूमेटाइड आर्थराइटिस में जल्दी इलाज क्यों ज़रूरी है, कौन सी जांच होती है और होम्योपैथी के बारे में सच।",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/gathiya-rheumatoid-arthritis-homeopathy",
+   "ogTitle": "गठिया (रूमेटाइड आर्थराइटिस) में होम्योपैथी: पहले यह जानें",
+   "articleLang": "hi",
+   "hasDevanagariTitle": true
+  },
+  {
+   "url": "/blog/haddi-tod-bukhar-dengue-chikungunya-viral-fever",
+   "title": "Haddi Tod Bukhar Ke Lakshan: Dengue or Chikungunya?",
+   "desc": "Signs of haddi tod bukhar, dengue vs chikungunya, tests, safe painkillers and hospital danger signs. With videos.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/haddi-tod-bukhar-dengue-chikungunya-viral-fever",
+   "ogTitle": "Haddi Tod Bukhar Ke Lakshan: Dengue or Chikungunya?",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/blog/hair-fall-naturally-best-treatment",
+   "title": "Hair Fall Naturally Kaise Rokein? Simple Tips",
+   "desc": "Hair fall ko naturally kam karne ke aasan tips, sahi khana, kaun se tests karwayein aur kab doctor ko dikhayein. Simple Hinglish guide.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/hair-fall-naturally-best-treatment",
+   "ogTitle": "Hair Fall Naturally Kaise Rokein? Simple Tips",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/blog/hair-fall-reasons-in-male-and-female",
+   "title": "Hair Fall Reasons in Male and Female: Causes and Tests",
+   "desc": "Real reasons for hair fall in men and women, how hair grows, which tests to ask for, and when to see a doctor.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/hair-fall-reasons-in-male-and-female",
+   "ogTitle": "Hair Fall Reasons in Male and Female: Causes and Tests",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/blog/homemade-homeopathic-remedies",
+   "title": "Homemade Homeopathic Remedies: Why Not to Make Your Own",
+   "desc": "Why making homeopathic medicines at home is risky, and which simple home care steps really help mild illness.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/homemade-homeopathic-remedies",
+   "ogTitle": "Homemade Homeopathic Remedies: Why Not to Make Your Own",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/blog/homeopathic-drops-vs-pills",
+   "title": "Homeopathic Drops vs Pills: Which Is Better?",
+   "desc": "Liquid drops vs sugar pills in homeopathy: alcohol, sugar, ease of use, and who should choose which.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/homeopathic-drops-vs-pills",
+   "ogTitle": "Homeopathic Drops vs Pills: Which Is Better?",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/blog/homeopathic-fever-medicine-for-children",
+   "title": "Homeopathic Fever Medicine for Children: Read This First",
+   "desc": "How to care for a child with fever, why homeopathy should not take the place of a doctor, and the danger signs.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/homeopathic-fever-medicine-for-children",
+   "ogTitle": "Homeopathic Fever Medicine for Children: Read This First",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/blog/homeopathic-pills-for-sleep",
+   "title": "Homeopathic Pills for Sleep: What Really Helps",
+   "desc": "Causes of poor sleep, habits that work, the truth about homeopathic sleep pills, and when you need a doctor.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/homeopathic-pills-for-sleep",
+   "ogTitle": "Homeopathic Pills for Sleep: What Really Helps",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/blog/homeopathy-aur-allopathy-saath-le-sakte-hain",
+   "title": "होम्योपैथी और एलोपैथी साथ में ले सकते हैं?",
+   "desc": "होम्योपैथी और एलोपैथिक दवा साथ लेने के नियम, दवाओं का टकराव और ज़रूरी सावधानियां।",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/homeopathy-aur-allopathy-saath-le-sakte-hain",
+   "ogTitle": "होम्योपैथी और एलोपैथी साथ में ले सकते हैं?",
+   "articleLang": "hi",
+   "hasDevanagariTitle": true
+  },
+  {
+   "url": "/blog/homeopathy-dawa-expiry-date",
+   "title": "होम्योपैथी दवा की एक्सपायरी: क्या दवा खराब होती है?",
+   "desc": "होम्योपैथिक दवा कब खराब होती है, \"Exp: NA\" का मतलब, लेबल कैसे पढ़ें और दवा कैसे रखें।",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/homeopathy-dawa-expiry-date",
+   "ogTitle": "होम्योपैथी दवा की एक्सपायरी: क्या दवा खराब होती है?",
+   "articleLang": "hi",
+   "hasDevanagariTitle": true
+  },
+  {
+   "url": "/blog/homeopathy-dawa-kaise-banti-hai",
+   "title": "होम्योपैथी दवा कैसे बनती है? आसान भाषा में",
+   "desc": "मदर टिंचर, डाइल्यूशन और मीठी गोली: होम्योपैथिक दवा बनने की पूरी प्रक्रिया आसान हिंदी में।",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/homeopathy-dawa-kaise-banti-hai",
+   "ogTitle": "होम्योपैथी दवा कैसे बनती है? आसान भाषा में",
+   "articleLang": "hi",
+   "hasDevanagariTitle": true
+  },
+  {
+   "url": "/blog/homeopathy-dawa-ke-nuksan",
+   "title": "होम्योपैथी दवा के नुकसान और साइड इफेक्ट: सच क्या है?",
+   "desc": "होम्योपैथी दवा के साइड इफेक्ट और असली खतरे: देरी, मदर टिंचर, अल्कोहल, चीनी और नकली दवा। ईमानदार जानकारी।",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/homeopathy-dawa-ke-nuksan",
+   "ogTitle": "होम्योपैथी दवा के नुकसान और साइड इफेक्ट: सच क्या है?",
+   "articleLang": "hi",
+   "hasDevanagariTitle": true
+  },
+  {
+   "url": "/blog/homeopathy-diet-chart",
+   "title": "Homeopathy Diet Chart: What to Eat and Avoid",
+   "desc": "Is there a special homeopathy diet? What homeopaths often ask, plus a simple healthy plate for every day.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/homeopathy-diet-chart",
+   "ogTitle": "Homeopathy Diet Chart: What to Eat and Avoid",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/blog/homeopathy-during-chemotherapy",
+   "title": "Homeopathy During Chemotherapy: What Patients Must Know",
+   "desc": "Homeopathy cannot treat cancer. What to ask your cancer doctor before taking anything during chemo, and urgent warning signs.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/homeopathy-during-chemotherapy",
+   "ogTitle": "Homeopathy During Chemotherapy: What Patients Must Know",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/blog/homeopathy-expiry-date-na-meaning",
+   "title": "Homeopathy Expiry Date \"NA\" Meaning Explained",
+   "desc": "What \"Exp: NA\" on a homeopathic bottle usually means, and how to tell if the medicine is still OK to use.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/homeopathy-expiry-date-na-meaning",
+   "ogTitle": "Homeopathy Expiry Date \"NA\" Meaning Explained",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/blog/homeopathy-for-acidity-and-acid-reflux",
+   "title": "Homeopathy for Acidity and Acid Reflux: What Helps",
+   "desc": "Common causes of acidity, what helps, an honest look at homeopathy, and the warning signs that mean you need tests.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/homeopathy-for-acidity-and-acid-reflux",
+   "ogTitle": "Homeopathy for Acidity and Acid Reflux: What Helps",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/blog/homeopathy-for-allergic-rhinitis",
+   "title": "Homeopathy for Allergic Rhinitis: What to Know",
+   "desc": "Dust and pollen allergy: what works, why to be careful of 'cured forever' promises, and where homeopathy may fit.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/homeopathy-for-allergic-rhinitis",
+   "ogTitle": "Homeopathy for Allergic Rhinitis: What to Know",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/blog/homeopathy-for-alopecia-areata-how-long",
+   "title": "Alopecia Areata Homeopathy: How Long Does It Take?",
+   "desc": "Hair often grows back on its own in alopecia areata. What to expect, treatments that work and when to see a skin doctor.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/homeopathy-for-alopecia-areata-how-long",
+   "ogTitle": "Alopecia Areata Homeopathy: How Long Does It Take?",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/blog/homeopathy-for-anxiety-how-long",
+   "title": "Homeopathy for Anxiety: How Long and What Works?",
+   "desc": "Anxiety can be treated. What works, the honest view on homeopathy, and where to get help fast (Tele-MANAS 14416).",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/homeopathy-for-anxiety-how-long",
+   "ogTitle": "Homeopathy for Anxiety: How Long and What Works?",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/blog/homeopathy-for-children-constipation",
+   "title": "Homeopathy for Constipation in Children: What Helps",
+   "desc": "Why children get hard stools, home care that works, the view on homeopathy, and signs that need a doctor.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/homeopathy-for-children-constipation",
+   "ogTitle": "Homeopathy for Constipation in Children: What Helps",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/blog/homeopathy-for-children-sleep",
+   "title": "Homeopathy for Children's Sleep Problems: What Helps",
+   "desc": "Why children wake at night, routines that work, the view on homeopathy, and when to see a doctor.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/homeopathy-for-children-sleep",
+   "ogTitle": "Homeopathy for Children's Sleep Problems: What Helps",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/blog/homeopathy-for-childrens-allergy",
+   "title": "Children's Allergy and Homeopathy: Parent Guide",
+   "desc": "Nose, skin and food allergy in children, signs of a very bad reaction, and where homeopathy fits.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/homeopathy-for-childrens-allergy",
+   "ogTitle": "Children's Allergy and Homeopathy: Parent Guide",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/blog/homeopathy-for-childrens-cough",
+   "title": "Homeopathy for Children's Cough: Parent Guide",
+   "desc": "What helps a child's cough, the honest view on homeopathic cough medicine, and when a cough is serious.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/homeopathy-for-childrens-cough",
+   "ogTitle": "Homeopathy for Children's Cough: Parent Guide",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/blog/homeopathy-for-childrens-eczema",
+   "title": "Homeopathy for Children's Eczema: Skin Care Guide",
+   "desc": "Daily skin care for eczema in children, the honest view on homeopathy, and signs of skin infection.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/homeopathy-for-childrens-eczema",
+   "ogTitle": "Homeopathy for Children's Eczema: Skin Care Guide",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/blog/homeopathy-for-cold-and-cough",
+   "title": "Homeopathy for Cold and Cough in Adults: What Helps",
+   "desc": "What helps a cold and cough at home, an honest look at homeopathy, and the signs that a cough needs a doctor.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/homeopathy-for-cold-and-cough",
+   "ogTitle": "Homeopathy for Cold and Cough in Adults: What Helps",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/blog/homeopathy-for-constipation-adults",
+   "title": "Homeopathy for Constipation in Adults: What Helps",
+   "desc": "A simple plan for hard stools, an honest look at homeopathy, and the warning signs that mean you should get checked.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/homeopathy-for-constipation-adults",
+   "ogTitle": "Homeopathy for Constipation in Adults: What Helps",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/blog/homeopathy-for-dry-cough",
+   "title": "Homeopathy for Dry Cough That Will Not Go Away",
+   "desc": "Causes of a dry cough that will not stop, like asthma, acidity and TB, what helps, and when to get a chest X-ray.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/homeopathy-for-dry-cough",
+   "ogTitle": "Homeopathy for Dry Cough That Will Not Go Away",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/blog/homeopathy-for-enlarged-prostate",
+   "title": "Homeopathy for Enlarged Prostate (BPH): What to Know",
+   "desc": "Urine problems in older men, tests to check for other causes, what helps, and the honest view on homeopathy.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/homeopathy-for-enlarged-prostate",
+   "ogTitle": "Homeopathy for Enlarged Prostate (BPH): What to Know",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/blog/homeopathy-for-fatty-liver",
+   "title": "Homeopathy for Fatty Liver: What Really Helps",
+   "desc": "Fatty liver can often be reversed with healthy habits. What helps most, a warning about liver tonics, and danger signs.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/homeopathy-for-fatty-liver",
+   "ogTitle": "Homeopathy for Fatty Liver: What Really Helps",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/blog/homeopathy-for-fissure-how-long",
+   "title": "Homeopathy for Anal Fissure: How Long to Heal?",
+   "desc": "Most new fissures heal in a few weeks with soft stools and care. What helps, the view on homeopathy and when to see a surgeon.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/homeopathy-for-fissure-how-long",
+   "ogTitle": "Homeopathy for Anal Fissure: How Long to Heal?",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/blog/homeopathy-for-headache-and-migraine",
+   "title": "Homeopathy for Migraine and Headache: What Helps",
+   "desc": "Tension headache vs migraine, what helps, an honest look at homeopathy, and danger signs that need a hospital.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/homeopathy-for-headache-and-migraine",
+   "ogTitle": "Homeopathy for Migraine and Headache: What Helps",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/blog/homeopathy-for-pregnancy-nausea",
+   "title": "Homeopathy for Morning Sickness: Pregnancy Nausea Guide",
+   "desc": "What helps sickness in early pregnancy, the proof on homeopathy, and signs of very bad vomiting that need urgent care.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/homeopathy-for-pregnancy-nausea",
+   "ogTitle": "Homeopathy for Morning Sickness: Pregnancy Nausea Guide",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/blog/homeopathy-for-psoriasis",
+   "title": "Homeopathy for Psoriasis: What You Should Know",
+   "desc": "What makes psoriasis flare, treatments that work, linked health problems, and an honest look at homeopathy for psoriasis.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/homeopathy-for-psoriasis",
+   "ogTitle": "Homeopathy for Psoriasis: What You Should Know",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/blog/homeopathy-for-ringworm-how-long",
+   "title": "Ringworm and Homeopathy: How Long Does It Take?",
+   "desc": "Why ringworm keeps coming back, the right antifungal treatment, how to stop it, and the view on homeopathy.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/homeopathy-for-ringworm-how-long",
+   "ogTitle": "Ringworm and Homeopathy: How Long Does It Take?",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/blog/homeopathy-for-teething",
+   "title": "Homeopathy for Teething: What Parents Need to Know",
+   "desc": "Safe ways to calm a teething baby, a US warning about homeopathic teething tablets, and what teething does not cause.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/homeopathy-for-teething",
+   "ogTitle": "Homeopathy for Teething: What Parents Need to Know",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/blog/homeopathy-for-tinnitus",
+   "title": "Homeopathy for Tinnitus (Ringing in Ears): What Helps",
+   "desc": "Causes of ringing in the ears, how it is checked, what helps, and when it is urgent.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/homeopathy-for-tinnitus",
+   "ogTitle": "Homeopathy for Tinnitus (Ringing in Ears): What Helps",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/blog/homeopathy-kitne-din-me-asar-karti-hai",
+   "title": "होम्योपैथी कितने दिन में असर करती है? सच्ची जानकारी",
+   "desc": "होम्योपैथी के असर का तय समय क्यों नहीं बताया जा सकता, समीक्षा की तारीख कैसे तय करें और कब इलाज बदलें।",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/homeopathy-kitne-din-me-asar-karti-hai",
+   "ogTitle": "होम्योपैथी कितने दिन में असर करती है? सच्ची जानकारी",
+   "articleLang": "hi",
+   "hasDevanagariTitle": true
+  },
+  {
+   "url": "/blog/homeopathy-kya-hai",
+   "title": "होम्योपैथी क्या है? आसान हिंदी में पूरी जानकारी",
+   "desc": "होम्योपैथी क्या है, इसकी दवा कैसे बनती है और रिसर्च क्या कहती है। आसान हिंदी में सीधी और सच्ची जानकारी।",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/homeopathy-kya-hai",
+   "ogTitle": "होम्योपैथी क्या है? आसान हिंदी में पूरी जानकारी",
+   "articleLang": "hi",
+   "hasDevanagariTitle": true
+  },
+  {
+   "url": "/blog/homeopathy-me-kya-nahi-khana-chahiye",
+   "title": "होम्योपैथी दवा के साथ क्या नहीं खाना चाहिए?",
+   "desc": "होम्योपैथी के दौरान प्याज़, लहसुन, कॉफी और पुदीने के परहेज़ का सच, और बीमारी के हिसाब से सही आहार।",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/homeopathy-me-kya-nahi-khana-chahiye",
+   "ogTitle": "होम्योपैथी दवा के साथ क्या नहीं खाना चाहिए?",
+   "articleLang": "hi",
+   "hasDevanagariTitle": true
+  },
+  {
+   "url": "/blog/homeopathy-meaning",
+   "title": "Homeopathy Meaning in English and Hindi (होम्योपैथी)",
+   "desc": "Where the word homeopathy comes from, its meaning in Hindi, the two spellings, and other common words.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/homeopathy-meaning",
+   "ogTitle": "Homeopathy Meaning in English and Hindi (होम्योपैथी)",
+   "articleLang": null,
+   "hasDevanagariTitle": true
+  },
+  {
+   "url": "/blog/homeopathy-medicine-after-alcohol",
+   "title": "Homeopathic Medicine After Alcohol: Is It OK?",
+   "desc": "Does alcohol stop homeopathy from working? What the proof says, and when alcohol is really dangerous with medicines.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/homeopathy-medicine-after-alcohol",
+   "ogTitle": "Homeopathic Medicine After Alcohol: Is It OK?",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/blog/homeopathy-medicine-before-or-after-food",
+   "title": "Homeopathic Medicine Before or After Food? Empty Stomach?",
+   "desc": "Should you take homeopathic medicine before or after food, on an empty stomach or with water? The usual advice, made simple.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/homeopathy-medicine-before-or-after-food",
+   "ogTitle": "Homeopathic Medicine Before or After Food? Empty Stomach?",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/blog/homeopathy-medicine-in-flight",
+   "title": "Carrying Homeopathic Medicine on a Flight: Rules and Tips",
+   "desc": "Flying with homeopathic sugar balls or liquids: liquid limits, airport X-rays, storage and dose times.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/homeopathy-medicine-in-flight",
+   "ogTitle": "Carrying Homeopathic Medicine on a Flight: Rules and Tips",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/blog/homeopathy-medicine-kaise-khaye",
+   "title": "होम्योपैथी दवा कैसे खाएं? सही तरीका और समय",
+   "desc": "होम्योपैथिक गोलियां और ड्रॉप कैसे लें, खाने से कितना अंतर रखें और खुराक छूट जाए तो क्या करें।",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/homeopathy-medicine-kaise-khaye",
+   "ogTitle": "होम्योपैथी दवा कैसे खाएं? सही तरीका और समय",
+   "articleLang": "hi",
+   "hasDevanagariTitle": true
+  },
+  {
+   "url": "/blog/homeopathy-mother-tincture-dosage",
+   "title": "Mother Tincture Dosage: Why You Should Not Guess",
+   "desc": "There is no one safe dose for every mother tincture. How to take one the right way when your doctor gives it.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/homeopathy-mother-tincture-dosage",
+   "ogTitle": "Mother Tincture Dosage: Why You Should Not Guess",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/blog/homeopathy-mother-tincture-for-heart",
+   "title": "Homeopathic Mother Tincture for Heart: Safety First",
+   "desc": "Heart tinctures like Crataegus have real plant parts that can react with heart medicines. Read this before you take one.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/homeopathy-mother-tincture-for-heart",
+   "ogTitle": "Homeopathic Mother Tincture for Heart: Safety First",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/blog/homeopathy-myths-facts",
+   "title": "Homeopathy Ke 5 Myths aur Unka Sach",
+   "desc": "Homeopathy ke baare mein 5 aam myths aur unka sach: side effects, kitna time lagta hai, aur kab doctor ya hospital zaroori hai.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/homeopathy-myths-facts",
+   "ogTitle": "Homeopathy Ke 5 Myths aur Unka Sach",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/blog/homeopathy-potency-30-vs-200",
+   "title": "30C vs 200C Homeopathy Potency: The Difference",
+   "desc": "What 30C and 200C mean, how homeopaths use them, and common mistakes when people switch strengths on their own.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/homeopathy-potency-30-vs-200",
+   "ogTitle": "30C vs 200C Homeopathy Potency: The Difference",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/blog/homeopathy-potency-c-vs-ch",
+   "title": "C vs CH vs X Potency in Homeopathy: Quick Guide",
+   "desc": "C and CH are the same. X and D are the same. A simple guide to the letters on homeopathy bottles, like LM and Q.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/homeopathy-potency-c-vs-ch",
+   "ogTitle": "C vs CH vs X Potency in Homeopathy: Quick Guide",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/blog/homeopathy-potency-explained",
+   "title": "Homeopathy Potency Explained: 6X, 30C, 200C, 1M, LM",
+   "desc": "What the strength numbers on homeopathy bottles mean, how X, C and LM work, and why your doctor should choose the strength.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/homeopathy-potency-explained",
+   "ogTitle": "Homeopathy Potency Explained: 6X, 30C, 200C, 1M, LM",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/blog/homeopathy-pregnancy-headache",
+   "title": "Headache in Pregnancy: Homeopathy and Danger Signs",
+   "desc": "Most headaches in pregnancy are harmless, but some are a sign of high blood pressure. Know the warning signs before trying any medicine.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/homeopathy-pregnancy-headache",
+   "ogTitle": "Headache in Pregnancy: Homeopathy and Danger Signs",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/blog/homeopathy-pregnancy-heartburn-and-constipation",
+   "title": "Pregnancy Heartburn and Constipation: Safe Steps",
+   "desc": "Safe things you can do for chest burning and hard stools in pregnancy, what to know about homeopathy, and when to see a doctor.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/homeopathy-pregnancy-heartburn-and-constipation",
+   "ogTitle": "Pregnancy Heartburn and Constipation: Safe Steps",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/blog/homeopathy-principle-like-cures-like",
+   "title": "Homeopathy Works on Which Principle? Like Cures Like",
+   "desc": "The main rule of homeopathy, \"like cures like\", explained with an easy example. Also the \"smallest dose\" rule and its limits.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/homeopathy-principle-like-cures-like",
+   "ogTitle": "Homeopathy Works on Which Principle? Like Cures Like",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/blog/homeopathy-side-effects-on-skin",
+   "title": "Rash After Homeopathic Medicine? What to Do",
+   "desc": "A new rash after starting any medicine should be checked. Do not just call it \"healing\". What to do and when it is urgent.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/homeopathy-side-effects-on-skin",
+   "ogTitle": "Rash After Homeopathic Medicine? What to Do",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/blog/homeopathy-success-stories-reddit",
+   "title": "Homeopathy Worked for Me? How to Read Online Stories",
+   "desc": "Why online homeopathy stories sound so sure, why they can mislead you, and how to use them when you talk to your doctor.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/homeopathy-success-stories-reddit",
+   "ogTitle": "Homeopathy Worked for Me? How to Read Online Stories",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/blog/homeopathy-sugar-globules-explained",
+   "title": "Homeopathy Sugar Globules: Sizes and Numbers Explained",
+   "desc": "What homeopathy sugar balls are, what sizes No. 10 to 40 mean, and safety tips for diabetes and milk sugar.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/homeopathy-sugar-globules-explained",
+   "ogTitle": "Homeopathy Sugar Globules: Sizes and Numbers Explained",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/blog/homeopathy-sugar-pills-diabetes",
+   "title": "Homeopathy Sugar Pills and Diabetes: Are They Safe?",
+   "desc": "How much sugar is in homeopathic pills, when it adds up for people with diabetes, and what else you can ask for.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/homeopathy-sugar-pills-diabetes",
+   "ogTitle": "Homeopathy Sugar Pills and Diabetes: Are They Safe?",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/blog/homeopathy-vs-allopathy-difference",
+   "title": "Homeopathy aur Allopathy Mein Kya Farak Hai?",
+   "desc": "Homeopathy aur allopathy mein kya farak hai, emergency mein kya karein, aur dono ko saath mein safely kaise lein. Simple Hinglish guide.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/homeopathy-vs-allopathy-difference",
+   "ogTitle": "Homeopathy aur Allopathy Mein Kya Farak Hai?",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/blog/homeopathy-vs-allopathy-vs-ayurveda",
+   "title": "Homeopathy vs Allopathy vs Ayurveda: Key Differences",
+   "desc": "A simple side-by-side look at proof, safety and when each type fits, and how to use them together safely.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/homeopathy-vs-allopathy-vs-ayurveda",
+   "ogTitle": "Homeopathy vs Allopathy vs Ayurveda: Key Differences",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/blog/homeopathy-vs-ayurveda-difference",
+   "title": "Is Homeopathy the Same as Ayurveda? Differences",
+   "desc": "Homeopathy and Ayurveda compared: where they come from, their ideas, medicines and degrees (BHMS vs BAMS), in simple words.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/homeopathy-vs-ayurveda-difference",
+   "ogTitle": "Is Homeopathy the Same as Ayurveda? Differences",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/blog/homeopathy-vs-electro-homeopathy",
+   "title": "Homeopathy vs Electro-Homeopathy: Not the Same",
+   "desc": "They started in different ways and have different legal rules in India. How to check your doctor's degree and registration.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/homeopathy-vs-electro-homeopathy",
+   "ogTitle": "Homeopathy vs Electro-Homeopathy: Not the Same",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/blog/homeopathy-while-breastfeeding",
+   "title": "Homeopathic Medicine While Breastfeeding: Is It Safe?",
+   "desc": "Which homeopathic medicines are lower risk while breastfeeding, which need care, and breast problems that need a doctor.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/homeopathy-while-breastfeeding",
+   "ogTitle": "Homeopathic Medicine While Breastfeeding: Is It Safe?",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/blog/how-does-homeopathy-work",
+   "title": "How Does Homeopathy Work? What Homeopaths and Science Say",
+   "desc": "How homeopaths say it works, what scientists say, and why people may feel better. Honest answers in simple words.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/how-does-homeopathy-work",
+   "ogTitle": "How Does Homeopathy Work? What Homeopaths and Science Say",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/blog/how-homeopathic-medicine-is-made",
+   "title": "How Homeopathic Medicines Are Made: Tincture to Pills",
+   "desc": "Mother tincture, watering down, shaking and sugar balls: how homeopathic medicines are made and checked in India, step by step.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/how-homeopathic-medicine-is-made",
+   "ogTitle": "How Homeopathic Medicines Are Made: Tincture to Pills",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/blog/how-homeopathy-was-discovered",
+   "title": "How Homeopathy Was Discovered and Came to India",
+   "desc": "How Samuel Hahnemann started homeopathy, his first test with tree bark, and how homeopathy came to India. A short history.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/how-homeopathy-was-discovered",
+   "ogTitle": "How Homeopathy Was Discovered and Came to India",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/blog/how-long-does-homeopathy-take-to-work",
+   "title": "How Long Does Homeopathy Take to Work? What to Expect",
+   "desc": "No honest doctor can promise a time. Learn how to set a check date with your doctor and track your progress.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/how-long-does-homeopathy-take-to-work",
+   "ogTitle": "How Long Does Homeopathy Take to Work? What to Expect",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/blog/how-to-store-homeopathic-medicine",
+   "title": "How to Store Homeopathic Medicine: Heat, Light, Smells",
+   "desc": "Simple rules for keeping homeopathic medicines safe in Indian summers, and signs a bottle should be thrown away.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/how-to-store-homeopathic-medicine",
+   "ogTitle": "How to Store Homeopathic Medicine: Heat, Light, Smells",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/blog/how-to-take-homeopathic-pills",
+   "title": "How to Take Homeopathic Pills the Right Way: Simple Guide",
+   "desc": "How to take homeopathic sugar balls, tablets and drops, the best time to take them, and what to do if you miss a dose.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/how-to-take-homeopathic-pills",
+   "ogTitle": "How to Take Homeopathic Pills the Right Way: Simple Guide",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/blog/internal-and-external-piles-difference",
+   "title": "Internal and External Piles Difference: Symptoms",
+   "desc": "How inside and outside piles differ, what helps at home, why bleeding needs a check-up, and treatment choices. With a short video.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/internal-and-external-piles-difference",
+   "ogTitle": "Internal and External Piles Difference: Symptoms",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/blog/is-homeopathy-approved-by-who",
+   "title": "Is Homeopathy Approved by WHO? What the WHO Says",
+   "desc": "The WHO does not approve homeopathy as a treatment. It has warned against using it for serious illness. Here is the full story.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/is-homeopathy-approved-by-who",
+   "ogTitle": "Is Homeopathy Approved by WHO? What the WHO Says",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/blog/is-homeopathy-banned-in-europe",
+   "title": "Is Homeopathy Banned in Europe? Facts by Country",
+   "desc": "UK, France, Germany, Australia and India: where public money for homeopathy changed, and why it is not \"banned\".",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/is-homeopathy-banned-in-europe",
+   "ogTitle": "Is Homeopathy Banned in Europe? Facts by Country",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/blog/is-homeopathy-banned-in-germany",
+   "title": "Is Homeopathy Banned in Germany? The Real Facts",
+   "desc": "Homeopathy is not banned in Germany. Here is what the talk about health insurance is really about.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/is-homeopathy-banned-in-germany",
+   "ogTitle": "Is Homeopathy Banned in Germany? The Real Facts",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/blog/is-homeopathy-effective",
+   "title": "Is Homeopathy Effective? What the Research Shows",
+   "desc": "What big reviews found about homeopathy, why people still feel better, and how to use it safely. An honest answer.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/is-homeopathy-effective",
+   "ogTitle": "Is Homeopathy Effective? What the Research Shows",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/blog/is-homeopathy-safe-during-pregnancy",
+   "title": "Is Homeopathy Safe During Pregnancy? What to Know",
+   "desc": "Homeopathy in pregnancy: what is lower risk, what is not, and danger signs that need a hospital right away.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/is-homeopathy-safe-during-pregnancy",
+   "ogTitle": "Is Homeopathy Safe During Pregnancy? What to Know",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/blog/is-homeopathy-safe-for-babies-and-kids",
+   "title": "Is Homeopathy Safe for Babies and Children? Parent Guide",
+   "desc": "Homeopathy for babies, toddlers and children: safety tips and the danger signs every parent should know.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/is-homeopathy-safe-for-babies-and-kids",
+   "ogTitle": "Is Homeopathy Safe for Babies and Children? Parent Guide",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/blog/is-homeopathy-safe",
+   "title": "Is Homeopathy Safe? When It Is Low-Risk and When It Is Not",
+   "desc": "When homeopathy is low-risk, when it is not, and how to stay safe with a proper check-up, a registered doctor and licensed medicines.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/is-homeopathy-safe",
+   "ogTitle": "Is Homeopathy Safe? When It Is Low-Risk and When It Is Not",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/blog/is-homeopathy-scientifically-proven",
+   "title": "Is Homeopathy Scientifically Proven? Proof Explained",
+   "desc": "Studies, watering down and \"water memory\": what science says about homeopathy, in simple words.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/is-homeopathy-scientifically-proven",
+   "ogTitle": "Is Homeopathy Scientifically Proven? Proof Explained",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/blog/kya-homeopathy-effective-hai",
+   "title": "Kya Homeopathy Effective Hai? Simple Hinglish Guide",
+   "desc": "Homeopathy ke baare mein research kya kehti hai, safety ka dhyan kaise rakhein, aur doctor se kya poochein. Aasan Hinglish mein.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/kya-homeopathy-effective-hai",
+   "ogTitle": "Kya Homeopathy Effective Hai? Simple Hinglish Guide",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/blog/kya-homeopathy-safe-hai",
+   "title": "क्या होम्योपैथी सुरक्षित है? कब सावधान रहें",
+   "desc": "होम्योपैथी कब कम जोखिम वाली है और कब नहीं, किन लोगों को सावधान रहना चाहिए, और सुरक्षित रहने के आसान तरीके।",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/kya-homeopathy-safe-hai",
+   "ogTitle": "क्या होम्योपैथी सुरक्षित है? कब सावधान रहें",
+   "articleLang": "hi",
+   "hasDevanagariTitle": true
+  },
+  {
+   "url": "/blog/migraine-vs-headache-difference",
+   "title": "Migraine vs Headache Difference: Signs and Warning Signs",
+   "desc": "How to tell a migraine from a normal headache, common causes, and which headaches are urgent. With a short Hindi video.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/migraine-vs-headache-difference",
+   "ogTitle": "Migraine vs Headache Difference: Signs and Warning Signs",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/blog/mint-toothpaste-and-homeopathy",
+   "title": "Mint Toothpaste and Homeopathy: Do You Need a Special One?",
+   "desc": "Does mint toothpaste affect homeopathic medicine? The proof, and how to keep your teeth safe.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/mint-toothpaste-and-homeopathy",
+   "ogTitle": "Mint Toothpaste and Homeopathy: Do You Need a Special One?",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/blog/mother-tincture-meaning-and-uses",
+   "title": "Homeopathic Mother Tincture (Q): Meaning, Uses, Safety",
+   "desc": "What a mother tincture is, how it is different from other strengths, and why it needs the same care as a herbal medicine.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/mother-tincture-meaning-and-uses",
+   "ogTitle": "Homeopathic Mother Tincture (Q): Meaning, Uses, Safety",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/blog/mother-tincture-uses-in-hindi",
+   "title": "मदर टिंचर क्या है? उपयोग और ज़रूरी सावधानियां",
+   "desc": "होम्योपैथिक मदर टिंचर (Q) क्या है, पोटेंसी से कैसे अलग है और इसे लेते समय ज़रूरी सावधानियां।",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/mother-tincture-uses-in-hindi",
+   "ogTitle": "मदर टिंचर क्या है? उपयोग और ज़रूरी सावधानियां",
+   "articleLang": "hi",
+   "hasDevanagariTitle": true
+  },
+  {
+   "url": "/blog/onion-garlic-and-homeopathic-medicine",
+   "title": "Onion and Garlic With Homeopathic Medicine: Is It OK?",
+   "desc": "Do you need to stop eating raw onion and garlic during homeopathy? The old advice, the proof, and what to do.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/onion-garlic-and-homeopathic-medicine",
+   "ogTitle": "Onion and Garlic With Homeopathic Medicine: Is It OK?",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/blog/pcos-natural-treatment-guide",
+   "title": "PCOS Mein Kya Karein? Lifestyle aur Doctor Ki Salah",
+   "desc": "PCOS ke lakshan, zaroori tests, khana aur exercise, aur doctor ki dawa apne aap band kyun na karein. Simple Hinglish guide.",
+   "robots": "noindex, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/pcos-natural-treatment-guide",
+   "ogTitle": "PCOS Mein Kya Karein? Lifestyle aur Doctor Ki Salah",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/blog/piles-ka-permanent-solution",
+   "title": "Piles Mein Surgery Kab Zaroori Hai? Simple Guide",
+   "desc": "Piles ke lakshan, roz ki care, sahi khana, aur kab surgeon ko dikhana zaroori hai. Simple Hinglish guide, bina kisi cure ke vaade ke.",
+   "robots": "noindex, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/piles-ka-permanent-solution",
+   "ogTitle": "Piles Mein Surgery Kab Zaroori Hai? Simple Guide",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/blog/precautions-while-taking-homeopathic-medicine",
+   "title": "Precautions While Taking Homeopathic Medicine: 10 Rules",
+   "desc": "Ten simple safety rules while you take homeopathic medicine, plus the danger signs that mean you need a doctor now.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/precautions-while-taking-homeopathic-medicine",
+   "ogTitle": "Precautions While Taking Homeopathic Medicine: 10 Rules",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/blog/rheumatoid-arthritis-early-symptoms",
+   "title": "Rheumatoid Arthritis Symptoms in Females and Males",
+   "desc": "Early signs of rheumatoid arthritis, how it differs from wear-and-tear arthritis, key tests, and why early treatment matters.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/rheumatoid-arthritis-early-symptoms",
+   "ogTitle": "Rheumatoid Arthritis Symptoms in Females and Males",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/blog/stomach-ache-after-party-oily-food",
+   "title": "Stomach Ache After a Party or Oily Food: What to Do",
+   "desc": "How to settle an upset stomach after heavy food, what to eat the next day, and when stomach pain needs a doctor. With a short video.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/stomach-ache-after-party-oily-food",
+   "ogTitle": "Stomach Ache After a Party or Oily Food: What to Do",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/blog/thyroid-symptoms-in-female",
+   "title": "Thyroid Symptoms in Female and Male: Hypo vs Hyper",
+   "desc": "Signs of a slow and a fast thyroid in women and men, the TSH test, pregnancy and treatment. With a short video.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/thyroid-symptoms-in-female",
+   "ogTitle": "Thyroid Symptoms in Female and Male: Hypo vs Hyper",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/blog/types-of-cough-sounds",
+   "title": "Types of Cough Sounds: Dry, Wet, Barking, Whooping",
+   "desc": "What different cough sounds mean in adults and children, when a cough needs a TB test, and when to see a doctor. With videos.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/types-of-cough-sounds",
+   "ogTitle": "Types of Cough Sounds: Dry, Wet, Barking, Whooping",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/blog/what-does-a-homeopathy-doctor-do",
+   "title": "What Is a Homeopathy Doctor? BHMS, Registration, Role",
+   "desc": "What a homeopathy doctor in India studies, how to check their registration, what they can do, and what they should never promise.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/what-does-a-homeopathy-doctor-do",
+   "ogTitle": "What Is a Homeopathy Doctor? BHMS, Registration, Role",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/blog/what-happens-in-homeopathy-treatment",
+   "title": "Homeopathy Treatment in Prayagraj: First Visit Explained",
+   "desc": "What happens at your first homeopathy visit with Dr. Adnan Ahmad in Prayagraj, what to bring, and when you will come back.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/what-happens-in-homeopathy-treatment",
+   "ogTitle": "Homeopathy Treatment in Prayagraj: First Visit Explained",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/blog/what-is-homeopathic-medicine-made-of",
+   "title": "What Is Homeopathic Medicine Made Of? Sugar, Alcohol",
+   "desc": "What is inside homeopathic pills and drops, and why sugar and alcohol matter for diabetes, children and pregnancy.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/what-is-homeopathic-medicine-made-of",
+   "ogTitle": "What Is Homeopathic Medicine Made Of? Sugar, Alcohol",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/blog/what-is-homeopathy",
+   "title": "What Is Homeopathy? A Simple Guide",
+   "desc": "What homeopathy is, how its medicines are made, and what research says about it, explained in simple words.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/what-is-homeopathy",
+   "ogTitle": "What Is Homeopathy? A Simple Guide",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/blog/why-do-babies-cry-at-night",
+   "title": "Why Do Babies Cry at Night Even After Feeding?",
+   "desc": "Common reasons babies cry at night even after feeding, colic, calming steps, and when to see a doctor. With short videos.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/why-do-babies-cry-at-night",
+   "ogTitle": "Why Do Babies Cry at Night Even After Feeding?",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/blog/why-do-people-choose-homeopathy",
+   "title": "Why Homeopathy? Honest Reasons, Good Points and Limits",
+   "desc": "Why people choose homeopathy, when it is not the right choice, and how to use it safely with a proper check-up.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/why-do-people-choose-homeopathy",
+   "ogTitle": "Why Homeopathy? Honest Reasons, Good Points and Limits",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/blog/why-homeopathy-is-called-pseudoscience",
+   "title": "Why Is Homeopathy Called Pseudoscience? A Fair Answer",
+   "desc": "Why many scientists doubt homeopathy, what homeopaths say back, and what our clinic in Prayagraj thinks.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog/why-homeopathy-is-called-pseudoscience",
+   "ogTitle": "Why Is Homeopathy Called Pseudoscience? A Fair Answer",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/blog",
+   "title": "Homeopathy Questions Answered: Health Blog",
+   "desc": "Simple answers to common homeopathy questions: how it works, how to take medicines, safety in pregnancy and children, and common health problems.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/blog",
+   "ogTitle": "Homeopathy Questions Answered: Health Blog",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/child-diseases-homeopathy-treatment",
+   "title": "Child Health: Common Problems and Danger Signs",
+   "desc": "A parent's guide to common child health problems like fever, cough and tummy pain, and the danger signs that need a doctor today.",
+   "robots": "noindex, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/child-diseases-homeopathy-treatment",
+   "ogTitle": "Child Health: Common Problems and Danger Signs",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/clinic-locations",
+   "title": "German Homoeopathic Clinic Locations in Prayagraj",
+   "desc": "Addresses and directions for German Homoeopathic Clinic in Mundera (Ponghat Pul) and Kareli (16 Market), Prayagraj. Call +91 88089 00768.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/clinic-locations",
+   "ogTitle": "German Homoeopathic Clinic Locations in Prayagraj",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/consultation-checklist",
+   "title": "First Visit Checklist: What to Bring to the Doctor",
+   "desc": "A free printable checklist for your first doctor visit: what to bring, a 7-day symptom diary, a medicine list and questions to ask.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/consultation-checklist",
+   "ogTitle": "First Visit Checklist: What to Bring to the Doctor",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/consultation",
+   "title": "Book a Homeopathy Consultation | Dr. Adnan Ahmad",
+   "desc": "Book a visit with Dr. Adnan Ahmad at the clinic in Prayagraj or online. Tap WhatsApp or Call, or leave your number and the clinic will call you.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/consultation",
+   "ogTitle": "Book a Homeopathy Consultation | Dr. Adnan Ahmad",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/contact",
+   "title": "Contact German Homoeopathic Clinic | Prayagraj",
+   "desc": "Call or WhatsApp +91 88089 00768, or send a short form to reach Dr. Adnan Ahmad at German Homoeopathic Clinic, Prayagraj (Allahabad).",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/contact",
+   "ogTitle": "Contact German Homoeopathic Clinic | Prayagraj",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/dandruff-homeopathy-treatment",
+   "title": "Dandruff: Causes, Scalp Care and When to See a Doctor",
+   "desc": "Why dandruff happens, simple scalp care and shampoo tips, signs it may be another skin problem, and how a homeopathy visit works.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/dandruff-homeopathy-treatment",
+   "ogTitle": "Dandruff: Causes, Scalp Care and When to See a Doctor",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/depression-anxiety-homeopathy-treatment",
+   "title": "Depression and Anxiety: Signs and Where to Get Help",
+   "desc": "Common signs of depression and anxiety, when to get help fast, and the kinds of care that help. Free helpline: Tele-MANAS 14416.",
+   "robots": "noindex, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/depression-anxiety-homeopathy-treatment",
+   "ogTitle": "Depression and Anxiety: Signs and Where to Get Help",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/diabetes-support-homeopathy-treatment",
+   "title": "Diabetes: Basic Facts and Why Regular Check-ups Matter",
+   "desc": "Simple facts about diabetes, the sugar tests doctors use, warning signs of very high or low sugar, and why you must not stop your medicines.",
+   "robots": "noindex, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/diabetes-support-homeopathy-treatment",
+   "ogTitle": "Diabetes: Basic Facts and Why Regular Check-ups Matter",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/digestive-issues-homeopathy-treatment",
+   "title": "Gas, Acidity and IBS: Causes and Warning Signs",
+   "desc": "Why gas, acidity and IBS happen, food and habit tips that help, and the warning signs that mean you need tests.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/digestive-issues-homeopathy-treatment",
+   "ogTitle": "Gas, Acidity and IBS: Causes and Warning Signs",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/diseases",
+   "title": "Health Conditions A to Z: Symptoms and Warning Signs",
+   "desc": "Simple guides to common health problems: symptoms, causes, warning signs that need a doctor, usual care, and what a homeopathy visit involves.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/diseases",
+   "ogTitle": "Health Conditions A to Z: Symptoms and Warning Signs",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/fissure-fistula-homeopathy-treatment",
+   "title": "Fissure and Fistula: Signs, Care and When to See a Surgeon",
+   "desc": "How a fissure differs from a fistula, simple care for pain and hard stools, and the signs that mean you should see a surgeon.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/fissure-fistula-homeopathy-treatment",
+   "ogTitle": "Fissure and Fistula: Signs, Care and When to See a Surgeon",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/guides",
+   "title": "Patient Guides: Homeopathy, Visits and Health Safety",
+   "desc": "Simple guides on what homeopathy is, what the research says, how to get ready for a doctor visit, and when to get urgent care.",
+   "robots": "noindex, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/guides",
+   "ogTitle": "Patient Guides: Homeopathy, Visits and Health Safety",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/hair-fall-homeopathy-treatment-allahabad",
+   "title": "Hair Fall: Causes, Tests and Homeopathy in Prayagraj",
+   "desc": "Find out why hair falls, which blood tests help, simple hair care tips, and what happens at a homeopathy visit with Dr. Adnan Ahmad.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/hair-fall-homeopathy-treatment-allahabad",
+   "ogTitle": "Hair Fall: Causes, Tests and Homeopathy in Prayagraj",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/",
+   "title": "Homeopathic Doctor in Prayagraj | Dr. Adnan Ahmad",
+   "desc": "Visit Dr. Adnan Ahmad at German Homoeopathic Clinic in Mundera, Prayagraj (Allahabad). See how a visit works, then call or WhatsApp to book.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/",
+   "ogTitle": "Homeopathic Doctor in Prayagraj | Dr. Adnan Ahmad",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/joint-pain-arthritis-homeopathy-treatment",
+   "title": "Joint Pain and Arthritis (Gathiya): Causes and Care",
+   "desc": "Learn the main types of arthritis, early signs, tests that help, daily care that eases pain, and when joint pain is urgent.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/joint-pain-arthritis-homeopathy-treatment",
+   "ogTitle": "Joint Pain and Arthritis (Gathiya): Causes and Care",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/kidney-stone-homeopathy-treatment",
+   "title": "Kidney Stone (Pathri): Signs, Tests and Danger Signs",
+   "desc": "Signs of a kidney stone, the tests that find it, which sizes may pass on their own, and danger signs that need a hospital.",
+   "robots": "noindex, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/kidney-stone-homeopathy-treatment",
+   "ogTitle": "Kidney Stone (Pathri): Signs, Tests and Danger Signs",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/liver-issues-homeopathy-treatment",
+   "title": "Fatty Liver and Liver Tests: What to Know",
+   "desc": "What fatty liver is, what liver tests and ultrasound grades mean, habits that help, and warning signs like yellow eyes.",
+   "robots": "noindex, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/liver-issues-homeopathy-treatment",
+   "ogTitle": "Fatty Liver and Liver Tests: What to Know",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/migraine-headache-homeopathy-treatment",
+   "title": "Migraine and Headache: Causes and Danger Signs",
+   "desc": "Tell a migraine from a normal headache, find your triggers, learn which headaches need a hospital, and how a homeopathy visit works.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/migraine-headache-homeopathy-treatment",
+   "ogTitle": "Migraine and Headache: Causes and Danger Signs",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/pcos-thyroid-homeopathy-treatment",
+   "title": "PCOS and Thyroid: Signs, Tests and Care",
+   "desc": "Common signs of PCOS and thyroid problems in women, the blood tests and scans doctors use, and why you should keep your prescribed medicines.",
+   "robots": "noindex, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/pcos-thyroid-homeopathy-treatment",
+   "ogTitle": "PCOS and Thyroid: Signs, Tests and Care",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/piles-treatment-homeopathy-allahabad",
+   "title": "Piles (Bawasir): Signs, Care and Homeopathy in Prayagraj",
+   "desc": "Know the signs of piles, how inside and outside piles differ, food and toilet habits that help, and why bleeding must be checked by a doctor.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/piles-treatment-homeopathy-allahabad",
+   "ogTitle": "Piles (Bawasir): Signs, Care and Homeopathy in Prayagraj",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/policies/corrections-policy",
+   "title": "Corrections Policy: How We Fix Mistakes",
+   "desc": "Found a mistake on this website? Learn how to tell us about it and how we check, fix and record each change.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/policies/corrections-policy",
+   "ogTitle": "Corrections Policy: How We Fix Mistakes",
+   "articleLang": "en",
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/policies/editorial-policy",
+   "title": "Editorial Policy: How We Write Health Pages",
+   "desc": "How German Homoeopathic Clinic writes, checks and updates the health facts on this website, and the rules every page must follow.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/policies/editorial-policy",
+   "ogTitle": "Editorial Policy: How We Write Health Pages",
+   "articleLang": "en",
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/policies/medical-disclaimer",
+   "title": "Medical Disclaimer: How to Use This Site Safely",
+   "desc": "This website gives general health facts. It does not tell you what illness you have or how to treat it. Read how to use it safely.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/policies/medical-disclaimer",
+   "ogTitle": "Medical Disclaimer: How to Use This Site Safely",
+   "articleLang": "en",
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/policies/medical-review-policy",
+   "title": "Medical Review Policy: How Doctors Check Pages",
+   "desc": "How a doctor checks the health pages on this website before they go live, and what labels like 'Awaiting medical review' mean.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/policies/medical-review-policy",
+   "ogTitle": "Medical Review Policy: How Doctors Check Pages",
+   "articleLang": "en",
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/policies/sources-policy",
+   "title": "Sources Policy: Where Our Health Facts Come From",
+   "desc": "Which sources we trust for health facts, such as government health bodies and research reviews, and how we list them on each page.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/policies/sources-policy",
+   "ogTitle": "Sources Policy: Where Our Health Facts Come From",
+   "articleLang": "en",
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/privacy-policy",
+   "title": "Privacy Policy | German Homoeopathic Clinic",
+   "desc": "Aapki personal information kaise collect, use aur protect ki jaati hai, aur aapke kya rights hain. German Homoeopathic Clinic ki privacy policy.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/privacy-policy",
+   "ogTitle": "Privacy Policy | German Homoeopathic Clinic",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/recurring-fever-homeopathy-treatment",
+   "title": "Fever That Keeps Coming Back: Tests and Warning Signs",
+   "desc": "Why a fever can keep coming back, the blood tests doctors often use, and the warning signs that need a hospital.",
+   "robots": "noindex, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/recurring-fever-homeopathy-treatment",
+   "ogTitle": "Fever That Keeps Coming Back: Tests and Warning Signs",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/sexual-health-homeopathy-treatment",
+   "title": "Sexual Health in Men: Common Problems and Private Help",
+   "desc": "Common sexual health problems in men, how they can link to sugar, blood pressure or stress, and how to get private, respectful help.",
+   "robots": "noindex, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/sexual-health-homeopathy-treatment",
+   "ogTitle": "Sexual Health in Men: Common Problems and Private Help",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/sinus-homeopathy-treatment",
+   "title": "Sinusitis: Signs, Home Care and When to See a Doctor",
+   "desc": "Signs of sinusitis, steam and saline care that helps, how long it usually lasts, and when blocked sinuses need a doctor or ENT check.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/sinus-homeopathy-treatment",
+   "ogTitle": "Sinusitis: Signs, Home Care and When to See a Doctor",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/skin-disease-eczema-psoriasis-homeopathy-treatment",
+   "title": "Eczema and Psoriasis: Signs, Triggers and Skin Care",
+   "desc": "How eczema and psoriasis differ, common triggers, daily skin care, and what to expect at a homeopathy visit for long-term skin problems.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/skin-disease-eczema-psoriasis-homeopathy-treatment",
+   "ogTitle": "Eczema and Psoriasis: Signs, Triggers and Skin Care",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/terms",
+   "title": "Terms of Use | German Homoeopathic Clinic",
+   "desc": "Website use karne ke niyam, medical disclaimer, results ki koi guarantee nahi, aur consultation booking ki terms. Use se pehle zaroor padhein.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/terms",
+   "ogTitle": "Terms of Use | German Homoeopathic Clinic",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/urinary-problems-homeopathy-treatment",
+   "title": "Urine Infection (UTI): Signs and Warning Signs",
+   "desc": "Signs of a urine infection, the urine test that confirms it, simple steps that help, and warning signs like fever or back pain.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/urinary-problems-homeopathy-treatment",
+   "ogTitle": "Urine Infection (UTI): Signs and Warning Signs",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/videos",
+   "title": "Health Videos in Hindi | Dr. Adnan Ahmad",
+   "desc": "Hindi health videos by Dr. Adnan Ahmad on arthritis, kidney stones, fatty liver, piles, hair fall, cough and child health, with short summaries.",
+   "robots": "noindex, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/videos",
+   "ogTitle": "Health Videos in Hindi | Dr. Adnan Ahmad",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/weight-management-homeopathy-treatment",
+   "title": "Weight Problems: Tests, Food and Daily Habits",
+   "desc": "Why weight goes up, the thyroid and sugar tests a doctor may suggest, and simple food and activity habits you can keep.",
+   "robots": "noindex, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/weight-management-homeopathy-treatment",
+   "ogTitle": "Weight Problems: Tests, Food and Daily Habits",
+   "articleLang": null,
+   "hasDevanagariTitle": false
+  }
+ ]
+}

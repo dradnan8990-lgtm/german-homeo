@@ -3,13 +3,14 @@ import { blogPosts } from '@/lib/blog-data';
 import { siteConfig } from '@/lib/site-config';
 import CTASection from '@/components/CTASection';
 import BlogExplorer, { type BlogCard } from './BlogExplorer';
+import { withSeo } from '@/lib/seo/metadata';
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withSeo('/blog', {
   title: 'Homeopathy Questions Answered: Health Blog | German Homoeopathic Clinic, Prayagraj',
   description:
     'Clear, honest answers to the questions people search about homeopathy: how it works, how to take medicines, safety, pregnancy, children and common conditions. In English and Hindi.',
   alternates: { canonical: `${siteConfig.url}/blog` },
-};
+});
 
 const CATEGORY_ORDER = [
   'Homeopathy Basics',

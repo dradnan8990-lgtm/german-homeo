@@ -10,6 +10,7 @@ import { BreadcrumbSchema, VideoSchema } from '@/components/StructuredData';
 import { videos, getVideo, isVideoVisible, isVideoLive, formatDuration, isoDuration } from '@/lib/content/videos';
 import { getDiseaseBySlug } from '@/lib/diseases';
 import { STATUS_LABEL } from '@/lib/content';
+import { withSeo, trimToWord } from '@/lib/seo/metadata';
 
 export const dynamicParams = false;
 
@@ -29,13 +30,13 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
   const v = getVideo(params.slug);
   if (!v || !isVideoVisible(v)) return { title: 'Not Found' };
   const url = `${siteConfig.url}/videos/${v.slug}`;
-  return {
+  return withSeo(`/videos/${v.slug}`, {
     title: v.title,
-    description: v.summary.slice(0, 155),
+    description: trimToWord(v.summary, 155),
     alternates: { canonical: url },
     robots: isVideoLive(v) ? { index: true, follow: true } : { index: false, follow: true },
-    openGraph: { title: v.title, description: v.summary.slice(0, 155), url, type: 'video.other', images: [{ url: v.platform === 'youtube' ? `https://i.ytimg.com/vi/${v.platformId}/hqdefault.jpg` : '/images/og-dr-adnan-ahmad.jpg' }] },
-  };
+    openGraph: { title: v.title, description: trimToWord(v.summary, 155), url, type: 'video.other', images: [{ url: v.platform === 'youtube' ? `https://i.ytimg.com/vi/${v.platformId}/hqdefault.jpg` : '/images/og-dr-adnan-ahmad.jpg' }] },
+  });
 }
 
 export default function VideoPage({ params }: { params: { slug: string } }) {

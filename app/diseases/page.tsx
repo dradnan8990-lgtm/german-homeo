@@ -4,13 +4,14 @@ import { ArrowRight } from 'lucide-react';
 import { diseases } from '@/lib/diseases';
 import { siteConfig } from '@/lib/site-config';
 import CTASection from '@/components/CTASection';
+import { withSeo } from '@/lib/seo/metadata';
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withSeo('/diseases', {
   title: 'Health Conditions: Symptoms, Warning Signs and Visit Guides',
   description:
     'Plain-language guides to common health conditions: symptoms, causes, warning signs that need a doctor, standard care and what to expect at a homeopathic visit in Prayagraj (Allahabad).',
   alternates: { canonical: `${siteConfig.url}/diseases` },
-};
+});
 
 const categories = [
   { key: 'hair', label: 'Hair & Scalp' },

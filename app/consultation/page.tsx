@@ -2,13 +2,14 @@ import type { Metadata } from 'next';
 import { siteConfig } from '@/lib/site-config';
 import LeadForm from '@/components/LeadForm';
 import AutoOpenBooking from './AutoOpenBooking';
+import { withSeo } from '@/lib/seo/metadata';
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withSeo('/consultation', {
   title: 'Book Online Visit | Dr Adnan Ahmad Homeopathy Allahabad',
   description:
     'Book an online homeopathy visit with Dr Adnan Ahmad in India. Get personal guidance for hair fall, piles, skin disease, PCOS, kidney stone, and other health concerns.',
   alternates: { canonical: `${siteConfig.url}/consultation` },
-};
+});
 
 export default function ConsultationPage() {
   return (

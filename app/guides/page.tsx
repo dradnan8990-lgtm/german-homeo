@@ -3,14 +3,15 @@ import type { Metadata } from 'next';
 import { visibleContent, contentPath, isLive, STATUS_LABEL, allContent } from '@/lib/content';
 import type { ContentPage } from '@/lib/content/types';
 import { SITE_URL } from '@/lib/clinic';
+import { withSeo } from '@/lib/seo/metadata';
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withSeo('/guides', {
   title: 'Patient Guides: Homeopathy, Visits and Health Safety',
   description: 'Plain-language guides from German Homoeopathic Clinic, Prayagraj: what homeopathy is, the proof, preparing for a visit and when to seek urgent care.',
   alternates: { canonical: `${SITE_URL}/guides` },
   // Hub stays noindex until at least one guide is published (avoids an empty, thin page in search)
   robots: allContent.some((p) => isLive(p) && p.route !== 'policies') ? { index: true, follow: true } : { index: false, follow: true },
-};
+});
 
 const GROUPS: Array<{ title: string; pillars: ContentPage['pillar'][] }> = [
   { title: 'Homeopathy education and proof', pillars: ['education-evidence'] },
