@@ -93,10 +93,10 @@ export const policyPages: ContentPage[] = [
     slug: 'medical-review-policy',
     title: 'Medical Review Policy',
     h1: 'Medical Review Policy',
-    metaDescription: 'How a doctor checks the health pages on this website before they go live.',
+    metaDescription: 'How a doctor checks the health pages on this website, and how pages that are still waiting for this check are marked.',
     primaryKeyword: 'medical review policy',
     clusterId: 'CL-TRUST-01',
-    summary: 'A registered doctor checks every health page before it goes live. The doctor checks that the facts are right, the safety warnings are there, and nothing is promised falsely. The doctor\'s name and the date are shown on the page.',
+    summary: 'A registered doctor checks every health page. The doctor checks that the facts are right, the safety warnings are there, and nothing is promised falsely. The doctor\'s name and the date are shown on the page. Some guides are published before this check. Those pages say "Medically reviewed by: Pending" and show a notice at the top until the check is done.',
     sections: [
       {
         heading: 'What the reviewer checks',

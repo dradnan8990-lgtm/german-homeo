@@ -7,7 +7,7 @@ import { ChevronRight, AlertTriangle, ExternalLink } from 'lucide-react';
 import { siteConfig } from '@/lib/site-config';
 import CTASection from '@/components/CTASection';
 import { BreadcrumbSchema, VideoSchema } from '@/components/StructuredData';
-import { videos, getVideo, isVideoVisible, isVideoLive, formatDuration, isoDuration } from '@/lib/content/videos';
+import { videos, getVideo, isVideoVisible, isVideoLive, isVideoUnreviewed, formatDuration, isoDuration } from '@/lib/content/videos';
 import { getDiseaseBySlug } from '@/lib/diseases';
 import { STATUS_LABEL } from '@/lib/content';
 import { withSeo, trimToWord } from '@/lib/seo/metadata';
@@ -88,6 +88,14 @@ export default function VideoPage({ params }: { params: { slug: string } }) {
         <div className="bg-amber-50 border-b border-amber-200 text-amber-900 text-sm">
           <div className="max-w-5xl mx-auto px-4 py-2.5">
             Draft ({STATUS_LABEL[v.status]}, {v.suitability}). Visible only on localhost. Review note: {v.reviewNote}{v.legalFlag ? ` ${v.legalFlag}` : ""}
+          </div>
+        </div>
+      )}
+
+      {live && isVideoUnreviewed(v) && (
+        <div className="bg-amber-50 border-b border-amber-200 text-amber-900 text-sm">
+          <div className="max-w-5xl mx-auto px-4 py-2.5">
+            <strong>Not yet checked by a doctor.</strong> This video page is general education only. Do not choose or take any medicine named in a video without seeing a doctor. If you feel very unwell, go to a hospital or call 112.
           </div>
         </div>
       )}

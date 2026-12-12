@@ -1,5 +1,7 @@
 # Publishing recommendations
 
+> **Update 2026-12-12 (owner decision):** the owner chose to publish all 44 guides, 7 Hindi pages and 15 video pages now and let Google index them, before medical review. Each one shows "Not yet checked by a doctor" at the top until a review is recorded. The 14 pages that were already noindexed stay noindexed. The recommendations below are kept as the review to-do list.
+
 Date: 2026-12-12. **Nothing was published, and no noindex was removed.** A page should go live only after medical review (for health pages), confirmed business facts (for clinic pages), and a check that it doesn't repeat a live page. Good title and description lengths are not enough on their own.
 
 ## Summary

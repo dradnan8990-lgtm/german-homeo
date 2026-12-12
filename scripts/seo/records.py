@@ -48,7 +48,7 @@ R={
  d='How German Homoeopathic Clinic writes, checks and updates the health facts on this website, and the rules every page must follow.',pk='editorial policy'),
 '/policies/medical-disclaimer':dict(t='Medical Disclaimer: How to Use This Site Safely',pk='medical disclaimer'),
 '/policies/medical-review-policy':dict(t='Medical Review Policy: How Doctors Check Pages',
- d="How a doctor checks the health pages on this website before they go live, and what labels like 'Awaiting medical review' mean.",pk='medical review policy'),
+ d='How a doctor checks the health pages on this website, and how guides that are still waiting for this check are clearly marked.',pk='medical review policy'),
 '/policies/sources-policy':dict(t='Sources Policy: Where Our Health Facts Come From',
  d='Which sources we trust for health facts, such as government health bodies and research reviews, and how we list them on each page.',pk='sources policy'),
 # ---- condition hubs

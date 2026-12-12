@@ -1,18 +1,28 @@
 {
  "summary": {
-  "pages": 159,
-  "sitemapUrls": 145,
-  "noindex": 14,
+  "pages": 225,
+  "sitemapUrls": 213,
+  "noindex": 12,
   "fails": [],
   "warnings": [
    [
     "claim phrase (human check)",
-    1
+    3
    ]
   ]
  },
  "fails": [],
  "warns": [
+  {
+   "url": "/guides/homeopathy-myths-and-facts",
+   "check": "claim phrase (human check)",
+   "detail": "no side effects"
+  },
+  {
+   "url": "/guides/how-to-evaluate-health-claims",
+   "check": "claim phrase (human check)",
+   "detail": "100% cure"
+  },
   {
    "url": "/terms",
    "check": "claim phrase (human check)",
@@ -1381,10 +1391,450 @@
    "hasDevanagariTitle": false
   },
   {
+   "url": "/guides/always-tired-causes-and-tests",
+   "title": "Always Tired? Common Causes and Tests to Ask About",
+   "desc": "Common reasons for constant tiredness (anaemia, thyroid, diabetes, sleep, stress, vitamin deficiency) and the blood tests a doctor may suggest.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/guides/always-tired-causes-and-tests",
+   "ogTitle": "Always Tired? Common Causes and Tests to Ask About",
+   "articleLang": "en",
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/guides/blood-in-stool-when-to-see-a-doctor",
+   "title": "Blood in Stool: When to See a Doctor",
+   "desc": "Bright red blood on toilet paper, dark stools or heavy bleeding: common causes such as piles and fissures, warning signs and which doctor to see.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/guides/blood-in-stool-when-to-see-a-doctor",
+   "ogTitle": "Blood in Stool: When to See a Doctor",
+   "articleLang": "en",
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/guides/clinic-faq",
+   "title": "German Homoeopathic Clinic FAQ: Visits and Booking",
+   "desc": "Answers to common questions about German Homoeopathic Clinic in Prayagraj: visits, booking, languages, what to bring and what we cannot do.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/guides/clinic-faq",
+   "ogTitle": "German Homoeopathic Clinic FAQ: Visits and Booking",
+   "articleLang": "en",
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/guides/cough-for-more-than-three-weeks",
+   "title": "Cough for More Than 3 Weeks? Causes and TB Test",
+   "desc": "A cough lasting more than 3 weeks should be checked. Common causes, why TB testing matters in India (free under the national programme), and warning signs.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/guides/cough-for-more-than-three-weeks",
+   "ogTitle": "Cough for More Than 3 Weeks? Causes and TB Test",
+   "articleLang": "en",
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/guides/fever-for-more-than-three-days",
+   "title": "Fever for More Than 3 Days? Tests and Warning Signs",
+   "desc": "Fever for more than 3 days may be dengue, malaria, typhoid or another infection. Learn which tests help and which signs need a hospital.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/guides/fever-for-more-than-three-days",
+   "ogTitle": "Fever for More Than 3 Days? Tests and Warning Signs",
+   "articleLang": "en",
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/guides/fever-in-children-warning-signs",
+   "title": "Fever in Babies and Children: Warning Signs for Parents",
+   "desc": "When a child's fever needs urgent care: babies under 3 months, rash that does not fade, breathing difficulty, drowsiness, fits and dehydration.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/guides/fever-in-children-warning-signs",
+   "ogTitle": "Fever in Babies and Children: Warning Signs for Parents",
+   "articleLang": "en",
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/guides/first-homeopathy-consultation",
+   "title": "Your First Homeopathy Visit: What to Expect",
+   "desc": "Step by step: what the doctor asks at a first homeopathy visit, what to bring, how long it takes and what happens next.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/guides/first-homeopathy-consultation",
+   "ogTitle": "Your First Homeopathy Visit: What to Expect",
+   "articleLang": "en",
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/guides/follow-up-consultations",
+   "title": "Follow-Up Visits: What Happens and When to Return Early",
+   "desc": "What happens at a homeopathy follow-up visit, what to track between visits, and when to return early or seek other medical care.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/guides/follow-up-consultations",
+   "ogTitle": "Follow-Up Visits: What Happens and When to Return Early",
+   "articleLang": "en",
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/guides/hair-fall-which-tests",
+   "title": "Hair Fall: Which Doctor to See and Which Tests Help",
+   "desc": "Which doctor to see for hair fall and which blood tests may help (iron, thyroid, vitamins, hormones), plus signs that need prompt attention.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/guides/hair-fall-which-tests",
+   "ogTitle": "Hair Fall: Which Doctor to See and Which Tests Help",
+   "articleLang": "en",
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/guides/headache-warning-signs",
+   "title": "Headache Warning Signs: When a Headache Is an Emergency",
+   "desc": "Most headaches are not serious. Learn the warning signs that need emergency care, when to see a doctor, and how to track headaches.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/guides/headache-warning-signs",
+   "ogTitle": "Headache Warning Signs: When a Headache Is an Emergency",
+   "articleLang": "en",
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/guides/homeopathic-medicine-safety-and-quality",
+   "title": "Homeopathic Medicine Safety and Quality: What to Check",
+   "desc": "How to check homeopathic medicines in India: mother tinctures, alcohol, labels, storage, use in children and pregnancy, and when to stop.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/guides/homeopathic-medicine-safety-and-quality",
+   "ogTitle": "Homeopathic Medicine Safety and Quality: What to Check",
+   "articleLang": "en",
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/guides/homeopathy-and-emergencies",
+   "title": "Can Homeopathy Replace Emergency or Hospital Treatment?",
+   "desc": "Why homeopathy cannot replace emergency treatment, which conditions always need a hospital (appendicitis, heart attack, stroke, severe dengue), and what to do.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/guides/homeopathy-and-emergencies",
+   "ogTitle": "Can Homeopathy Replace Emergency or Hospital Treatment?",
+   "articleLang": "en",
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/guides/homeopathy-appointment-kaise-lein",
+   "title": "Homeopathy Doctor Se Appointment Kaise Lein?",
+   "desc": "Prayagraj mein homeopathy doctor se appointment kaise lein: form bharein, clinic call karega, aur reports aur dawaiyon ki list saath layein.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/guides/homeopathy-appointment-kaise-lein",
+   "ogTitle": "Homeopathy Doctor Se Appointment Kaise Lein?",
+   "articleLang": "hi-Latn",
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/guides/homeopathy-doctor-kaise-chune",
+   "title": "Prayagraj Mein Homeopathy Doctor Kaise Chune?",
+   "desc": "Prayagraj mein homeopathic doctor chunne se pehle kya check karein: registration, degree, saaf fees, imaandaar baatein aur zaroorat padne par refer karna.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/guides/homeopathy-doctor-kaise-chune",
+   "ogTitle": "Prayagraj Mein Homeopathy Doctor Kaise Chune?",
+   "articleLang": "hi-Latn",
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/guides/homeopathy-evidence-and-limitations",
+   "title": "Homeopathy: Evidence, Limitations and Safe Use",
+   "desc": "What major health bodies say about the evidence for homeopathy, its limitations, and how to use it safely alongside proven medical care.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/guides/homeopathy-evidence-and-limitations",
+   "ogTitle": "Homeopathy: Evidence, Limitations and Safe Use",
+   "articleLang": "en",
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/guides/homeopathy-evidence-kaise-samjhein",
+   "title": "Homeopathy Ka Evidence Kaise Samjhein? Simple Guide",
+   "desc": "Homeopathy ke baare mein research kya kehti hai, placebo kya hota hai, aur kisi bhi health claim ko kaise check karein — simple Hinglish mein.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/guides/homeopathy-evidence-kaise-samjhein",
+   "ogTitle": "Homeopathy Ka Evidence Kaise Samjhein? Simple Guide",
+   "articleLang": "hi-Latn",
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/guides/homeopathy-myths-and-facts",
+   "title": "Homeopathy Myths and Facts: An Honest Guide",
+   "desc": "Common beliefs about homeopathy, such as \"it has no side effects\" or \"it cures from the root\", checked against what health agencies and research say.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/guides/homeopathy-myths-and-facts",
+   "ogTitle": "Homeopathy Myths and Facts: An Honest Guide",
+   "articleLang": "en",
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/guides/homeopathy-vs-conventional-medicine",
+   "title": "Homeopathy vs Allopathy: Key Differences Explained",
+   "desc": "A fair look at homeopathy and allopathic medicine: ideas, research, rules in India, emergencies, and how to use them safely together.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/guides/homeopathy-vs-conventional-medicine",
+   "ogTitle": "Homeopathy vs Allopathy: Key Differences Explained",
+   "articleLang": "en",
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/guides/homeopathy-with-prescribed-medicines",
+   "title": "Can I Take Homeopathy With My Prescribed Medicines?",
+   "desc": "Why you should not stop prescribed medicines when starting homeopathy, and how to keep all your doctors informed.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/guides/homeopathy-with-prescribed-medicines",
+   "ogTitle": "Can I Take Homeopathy With My Prescribed Medicines?",
+   "articleLang": "en",
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/guides/how-to-book-a-homeopathy-consultation",
+   "title": "How to Book a Homeopathy Consultation in Prayagraj",
+   "desc": "How to book a homeopathy visit at German Homoeopathic Clinic: send an enquiry, what happens next, what to prepare and how to change the time.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/guides/how-to-book-a-homeopathy-consultation",
+   "ogTitle": "How to Book a Homeopathy Consultation in Prayagraj",
+   "articleLang": "en",
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/guides/how-to-check-a-doctors-registration",
+   "title": "How to Check a Homeopathic Doctor's Registration",
+   "desc": "How to check a homeopathic doctor's BHMS qualification and registration in India, which register to ask about, and red flags.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/guides/how-to-check-a-doctors-registration",
+   "ogTitle": "How to Check a Homeopathic Doctor's Registration",
+   "articleLang": "en",
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/guides/how-to-choose-a-homeopathic-doctor",
+   "title": "How to Choose a Homeopathic Doctor in Prayagraj",
+   "desc": "Looking for a good homeopathy doctor in Prayagraj or Allahabad? Use these 10 checks: registration, degree, honest claims, clear fees and more.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/guides/how-to-choose-a-homeopathic-doctor",
+   "ogTitle": "How to Choose a Homeopathic Doctor in Prayagraj",
+   "articleLang": "en",
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/guides/how-to-evaluate-health-claims",
+   "title": "How to Spot Misleading Health Claims Online and on WhatsApp",
+   "desc": "Simple questions to judge health claims you see online, on YouTube or WhatsApp: who says it, what evidence, and warning words like \"100% cure\".",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/guides/how-to-evaluate-health-claims",
+   "ogTitle": "How to Spot Misleading Health Claims Online and on WhatsApp",
+   "articleLang": "en",
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/guides/how-to-organise-medical-reports",
+   "title": "How to Organise Your Medical Reports and Medicine List",
+   "desc": "A simple system to organise medical reports, prescriptions and a medicine list so any doctor can understand your history quickly.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/guides/how-to-organise-medical-reports",
+   "ogTitle": "How to Organise Your Medical Reports and Medicine List",
+   "articleLang": "en",
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/guides/how-to-share-your-medicines-with-a-doctor",
+   "title": "How to Share Your Medicine List With a Doctor",
+   "desc": "How to make a medicine list for any doctor: what to include, a simple template, and why it prevents dangerous interactions and mistakes.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/guides/how-to-share-your-medicines-with-a-doctor",
+   "ogTitle": "How to Share Your Medicine List With a Doctor",
+   "articleLang": "en",
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/guides/how-to-tell-if-health-information-is-trustworthy",
+   "title": "Is a Clinic Website Trustworthy? 8 Signs to Check",
+   "desc": "8 signs a clinic or health website is trustworthy: named authors and reviewers, sources, dates, honest limits, clear contact details and no cure promises.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/guides/how-to-tell-if-health-information-is-trustworthy",
+   "ogTitle": "Is a Clinic Website Trustworthy? 8 Signs to Check",
+   "articleLang": "en",
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/guides/itchy-skin-rash-when-to-see-a-doctor",
+   "title": "Itchy Skin or Rash: Common Causes and When to See a Doctor",
+   "desc": "Common causes of itchy skin and rashes (eczema, fungal infection, scabies, allergy), warning signs that need urgent care, and which doctor to see.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/guides/itchy-skin-rash-when-to-see-a-doctor",
+   "ogTitle": "Itchy Skin or Rash: Common Causes and When to See a Doctor",
+   "articleLang": "en",
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/guides/joint-pain-when-to-see-a-doctor",
+   "title": "Joint Pain: When to See a Doctor and Which Tests Help",
+   "desc": "Causes of joint pain (osteoarthritis, rheumatoid arthritis, gout, chikungunya), warning signs like a hot swollen joint, and tests a doctor may order.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/guides/joint-pain-when-to-see-a-doctor",
+   "ogTitle": "Joint Pain: When to See a Doctor and Which Tests Help",
+   "articleLang": "en",
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/guides/kab-turant-hospital-jaana-chahiye",
+   "title": "Kab Turant Hospital Jaana Chahiye? Emergency Lakshan",
+   "desc": "Emergency ke lakshan Hinglish mein: seene mein dard, lakwa, saans phoolna, tez khoon behna, bachchon mein khatre ke signal. 112 par call karein.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/guides/kab-turant-hospital-jaana-chahiye",
+   "ogTitle": "Kab Turant Hospital Jaana Chahiye? Emergency Lakshan",
+   "articleLang": "hi-Latn",
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/guides/online-homeopathy-consultation",
+   "title": "Online Homeopathy Consultation: How It Works and Limits",
+   "desc": "How online (video or phone) homeopathy consultations work in India, what Telemedicine Practice Guidelines say, what cannot be done online, and how to prepare.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/guides/online-homeopathy-consultation",
+   "ogTitle": "Online Homeopathy Consultation: How It Works and Limits",
+   "articleLang": "en",
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/guides/placebo-effect-explained",
+   "title": "The Placebo Effect Explained Simply",
+   "desc": "What the placebo effect is, what it can and cannot do, and why it matters when judging any treatment, including homeopathy.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/guides/placebo-effect-explained",
+   "ogTitle": "The Placebo Effect Explained Simply",
+   "articleLang": "en",
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/guides/privacy-during-your-consultation",
+   "title": "Your Privacy During a Consultation and When You Contact Us",
+   "desc": "How German Homoeopathic Clinic handles your enquiry details and health information, what not to put in online forms, and your rights.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/guides/privacy-during-your-consultation",
+   "ogTitle": "Your Privacy During a Consultation and When You Contact Us",
+   "articleLang": "en",
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/guides/questions-to-ask-your-doctor",
+   "title": "Questions to Ask Your Doctor: A Printable List",
+   "desc": "A simple list of questions to ask at any doctor visit: about your illness, treatment choices, tests, side effects, costs and warning signs.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/guides/questions-to-ask-your-doctor",
+   "ogTitle": "Questions to Ask Your Doctor: A Printable List",
+   "articleLang": "en",
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/guides/stomach-pain-warning-signs",
+   "title": "Stomach Pain: Common Causes and Urgent Warning Signs",
+   "desc": "Most tummy aches are minor, from gas, indigestion or food. Learn the warning signs (appendicitis, gallstones, bleeding) that need urgent care.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/guides/stomach-pain-warning-signs",
+   "ogTitle": "Stomach Pain: Common Causes and Urgent Warning Signs",
+   "articleLang": "en",
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/guides/symptom-diary",
+   "title": "How to Keep a Symptom Diary Before Your Consultation",
+   "desc": "A simple daily template to track symptoms, triggers, sleep, food and medicines so your doctor can understand your problem clearly.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/guides/symptom-diary",
+   "ogTitle": "How to Keep a Symptom Diary Before Your Consultation",
+   "articleLang": "en",
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/guides/talking-to-your-doctor-about-complementary-care",
+   "title": "How to Tell Your Doctor You Use Homeopathy",
+   "desc": "How to tell your doctor you use homeopathy, herbal or Ayurvedic products, what to say, and what to ask before starting any new treatment.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/guides/talking-to-your-doctor-about-complementary-care",
+   "ogTitle": "How to Tell Your Doctor You Use Homeopathy",
+   "articleLang": "en",
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/guides/understanding-clinical-evidence",
+   "title": "Understanding Clinical Evidence: Trials, Reviews and Stories",
+   "desc": "A plain guide to clinical evidence: why randomised trials and systematic reviews are trusted more than personal stories, and how to use this when choosing care.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/guides/understanding-clinical-evidence",
+   "ogTitle": "Understanding Clinical Evidence: Trials, Reviews and Stories",
+   "articleLang": "en",
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/guides/visiting-the-clinic-in-person",
+   "title": "Visiting the Clinic in Person: Offline Consultation Guide",
+   "desc": "What happens at an in-person (offline) homeopathy consultation in Prayagraj: arriving, registration, the consultation, follow-up and travel tips.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/guides/visiting-the-clinic-in-person",
+   "ogTitle": "Visiting the Clinic in Person: Offline Consultation Guide",
+   "articleLang": "en",
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/guides/what-is-homeopathy",
+   "title": "What Is Homeopathy? A Simple, Honest Guide",
+   "desc": "A plain-language guide to homeopathy: where it comes from, how a consultation works, what the research says, and when you need other medical care.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/guides/what-is-homeopathy",
+   "ogTitle": "What Is Homeopathy? A Simple, Honest Guide",
+   "articleLang": "en",
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/guides/what-to-bring-to-your-appointment",
+   "title": "What to Bring to Your Doctor Appointment: Checklist",
+   "desc": "A simple checklist of reports, medicines and notes to bring to your consultation so the doctor gets a complete picture of your health.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/guides/what-to-bring-to-your-appointment",
+   "ogTitle": "What to Bring to Your Doctor Appointment: Checklist",
+   "articleLang": "en",
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/guides/what-to-expect-after-a-consultation",
+   "title": "After Your Consultation: Next Steps and Safety",
+   "desc": "What to do after a homeopathy consultation: follow the plan, keep prescribed medicines, track symptoms, and know when to seek help.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/guides/what-to-expect-after-a-consultation",
+   "ogTitle": "After Your Consultation: Next Steps and Safety",
+   "articleLang": "en",
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/guides/when-to-seek-urgent-medical-care",
+   "title": "When to Go to Hospital Immediately: Warning Signs",
+   "desc": "Symptoms that need emergency care now, not a homeopathy appointment: chest pain, stroke signs, breathing problems, heavy bleeding and more. Call 112.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/guides/when-to-seek-urgent-medical-care",
+   "ogTitle": "When to Go to Hospital Immediately: Warning Signs",
+   "articleLang": "en",
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/guides/when-we-refer-you",
+   "title": "When the Clinic Will Refer You to Another Doctor",
+   "desc": "The limits of a homeopathic consultation: situations where German Homoeopathic Clinic will advise you to see a medical doctor, specialist or hospital.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/guides/when-we-refer-you",
+   "ogTitle": "When the Clinic Will Refer You to Another Doctor",
+   "articleLang": "en",
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/guides/which-doctor-to-consult-for-which-symptom",
+   "title": "Which Doctor Should I See? A Simple Symptom Guide",
+   "desc": "Not sure which doctor to see? A simple table of common symptoms and the right first doctor or specialist in India, plus when to go to emergency.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/guides/which-doctor-to-consult-for-which-symptom",
+   "ogTitle": "Which Doctor Should I See? A Simple Symptom Guide",
+   "articleLang": "en",
+   "hasDevanagariTitle": false
+  },
+  {
    "url": "/guides",
    "title": "Patient Guides: Homeopathy, Visits and Health Safety",
    "desc": "Simple guides on what homeopathy is, what the research says, how to get ready for a doctor visit, and when to get urgent care.",
-   "robots": "noindex, follow",
+   "robots": "index, follow",
    "canonical": "https://besthomeopathydoctorinallahabad.com/guides",
    "ogTitle": "Patient Guides: Homeopathy, Visits and Health Safety",
    "articleLang": null,
@@ -1399,6 +1849,76 @@
    "ogTitle": "Hair Fall: Causes, Tests and Homeopathy in Prayagraj",
    "articleLang": null,
    "hasDevanagariTitle": false
+  },
+  {
+   "url": "/hi/doctor-ke-paas-kaun-si-report-le-jaayein",
+   "title": "डॉक्टर के पास कौन-सी रिपोर्ट ले जाएँ? चेकलिस्ट",
+   "desc": "डॉक्टर या होम्योपैथी कंसल्टेशन के लिए ज़रूरी चेकलिस्ट: रिपोर्ट, दवाओं की सूची, पर्चे और लक्षणों की डायरी।",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/hi/doctor-ke-paas-kaun-si-report-le-jaayein",
+   "ogTitle": "डॉक्टर के पास कौन-सी रिपोर्ट ले जाएँ? चेकलिस्ट",
+   "articleLang": "hi",
+   "hasDevanagariTitle": true
+  },
+  {
+   "url": "/hi/homeopathy-aur-angrezi-dawa-saath-mein",
+   "title": "क्या होम्योपैथी और अंग्रेज़ी दवा साथ में ले सकते हैं?",
+   "desc": "होम्योपैथी के साथ डॉक्टर की दी हुई दवा लेने का सुरक्षित नियम: कौन सी दवा कभी अपने आप बंद न करें और डॉक्टर को क्या बताएँ।",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/hi/homeopathy-aur-angrezi-dawa-saath-mein",
+   "ogTitle": "क्या होम्योपैथी और अंग्रेज़ी दवा साथ में ले सकते हैं?",
+   "articleLang": "hi",
+   "hasDevanagariTitle": true
+  },
+  {
+   "url": "/hi/homeopathy-kya-hai",
+   "title": "होम्योपैथी क्या है? आसान और सच्ची जानकारी (गाइड)",
+   "desc": "होम्योपैथी क्या है, भारत में इसका नियमन कैसे होता है, वैज्ञानिक प्रमाण क्या कहते हैं और कब दूसरे डॉक्टर या अस्पताल जाना ज़रूरी है — आसान हिंदी में।",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/hi/homeopathy-kya-hai",
+   "ogTitle": "होम्योपैथी क्या है? आसान और सच्ची जानकारी (गाइड)",
+   "articleLang": "hi",
+   "hasDevanagariTitle": true
+  },
+  {
+   "url": "/hi/lakshan-diary-kaise-banayein",
+   "title": "लक्षणों की डायरी कैसे बनाएँ? डॉक्टर के पास जाने से पहले",
+   "desc": "डॉक्टर के पास जाने से पहले लक्षणों की आसान डायरी कैसे रखें: क्या लिखें, रोज़ का नमूना और फ़ायदे।",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/hi/lakshan-diary-kaise-banayein",
+   "ogTitle": "लक्षणों की डायरी कैसे बनाएँ? डॉक्टर के पास जाने से पहले",
+   "articleLang": "hi",
+   "hasDevanagariTitle": true
+  },
+  {
+   "url": "/hi/pehli-consultation-mein-kya-hota-hai",
+   "title": "पहली होम्योपैथी कंसल्टेशन में क्या होता है?",
+   "desc": "होम्योपैथी डॉक्टर के पास पहली बार जा रहे हैं? जानिए डॉक्टर क्या पूछेंगे, क्या साथ ले जाएँ और कौन-से सवाल पूछें।",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/hi/pehli-consultation-mein-kya-hota-hai",
+   "ogTitle": "पहली होम्योपैथी कंसल्टेशन में क्या होता है?",
+   "articleLang": "hi",
+   "hasDevanagariTitle": true
+  },
+  {
+   "url": "/hi/teen-din-se-bukhar-kya-karein",
+   "title": "3 दिन से ज़्यादा बुखार? ज़रूरी जाँच और खतरे के लक्षण",
+   "desc": "3 दिन से ज़्यादा बुखार डेंगू, मलेरिया या टाइफ़ाइड हो सकता है। कौन सी जाँच ज़रूरी है और कब तुरंत अस्पताल जाएँ, आसान हिंदी में।",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/hi/teen-din-se-bukhar-kya-karein",
+   "ogTitle": "3 दिन से ज़्यादा बुखार? ज़रूरी जाँच और खतरे के लक्षण",
+   "articleLang": "hi",
+   "hasDevanagariTitle": true
+  },
+  {
+   "url": "/hi/turant-hospital-kab-jaayein",
+   "title": "तुरंत अस्पताल कब जाएँ? खतरे के लक्षण पहचानें",
+   "desc": "सीने में दर्द, स्ट्रोक के लक्षण, साँस की तकलीफ़, बेहोशी — ऐसे लक्षणों में क्लिनिक की अपॉइंटमेंट का इंतज़ार न करें। 112 पर कॉल करें।",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/hi/turant-hospital-kab-jaayein",
+   "ogTitle": "तुरंत अस्पताल कब जाएँ? खतरे के लक्षण पहचानें",
+   "articleLang": "hi",
+   "hasDevanagariTitle": true
   },
   {
    "url": "/",
@@ -1503,7 +2023,7 @@
   {
    "url": "/policies/medical-review-policy",
    "title": "Medical Review Policy: How Doctors Check Pages",
-   "desc": "How a doctor checks the health pages on this website before they go live, and what labels like 'Awaiting medical review' mean.",
+   "desc": "How a doctor checks the health pages on this website, and how guides that are still waiting for this check are clearly marked.",
    "robots": "index, follow",
    "canonical": "https://besthomeopathydoctorinallahabad.com/policies/medical-review-policy",
    "ogTitle": "Medical Review Policy: How Doctors Check Pages",
@@ -1591,10 +2111,160 @@
    "hasDevanagariTitle": false
   },
   {
+   "url": "/videos/allergic-rhinitis-symptoms-hindi",
+   "title": "Allergic Rhinitis Symptoms Explained in Hindi",
+   "desc": "A Hindi video on nasal allergy: sneezing, itchy and runny nose, watery eyes and headache, what triggers them and when to see a doctor.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/videos/allergic-rhinitis-symptoms-hindi",
+   "ogTitle": "Allergic Rhinitis Symptoms Explained in Hindi",
+   "articleLang": "en",
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/videos/arthritis-types-and-symptoms-hindi",
+   "title": "Arthritis Types and Symptoms Explained in Hindi",
+   "desc": "A Hindi video on what arthritis is, how it can affect any age, and its common signs: joint swelling, stiffness, pain and redness.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/videos/arthritis-types-and-symptoms-hindi",
+   "ogTitle": "Arthritis Types and Symptoms Explained in Hindi",
+   "articleLang": "en",
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/videos/bone-break-fever-viral-dengue-chikungunya-hindi",
+   "title": "Haddi Tod Bukhar: Dengue, Chikungunya or Viral? (Hindi)",
+   "desc": "Is \"haddi tod bukhar\" viral fever, dengue or chikungunya? A Hindi video on body pain, vomiting and the signs that need a blood test.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/videos/bone-break-fever-viral-dengue-chikungunya-hindi",
+   "ogTitle": "Haddi Tod Bukhar: Dengue, Chikungunya or Viral? (Hindi)",
+   "articleLang": "en",
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/videos/chikungunya-symptoms-hindi",
+   "title": "Chikungunya: How It Spreads and Symptoms (Hindi)",
+   "desc": "A Hindi video on chikungunya: the day-biting Aedes mosquito that spreads it, and symptoms like joint pain, muscle pain and vomiting.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/videos/chikungunya-symptoms-hindi",
+   "ogTitle": "Chikungunya: How It Spreads and Symptoms (Hindi)",
+   "articleLang": "en",
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/videos/diabetes-control-reel-hindi",
+   "title": "Diabetes Control: Diet and Lifestyle (Hindi Reel)",
+   "desc": "A short Hindi reel from the clinic on diet and daily habits for diabetes. The transcript and medical review are still pending.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/videos/diabetes-control-reel-hindi",
+   "ogTitle": "Diabetes Control: Diet and Lifestyle (Hindi Reel)",
+   "articleLang": "en",
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/videos/fatty-liver-grades-hindi",
+   "title": "Fatty Liver Grades 1, 2 and 3 Explained in Hindi",
+   "desc": "A Hindi video on the three grades of fatty liver on ultrasound, and how walking, exercise, yoga and diet changes can help grade 1.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/videos/fatty-liver-grades-hindi",
+   "ogTitle": "Fatty Liver Grades 1, 2 and 3 Explained in Hindi",
+   "articleLang": "en",
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/videos/fatty-liver-symptoms-reel-hindi",
+   "title": "Fatty Liver: How It Starts and Its Signs (Hindi Reel)",
+   "desc": "A short Hindi reel from the clinic on how fatty liver starts and how to spot it. The transcript and medical review are still pending.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/videos/fatty-liver-symptoms-reel-hindi",
+   "ogTitle": "Fatty Liver: How It Starts and Its Signs (Hindi Reel)",
+   "articleLang": "en",
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/videos/female-hair-loss-causes-hindi",
+   "title": "Hair Loss in Women: Thyroid, Iron and Hormones (Hindi)",
+   "desc": "A Hindi video on hair loss in women and its links with stress, diet, genes, thyroid problems, low iron and hormone changes.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/videos/female-hair-loss-causes-hindi",
+   "ogTitle": "Hair Loss in Women: Thyroid, Iron and Hormones (Hindi)",
+   "articleLang": "en",
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/videos/hair-fall-in-men-causes-hindi",
+   "title": "Hair Fall in Men: Common Causes Explained in Hindi",
+   "desc": "A Hindi video on common reasons for hair fall in men, such as stress, pollution and junk food, and the three stages of hair growth.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/videos/hair-fall-in-men-causes-hindi",
+   "ogTitle": "Hair Fall in Men: Common Causes Explained in Hindi",
+   "articleLang": "en",
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/videos/kidney-stone-can-it-pass-in-one-day-hindi",
+   "title": "Can a Kidney Stone Pass in One Day? (Hindi Video)",
+   "desc": "A Hindi video on why \"stone out in one day\" claims are wrong, how kidney stones form from minerals and salts, and their common symptoms.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/videos/kidney-stone-can-it-pass-in-one-day-hindi",
+   "ogTitle": "Can a Kidney Stone Pass in One Day? (Hindi Video)",
+   "articleLang": "en",
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/videos/piles-external-and-internal-symptoms-hindi",
+   "title": "Internal vs External Piles: Symptoms in Hindi",
+   "desc": "A Hindi video on what piles are, how outside piles (lump, itching, pain) differ from inside piles, and the common symptoms of each.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/videos/piles-external-and-internal-symptoms-hindi",
+   "ogTitle": "Internal vs External Piles: Symptoms in Hindi",
+   "articleLang": "en",
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/videos/rheumatoid-arthritis-hindi",
+   "title": "Rheumatoid Arthritis Symptoms Explained in Hindi",
+   "desc": "A Hindi follow-up video on rheumatoid arthritis symptoms, such as a weak grip, tiredness and restless legs, and why early checks matter.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/videos/rheumatoid-arthritis-hindi",
+   "ogTitle": "Rheumatoid Arthritis Symptoms Explained in Hindi",
+   "articleLang": "en",
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/videos/stomach-upset-after-parties-hindi",
+   "title": "Upset Stomach After Parties and Oily Food (Hindi Reel)",
+   "desc": "A short Hindi reel from the clinic about stomach upset after parties or oily, spicy food. The transcript and review are still pending.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/videos/stomach-upset-after-parties-hindi",
+   "ogTitle": "Upset Stomach After Parties and Oily Food (Hindi Reel)",
+   "articleLang": "en",
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/videos/types-of-cough-sounds-hindi",
+   "title": "Types of Cough Sounds and What They Mean (Hindi)",
+   "desc": "A Hindi video that plays different cough sounds, like a wheezing cough and a non-stop \"machine-gun\" cough, and what each may point to.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/videos/types-of-cough-sounds-hindi",
+   "ogTitle": "Types of Cough Sounds and What They Mean (Hindi)",
+   "articleLang": "en",
+   "hasDevanagariTitle": false
+  },
+  {
+   "url": "/videos/why-babies-cry-at-night-hindi",
+   "title": "Why Babies Cry at Night: Common Reasons (Hindi Video)",
+   "desc": "A Hindi video on why babies and toddlers cry at night, including colic, constipation and small tears, and when to see a doctor.",
+   "robots": "index, follow",
+   "canonical": "https://besthomeopathydoctorinallahabad.com/videos/why-babies-cry-at-night-hindi",
+   "ogTitle": "Why Babies Cry at Night: Common Reasons (Hindi Video)",
+   "articleLang": "en",
+   "hasDevanagariTitle": false
+  },
+  {
    "url": "/videos",
    "title": "Health Videos in Hindi | Dr. Adnan Ahmad",
    "desc": "Hindi health videos by Dr. Adnan Ahmad on arthritis, kidney stones, fatty liver, piles, hair fall, cough and child health, with short summaries.",
-   "robots": "noindex, follow",
+   "robots": "index, follow",
    "canonical": "https://besthomeopathydoctorinallahabad.com/videos",
    "ogTitle": "Health Videos in Hindi | Dr. Adnan Ahmad",
    "articleLang": null,

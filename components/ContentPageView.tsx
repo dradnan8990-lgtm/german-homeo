@@ -3,7 +3,7 @@ import Link from 'next/link';
 import type { Metadata } from 'next';
 import { ChevronRight, AlertTriangle, Info, ShieldAlert, BookOpen } from 'lucide-react';
 import type { Block, ContentPage } from '@/lib/content/types';
-import { contentPath, contentUrl, isIndexable, isLive, resolveRefs, STATUS_LABEL } from '@/lib/content';
+import { contentPath, contentUrl, isIndexable, isLive, isUnreviewed, resolveRefs, STATUS_LABEL } from '@/lib/content';
 import { getDiseaseBySlug } from '@/lib/diseases';
 import { getVideo, isVideoVisible } from '@/lib/content/videos';
 
@@ -151,6 +151,14 @@ export default function ContentPageView({ page }: { page: ContentPage }) {
         <div className="bg-amber-100 border-b border-amber-300 text-amber-900 text-sm">
           <div className="max-w-4xl mx-auto px-4 py-2.5">
             <strong>Draft preview — not public.</strong> Status: {STATUS_LABEL[page.status]}. This page is hidden in production, set to noindex, and kept out of the sitemap until a medical reviewer approves it.
+          </div>
+        </div>
+      )}
+
+      {isLive(page) && isUnreviewed(page) && (
+        <div className="bg-amber-50 border-b border-amber-200 text-amber-900 text-sm">
+          <div className="max-w-4xl mx-auto px-4 py-2.5">
+            <strong>Not yet checked by a doctor.</strong> This guide is general information only. It is waiting for medical review. Do not stop or change any medicine because of it. If you feel very unwell, go to a hospital or call 112.
           </div>
         </div>
       )}

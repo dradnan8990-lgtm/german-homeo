@@ -25,8 +25,27 @@ export const allContent: ContentPage[] = [...englishGuides, ...hindiPages, ...ne
  */
 export const PREVIEW = process.env.NODE_ENV !== 'production' || process.env.CONTENT_PREVIEW === '1';
 
+/**
+ * Owner decision 2026-12-12: publish all /guides and /hi pages now and let Google index them,
+ * before the doctor's review.
+ * Their status stays as it is (e.g. 'awaiting-medical-review'), so the page still shows
+ * "Medically reviewed by: Pending" and an unreviewed notice until a real review is recorded.
+ */
+const PUBLISHED_BEFORE_REVIEW: ContentPage['route'][] = ['guides', 'hi'];
+
+/** Live pages to keep out of Google (route/slug). */
+export const LIVE_NOINDEX = new Set<string>([
+  // Empty by owner decision 2026-12-12 ("keep all live"). Candidates the SEO audit suggested
+  // holding back are listed in seo/metadata/CANNIBALIZATION_REPORT.md.
+]);
+
 export function isLive(p: ContentPage): boolean {
-  return LIVE_STATUSES.includes(p.status);
+  return LIVE_STATUSES.includes(p.status) || (PUBLISHED_BEFORE_REVIEW.includes(p.route) && p.status !== 'archived');
+}
+
+/** Published, but no doctor review recorded yet (policies do not need one). */
+export function isUnreviewed(p: ContentPage): boolean {
+  return p.type !== 'policy' && !p.medicalReviewer;
 }
 
 export function isVisible(p: ContentPage): boolean {
@@ -34,7 +53,7 @@ export function isVisible(p: ContentPage): boolean {
 }
 
 export function isIndexable(p: ContentPage): boolean {
-  return isLive(p) && p.indexable;
+  return isLive(p) && p.indexable && !LIVE_NOINDEX.has(`${p.route}/${p.slug}`);
 }
 
 export function getContent(route: ContentPage['route'], slug: string): ContentPage | undefined {

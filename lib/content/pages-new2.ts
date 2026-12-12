@@ -325,7 +325,7 @@ export const newPages2: ContentPage[] = [
     summary: 'A trustworthy clinic website names who wrote and reviewed each page, cites reliable sources, shows when it was updated, is honest about limitations, gives verifiable contact details, and avoids "cure", "100%" and fake reviews.',
     sections: [
       { heading: '8 signs', blocks: [{ type: 'ol', items: ['Named author and medical reviewer with real qualifications.', 'Sources from health agencies or research, near the claims.', 'A "last reviewed" date.', 'Honest about what treatment cannot do.', 'Clear address, phone and registration details you can check.', 'No "100% cure", "guaranteed" or "no side effects" claims.', 'No anonymous or unverifiable testimonials.', 'Privacy policy and medical disclaimer.'] }] },
-      { heading: 'How this website handles it', blocks: [{ type: 'p', text: 'Every guide here shows its author, reviewer status, update date and sources. Pages not yet reviewed by the doctor are kept unpublished. Clinic details are shown only once verified. See our editorial policy.' }] },
+      { heading: 'How this website handles it', blocks: [{ type: 'p', text: 'Every guide here shows its author, reviewer status, update date and sources. Pages not yet reviewed by the doctor say so clearly at the top of the page. Clinic details are shown only once verified. See our editorial policy.' }] },
     ],
     sources: [SRC.medlineEvaluate, SRC.nccihScience],
     related: ['guides/how-to-evaluate-health-claims', 'guides/how-to-choose-a-homeopathic-doctor', 'policies/editorial-policy'],

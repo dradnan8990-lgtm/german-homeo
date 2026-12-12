@@ -454,8 +454,15 @@ export function isoDuration(sec?: number): string | undefined {
 import { PREVIEW } from '@/lib/content';
 import { LIVE_STATUSES } from '@/lib/content/types';
 
+/** Owner decision 2026-12-12: publish every video that is not archived or excluded, before medical review. */
 export function isVideoLive(v: VideoEntry): boolean {
-  return LIVE_STATUSES.includes(v.status) && v.suitability !== 'not-for-website';
+  if (v.suitability === 'not-for-website' || v.status === 'archived') return false;
+  return true;
+}
+
+/** Published, but no doctor review recorded yet. */
+export function isVideoUnreviewed(v: VideoEntry): boolean {
+  return !LIVE_STATUSES.includes(v.status);
 }
 
 /** Video pages render in production only when published; in dev/preview all non-excluded drafts render. */
