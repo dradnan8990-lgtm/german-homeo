@@ -5,6 +5,7 @@ import { hindiPages } from '@/lib/content/pages-hi';
 import { policyPages } from '@/lib/content/pages-policies';
 import { newPages } from '@/lib/content/pages-new';
 import { newPages2 } from '@/lib/content/pages-new2';
+import { medicinePages } from '@/lib/content/pages-medicines';
 import { EXTRA_SECTIONS, EXTRA_FAQS } from '@/lib/content/pages-extra';
 import { SITE_URL } from '@/lib/clinic';
 
@@ -16,7 +17,7 @@ function withExtras(p: ContentPage): ContentPage {
   return { ...p, sections: [...p.sections, ...(sec ?? [])], faqs: [...(p.faqs ?? []), ...(faq ?? [])] };
 }
 
-export const allContent: ContentPage[] = [...englishGuides, ...hindiPages, ...newPages, ...newPages2, ...policyPages].map(withExtras);
+export const allContent: ContentPage[] = [...englishGuides, ...hindiPages, ...newPages, ...newPages2, ...medicinePages, ...policyPages].map(withExtras);
 
 /**
  * Draft preview: non-published pages render only in `next dev`, or when
